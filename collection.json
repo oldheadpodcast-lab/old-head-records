@@ -1,8 +1,22 @@
 {
   "username": "Vinyl.Date.Night",
-  "last_synced": "2026-11-28T17:35:40.777139+00:00",
-  "count": 2577,
+  "last_synced": "2026-11-29T17:54:26.052953+00:00",
+  "count": 2578,
   "records": [
+    {
+      "id": "237731",
+      "instance_id": "2209522075",
+      "artist": "Berlin Game",
+      "title": "Down Twisted (Original Soundtrack)",
+      "year": "1987",
+      "format": "Vinyl",
+      "label": "Varèse Sarabande",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/n1uJtuseBOOKoMXViCvY3IjZavfQSUTWYdzJUilJ6Y4/rs:fit/g:sm/q:90/h:260/w:260/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzcz/MS0xMDc5NDI3OTk5/LmdpZg.jpeg",
+      "thumb": "https://i.discogs.com/ruJrCnRAR6qBwquW-nCGLs_TEA8rA0yeu5Bfjg3wiGw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzcz/MS0xMDc5NDI3OTk5/LmdpZg.jpeg",
+      "master_id": 1457292
+    },
     {
       "id": "39125913",
       "instance_id": "2207672419",

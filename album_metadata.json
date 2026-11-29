@@ -4142,12 +4142,12 @@
   "jesse welles|hells welles": {
     "artist": "Jesse Welles",
     "title": "Hells Welles",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2024",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "4cc7187e-41b6-40fc-9fee-e872aa58b901",
+    "status": "matched"
   },
   "joni mitchell|chalk mark in a rain storm": {
     "artist": "Joni Mitchell",
@@ -4212,12 +4212,12 @@
   "enuff z'nuff|paraphernalia": {
     "artist": "Enuff Z'nuff",
     "title": "Paraphernalia",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1998",
+    "release_type": "Album",
+    "description": "Paraphanelia is the eighth studio album by American rock band Enuff Z'Nuff, released on May 4, 1999, through Spitfire Records.",
+    "source": "https://en.wikipedia.org/wiki/Paraphernalia_(album)",
+    "musicbrainz_id": "6dfdd89b-93ce-3d35-a279-75525ccf2d39",
+    "status": "described"
   },
   "enuff z'nuff|seven": {
     "artist": "Enuff Z'nuff",
@@ -4277,6 +4277,236 @@
     "description": "Trespass is the second studio album by the English rock band Genesis. It was released on 23 October 1970 by Charisma Records, and is their last album with original guitarist Anthony Phillips and their only album with drummer John Mayhew.",
     "source": "https://en.wikipedia.org/wiki/Trespass_(album)",
     "musicbrainz_id": "aa86c6bb-d1c7-3a03-bcb4-3c6f0a469328",
+    "status": "described"
+  },
+  "berlin game|down twisted (original soundtrack)": {
+    "artist": "Berlin Game",
+    "title": "Down Twisted (Original Soundtrack)",
+    "original_year": "1987",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "cab34a0a-4a5b-4da3-80cb-cdff514f4c03",
+    "status": "matched"
+  },
+  "genesis|nursery cryme": {
+    "artist": "Genesis",
+    "title": "Nursery Cryme",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "primus|antipop": {
+    "artist": "Primus",
+    "title": "Antipop",
+    "original_year": "1999",
+    "release_type": "Album",
+    "description": "Antipop is the sixth studio album by American rock band Primus. It was released on October 19, 1999, through Prawn Song Records and Interscope Records. Produced by the band, Tom Morello, Stewart Copeland, Tom Waits, Matt Stone, and Fred Durst, it was the final release by the band before their hiatus from 2000 to 2003. It was also their last album with drummer Brain. The album received mostly positive reviews from critics.",
+    "source": "https://en.wikipedia.org/wiki/Antipop",
+    "musicbrainz_id": "e831feab-e4bf-37f0-8cb5-797e5a0e5237",
+    "status": "described"
+  },
+  "cassius king|field trip": {
+    "artist": "Cassius King",
+    "title": "Field Trip",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "362f6104-4ef1-41b3-9370-702104efb722",
+    "status": "matched"
+  },
+  "korrosive|katastrophic creation": {
+    "artist": "Korrosive",
+    "title": "Katastrophic Creation",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "piebald|we are the only friends we have": {
+    "artist": "Piebald",
+    "title": "We Are The Only Friends We Have",
+    "original_year": "2002",
+    "release_type": "Album",
+    "description": "We Are the Only Friends We Have is a studio album by the Boston-based rock band Piebald.",
+    "source": "https://en.wikipedia.org/wiki/We_Are_the_Only_Friends_We_Have",
+    "musicbrainz_id": "dd38fecd-49f6-3f7a-801b-1fee893fa68c",
+    "status": "described"
+  },
+  "ac/dc|if you want blood you've got it": {
+    "artist": "AC/DC",
+    "title": "If You Want Blood You've Got It",
+    "original_year": "1978",
+    "release_type": "Album",
+    "description": "If You Want Blood You've Got It is the first live album by Australian hard rock band AC/DC, and their only live album released during Bon Scott's lifetime. It was originally released in the UK and Europe on 13 October 1978, in the US on 21 November 1978, and in Australia on 27 November 1978. The album was re-released in 1994 on Atco Records and in 2003 as part of the AC/DC Remasters series.",
+    "source": "https://en.wikipedia.org/wiki/If_You_Want_Blood_You've_Got_It",
+    "musicbrainz_id": "cab2e7ae-e042-31e2-b403-d93159e5907b",
+    "status": "described"
+  },
+  "nofx|half album": {
+    "artist": "NOFX",
+    "title": "Half Album",
+    "original_year": "2024",
+    "release_type": "EP",
+    "description": "Half Album is an EP by American punk band NOFX.",
+    "source": "https://en.wikipedia.org/wiki/Half_Album",
+    "musicbrainz_id": "fdbbc78e-18e5-4942-94fe-578e9156cc52",
+    "status": "described"
+  },
+  "nofx|double album": {
+    "artist": "NOFX",
+    "title": "Double Album",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "2e4b0024-5a2e-4baa-8f75-59e52d740f7e",
+    "status": "matched"
+  },
+  "cattle decapitation|the harvest floor": {
+    "artist": "Cattle Decapitation",
+    "title": "The Harvest Floor",
+    "original_year": "2009",
+    "release_type": "Album",
+    "description": "The Harvest Floor is the fourth studio album by American deathgrind band Cattle Decapitation. It was released through Metal Blade Records on January 20, 2009. The album was recorded and mixed at Sharkbite studios in Oakland, California, with engineering and production handled by Billy Anderson. The artwork was designed by Wes Benscoter, and shows the outside of a large slaughterhouse with the \"general public being herded inside to meet their demise.\" It is the band's last album to feature bassist Troy Oftedal, and their first to feature drummer Dave McGraw. The album was inducted into Decibel's hall of fame.",
+    "source": "https://en.wikipedia.org/wiki/The_Harvest_Floor",
+    "musicbrainz_id": "96f33714-f132-3aee-a10f-468ecbec872d",
+    "status": "described"
+  },
+  "primus|brown album": {
+    "artist": "Primus",
+    "title": "Brown Album",
+    "original_year": "1997",
+    "release_type": "Album",
+    "description": "Brown Album is the fifth studio album by American rock band Primus. It was released on July 8, 1997, by Prawn Song and Interscope Records. It was the band's first album with new drummer Brain, who replaced former drummer Tim Alexander. The album has received a mixed reception from critics and fans.",
+    "source": "https://en.wikipedia.org/wiki/Brown_Album",
+    "musicbrainz_id": "8f72160a-93f2-388f-ab65-89aa83a68a54",
+    "status": "described"
+  },
+  "enuff z'nuff|tweaked": {
+    "artist": "Enuff Z'nuff",
+    "title": "Tweaked",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "Tweaked is the 5th studio album and first independently released collection of new material by American rock band Enuff Z'nuff.",
+    "source": "https://en.wikipedia.org/wiki/Tweaked",
+    "musicbrainz_id": "9a3a5f46-c5c0-3fb7-9e95-e2fd2d50a2dc",
+    "status": "described"
+  },
+  "rage against the machine|renegades": {
+    "artist": "Rage Against The Machine",
+    "title": "Renegades",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "alkaline trio|maybe i'll catch fire": {
+    "artist": "Alkaline Trio",
+    "title": "Maybe I'll Catch Fire",
+    "original_year": "2000",
+    "release_type": "Album",
+    "description": "Maybe I'll Catch Fire is the second studio album by the American punk rock band Alkaline Trio, released on March 14, 2000, on Asian Man Records. Produced by Matt Allison, it was the band's final studio album with founding drummer Glenn Porter and their last album with Asian Man Records.",
+    "source": "https://en.wikipedia.org/wiki/Maybe_I'll_Catch_Fire",
+    "musicbrainz_id": "edeb934b-6d1d-3822-b6d7-e4a1c841ff4e",
+    "status": "described"
+  },
+  "cancer bats|dead set on living": {
+    "artist": "Cancer Bats",
+    "title": "Dead Set On Living",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "freaky fukin weirdoz|extra play": {
+    "artist": "Freaky Fukin Weirdoz",
+    "title": "Extra Play",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "torture squad|devilish": {
+    "artist": "Torture Squad",
+    "title": "Devilish",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "fucked & bound|suffrage": {
+    "artist": "Fucked & Bound",
+    "title": "Suffrage",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "lambrini girls|who let the dogs out": {
+    "artist": "Lambrini Girls",
+    "title": "Who Let the Dogs Out",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "kiss|alive iii": {
+    "artist": "Kiss",
+    "title": "Alive III",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "Alive III is the third live album released by the American hard rock band Kiss in 1993. The recording of Alive III took place over multiple dates during the band's 1992 tour in support of Revenge. It was certified gold in 1994.",
+    "source": "https://en.wikipedia.org/wiki/Alive_III",
+    "musicbrainz_id": "d7f92925-1e33-34cf-869d-1a513eb89705",
+    "status": "described"
+  },
+  "korn|take a look in the mirror": {
+    "artist": "Korn",
+    "title": "Take A Look In The Mirror",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "oasis|(what's the story) morning glory?": {
+    "artist": "Oasis",
+    "title": "(What's The Story) Morning Glory?",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "(What's the Story) Morning Glory? is the second studio album by the English rock band Oasis. Released on 2 October 1995 by Creation Records, it was produced by Owen Morris and the group's lead guitarist and songwriter Noel Gallagher. The structure and arrangement style of the album was a significant departure from the band's previous album, Definitely Maybe (1994). Gallagher's compositions were more focused in balladry and placed more emphasis on \"huge\" choruses and string arrangements. Morning Glory was the group's first album with drummer Alan White, who replaced Tony McCarroll.",
+    "source": "https://en.wikipedia.org/wiki/(What's_the_Story)_Morning_Glory%3F",
+    "musicbrainz_id": "cc7e6348-cc55-31fa-aeb2-748a46a81cb3",
+    "status": "described"
+  },
+  "green day|nimrod.": {
+    "artist": "Green Day",
+    "title": "Nimrod.",
+    "original_year": "1997",
+    "release_type": "Album",
+    "description": "Nimrod is the fifth studio album by the American rock band Green Day, released on October 14, 1997, by Reprise Records. The band began work on the album in the wake of the cancellation of a European tour after the release of their previous album, Insomniac. Recorded at Conway Recording Studios in Los Angeles, the album was written with the intent of creating a set of standalone songs as opposed to a cohesive album. Retrospectively, Nimrod is noted for its musical diversity and experimentation, containing elements of folk, hardcore, surf rock, and ska. Lyrical themes discussed include maturity, personal reflection, and fatherhood.",
+    "source": "https://en.wikipedia.org/wiki/Nimrod_(album)",
+    "musicbrainz_id": "4f1d08f2-d4bd-3ef2-ba72-eb348ae4c332",
     "status": "described"
   }
 }

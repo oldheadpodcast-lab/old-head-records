@@ -4292,12 +4292,12 @@
   "genesis|nursery cryme": {
     "artist": "Genesis",
     "title": "Nursery Cryme",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1971",
+    "release_type": "Album",
+    "description": "Nursery Cryme is the third studio album by the English rock band Genesis. Released on 12 November 1971 on Charisma Records, It was their first to feature drummer/vocalist Phil Collins and guitarist Steve Hackett. The album received a mixed response from critics and was not initially a commercial success; it did not enter the UK chart until 1974, when it reached its peak at No. 39. However, the album was successful in continental Europe, particularly Italy.",
+    "source": "https://en.wikipedia.org/wiki/Nursery_Cryme",
+    "musicbrainz_id": "863a205e-07c3-3930-8561-a23045719466",
+    "status": "described"
   },
   "primus|antipop": {
     "artist": "Primus",
@@ -4322,12 +4322,12 @@
   "korrosive|katastrophic creation": {
     "artist": "Korrosive",
     "title": "Katastrophic Creation",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2024",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "8b065bf4-748b-4775-8ab4-bba206d7da21",
+    "status": "matched"
   },
   "piebald|we are the only friends we have": {
     "artist": "Piebald",
@@ -4402,12 +4402,12 @@
   "rage against the machine|renegades": {
     "artist": "Rage Against The Machine",
     "title": "Renegades",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2000",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "38c1dd77-0116-380c-a4f5-2ea8e13389a3",
+    "status": "matched"
   },
   "alkaline trio|maybe i'll catch fire": {
     "artist": "Alkaline Trio",
@@ -4422,12 +4422,12 @@
   "cancer bats|dead set on living": {
     "artist": "Cancer Bats",
     "title": "Dead Set On Living",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "2012",
+    "release_type": "Album",
+    "description": "Dead Set on Living is the fourth studio album by the Canadian hardcore punk band Cancer Bats. It was released on April 16, 2012 through Hassle Records in Europe, April 17 through Distort Entertainment in Canada, April 20 through Shock Records in Australia and New Zealand, and April 23 through Metal Blade Records in the United States. The album was recorded in December 2011.",
+    "source": "https://en.wikipedia.org/wiki/Dead_Set_on_Living",
+    "musicbrainz_id": "b9dd80cf-c350-4e8b-bc72-41e931272360",
+    "status": "described"
   },
   "freaky fukin weirdoz|extra play": {
     "artist": "Freaky Fukin Weirdoz",
@@ -4442,12 +4442,12 @@
   "torture squad|devilish": {
     "artist": "Torture Squad",
     "title": "Devilish",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2023",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "9b136b22-d60a-4432-aeb8-2dae38bcbc93",
+    "status": "matched"
   },
   "fucked & bound|suffrage": {
     "artist": "Fucked & Bound",
@@ -4462,12 +4462,12 @@
   "lambrini girls|who let the dogs out": {
     "artist": "Lambrini Girls",
     "title": "Who Let the Dogs Out",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2025",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "31e2c201-6167-4eb6-8432-c83c533425ce",
+    "status": "matched"
   },
   "kiss|alive iii": {
     "artist": "Kiss",
@@ -4482,12 +4482,12 @@
   "korn|take a look in the mirror": {
     "artist": "Korn",
     "title": "Take A Look In The Mirror",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "2003",
+    "release_type": "Album",
+    "description": "Take a Look in the Mirror is the sixth studio album by American nu metal band Korn. Released on November 21, 2003, through Epic Records and Immortal Records, it is the last Korn studio album to feature their full original lineup, as their original guitarist Brian \"Head\" Welch left the band in February 2005 until his return in 2013 with the album The Paradigm Shift and original drummer David Silveria left the band after plans to go on hiatus from his career in December 2006 after a year of touring in support of the following album See You on the Other Side released in 2005. It was the last studio album by Korn under the Epic and Immortal labels.",
+    "source": "https://en.wikipedia.org/wiki/Take_a_Look_in_the_Mirror",
+    "musicbrainz_id": "bca3ad60-807d-3577-a9d9-2b1cc70c7d48",
+    "status": "described"
   },
   "oasis|(what's the story) morning glory?": {
     "artist": "Oasis",
@@ -4508,5 +4508,185 @@
     "source": "https://en.wikipedia.org/wiki/Nimrod_(album)",
     "musicbrainz_id": "4f1d08f2-d4bd-3ef2-ba72-eb348ae4c332",
     "status": "described"
+  },
+  "various|wes craven's shocker (the music)": {
+    "artist": "Various",
+    "title": "Wes Craven's Shocker (The Music)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "power trip|precinct 3": {
+    "artist": "Power Trip",
+    "title": "Precinct 3",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "alkaline trio|from here to infirmary": {
+    "artist": "Alkaline Trio",
+    "title": "From Here To Infirmary",
+    "original_year": "2001",
+    "release_type": "Album",
+    "description": "From Here to Infirmary is the third studio album by American punk rock band Alkaline Trio. It was their first album for Vagrant and their only album with Mike Felumlee, who replaced their previous drummer, Glenn Porter. When Felumlee left the band shortly after the album's release, Atom Willard filled in on tour and appeared in the music video for \"Private Eye\", before Derek Grant became their new permanent drummer.",
+    "source": "https://en.wikipedia.org/wiki/From_Here_to_Infirmary",
+    "musicbrainz_id": "2dd61d00-3771-34cf-befa-a75ae2cfd5b8",
+    "status": "described"
+  },
+  "samiam|billy": {
+    "artist": "Samiam",
+    "title": "Billy",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "michael jackson|dangerous": {
+    "artist": "Michael Jackson",
+    "title": "Dangerous",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d6b52521-0dfa-390f-970f-790174c22752",
+    "status": "matched"
+  },
+  "gojira|the way of all flesh": {
+    "artist": "Gojira",
+    "title": "The Way Of All Flesh",
+    "original_year": "2008",
+    "release_type": "Album",
+    "description": "The Way of All Flesh is the fourth studio album by French heavy metal band Gojira. The album was released on 13 October 2008 in Europe via Listenable Records and on 14 October in the US through Prosthetic Records. It sold around 4,200 copies in the United States in its first week of release to debut at number 138 on the Billboard 200 chart. It also reached no. 1 on the Top Heatseekers chart and no. 21 on the Top Independent Albums chart. The album was recorded at the band's home studio while Joe Duplantier produced it. The drums were recorded in Los Angeles and engineered by Logan Mader, who also mixed and mastered the album. The cover features artwork created by vocalist Joe Duplantier, who was responsible for the artwork on past albums.",
+    "source": "https://en.wikipedia.org/wiki/The_Way_of_All_Flesh_(album)",
+    "musicbrainz_id": "3f702793-d03a-3eff-9870-4759bda52e0f",
+    "status": "described"
+  },
+  "genesis|we can't dance": {
+    "artist": "Genesis",
+    "title": "We Can't Dance",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "We Can't Dance is the fourteenth studio album by the English rock band Genesis, released on 11 November 1991 by Virgin Records in the UK and a day later by Atlantic Records in the US. It was the last Genesis album recorded with the drummer and singer Phil Collins before his departure in 1996 to pursue solo projects full time. It was Genesis's first album after touring their previous album, Invisible Touch (1986).",
+    "source": "https://en.wikipedia.org/wiki/We_Can't_Dance",
+    "musicbrainz_id": "1f94530c-4206-3c2f-a3e8-8f9bed86590e",
+    "status": "described"
+  },
+  "spore|giant": {
+    "artist": "Spore",
+    "title": "Giant",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "702cc368-edb0-380f-bf60-45e6c11ab574",
+    "status": "matched"
+  },
+  "korrosive|toxic apokalypse": {
+    "artist": "Korrosive",
+    "title": "Toxic Apokalypse",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "13b8a6a8-dd90-4aaf-ac43-22005cd6d28d",
+    "status": "matched"
+  },
+  "genesis|seconds out": {
+    "artist": "Genesis",
+    "title": "Seconds Out",
+    "original_year": "1977",
+    "release_type": "Album",
+    "description": "Seconds Out is the second live album by the English progressive rock band Genesis. It was released as a double album on 14 October 1977 on Charisma Records, and was their first with touring drummer Chester Thompson and their last with guitarist Steve Hackett. The majority was recorded in June 1977 at the Palais des Sports in Paris during the Wind & Wuthering Tour. One track, \"The Cinema Show\", was recorded in 1976 at the Apollo in Glasgow during their A Trick of the Tail Tour.",
+    "source": "https://en.wikipedia.org/wiki/Seconds_Out",
+    "musicbrainz_id": "e918abf6-2d91-303d-ac53-48fba52c9703",
+    "status": "described"
+  },
+  "maelstrom|step one": {
+    "artist": "Maelstrom",
+    "title": "Step One",
+    "original_year": "1990",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "488334dc-2934-3825-aa0f-1788809fe28f",
+    "status": "matched"
+  },
+  "nirvana|nirvana": {
+    "artist": "Nirvana",
+    "title": "Nirvana",
+    "original_year": "2002",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "5ab32af4-c62e-3cbf-aa8c-c761581d3b94",
+    "status": "matched"
+  },
+  "frehley's comet|second sighting": {
+    "artist": "Frehley's Comet",
+    "title": "Second Sighting",
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "Second Sighting is the third solo album by Ace Frehley and the second and final to use the Frehley's Comet moniker. Due to Frehley's illness and substance abuse during the recording, Tod Howarth took a bigger role in singing and songwriting than on the previous album.",
+    "source": "https://en.wikipedia.org/wiki/Second_Sighting",
+    "musicbrainz_id": "6add18c0-a7ae-3e6d-bc86-fba4c194e1de",
+    "status": "described"
+  },
+  "brown lobster tank|tooth smoke": {
+    "artist": "Brown Lobster Tank",
+    "title": "Tooth Smoke",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "various|a very metal christmas ii": {
+    "artist": "Various",
+    "title": "A Very Metal Christmas II",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "various|a very metal christmas": {
+    "artist": "Various",
+    "title": "A Very Metal Christmas",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "kiss|monster": {
+    "artist": "Kiss",
+    "title": "Monster",
+    "original_year": "2012",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "28c5684e-59e1-400c-81fb-1ceb3d0fdd18",
+    "status": "matched"
+  },
+  "l.a. guns|waking the dead": {
+    "artist": "L.A. Guns",
+    "title": "Waking The Dead",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
   }
 }

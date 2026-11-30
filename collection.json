@@ -1,8 +1,36 @@
 {
   "username": "Vinyl.Date.Night",
-  "last_synced": "2026-11-29T17:54:26.052953+00:00",
-  "count": 2578,
+  "last_synced": "2026-11-30T22:39:01.889306+00:00",
+  "count": 2580,
   "records": [
+    {
+      "id": "4048886",
+      "instance_id": "2210230565",
+      "artist": "Various",
+      "title": "Wes Craven's Shocker (The Music)",
+      "year": "1989",
+      "format": "Vinyl",
+      "label": "SBK Records",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/Hn2qwLx_O3jMdSh6o8-ZRW3SBay7vjawBiw1FPhf0Io/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNDg4/ODYtMTM1MzUyNzM1/MC0xMjM3LmpwZWc.jpeg",
+      "thumb": "https://i.discogs.com/OXZT3Uy_fPzYf4Og5Z98j19lgJt_OUIr_Vk1laB6xTE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNDg4/ODYtMTM1MzUyNzM1/MC0xMjM3LmpwZWc.jpeg",
+      "master_id": 311433
+    },
+    {
+      "id": "39191811",
+      "instance_id": "2210229803",
+      "artist": "Power Trip (3)",
+      "title": "Precinct 3",
+      "year": "2026",
+      "format": "Vinyl",
+      "label": "Blue Grape Music",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/iCI8VyhLV8fKUXnEk5aFHZ0D_HHGgIQkpf6a0crhb14/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTkx/ODExLTE3OTYwNTgx/MTgtNDEyOS5qcGVn.jpeg",
+      "thumb": "https://i.discogs.com/NeIpVTvUgaeMPKkiC1SkBEXuFgAYPnrIrkiaKrdoyaM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTkx/ODExLTE3OTYwNTgx/MTgtNDEyOS5qcGVn.jpeg",
+      "master_id": 4424403
+    },
     {
       "id": "237731",
       "instance_id": "2209522075",

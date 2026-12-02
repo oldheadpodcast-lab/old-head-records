@@ -4542,12 +4542,12 @@
   "samiam|billy": {
     "artist": "Samiam",
     "title": "Billy",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1992",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "8cb46397-9a4c-3025-b783-5f05cc390c35",
+    "status": "matched"
   },
   "michael jackson|dangerous": {
     "artist": "Michael Jackson",
@@ -4682,11 +4682,241 @@
   "l.a. guns|waking the dead": {
     "artist": "L.A. Guns",
     "title": "Waking The Dead",
+    "original_year": "2002",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "cd47b2ed-e017-3f9b-be10-e8372c498bcd",
+    "status": "matched"
+  },
+  "cigar|speed is relative": {
+    "artist": "Cigar",
+    "title": "Speed Is Relative",
+    "original_year": "1999",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "4c0b6d2f-1b29-3ee8-b3ca-a0121507e3b5",
+    "status": "matched"
+  },
+  "l.a. guns|black diamonds": {
+    "artist": "L.A. Guns",
+    "title": "Black Diamonds",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "95e9c8bb-f0c8-45e3-87d3-80cb7b398aaf",
+    "status": "matched"
+  },
+  "selena|amor prohibido": {
+    "artist": "Selena",
+    "title": "Amor Prohibido",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "Amor Prohibido is the fourth studio album by American singer Selena, released on March 22, 1994, by EMI Latin. Having reached a core fan base, the label aimed to broaden her appeal with the next\nstudio release. Finding it challenging to write a follow-up hit after \"Como la Flor\" (1992), Selena's brother A. B. Quintanilla enlisted the assistance from band members Ricky Vela and Pete Astudillo with writing the album's songs. The resulting album has a more mature sound featuring experimental production that blends diverse musical styles from ranchera to hip-hop music. Amor Prohibido is a Tejano cumbia album modernized with a synthesizer-rich delivery using a minimalist style that was quintessential in early 1990s Tejano music.",
+    "source": "https://en.wikipedia.org/wiki/Amor_Prohibido",
+    "musicbrainz_id": "bc5e0495-4db9-3dae-9883-104d5df6b2cc",
+    "status": "described"
+  },
+  "deadbody, tribal gaze|deadbody / tribal gaze": {
+    "artist": "DeadBody, Tribal Gaze",
+    "title": "Deadbody / Tribal Gaze",
     "original_year": "",
     "release_type": "",
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
+  },
+  "melvins|bullhead": {
+    "artist": "Melvins",
+    "title": "Bullhead",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "Bullhead is the third studio album by the American rock band Melvins, released in 1991 through Boner Records.",
+    "source": "https://en.wikipedia.org/wiki/Bullhead_(album)",
+    "musicbrainz_id": "24f055af-fbbf-31a6-a940-bfdb9a82ca4d",
+    "status": "described"
+  },
+  "all|allroy sez .....": {
+    "artist": "All",
+    "title": "Allroy Sez .....",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "melvins|houdini": {
+    "artist": "Melvins",
+    "title": "Houdini",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "Houdini is the fifth studio album by American rock band Melvins, released on September 21, 1993, by Atlantic Records. The album was the band's major label debut after releasing their previous albums through the independent label Boner Records.",
+    "source": "https://en.wikipedia.org/wiki/Houdini_(album)",
+    "musicbrainz_id": "76ce6e14-2938-3653-8fd9-e1f31a33deb2",
+    "status": "described"
+  },
+  "soundgarden|down on the upside": {
+    "artist": "Soundgarden",
+    "title": "Down On The Upside",
+    "original_year": "1996",
+    "release_type": "Album",
+    "description": "Down on the Upside is the fifth studio album by the American rock band Soundgarden, released on May 21, 1996, through A&M Records. Following a worldwide tour in support of its previous album, Superunknown (1994), Soundgarden commenced work on a new album. Self-produced by the band, the music on the album was notably less heavy and dark than the group's preceding albums and featured the band experimenting with new sounds.",
+    "source": "https://en.wikipedia.org/wiki/Down_on_the_Upside",
+    "musicbrainz_id": "3813786b-db5a-369c-83b5-41d68b981d7c",
+    "status": "described"
+  },
+  "all|allroy for prez...": {
+    "artist": "All",
+    "title": "Allroy For Prez...",
+    "original_year": "1988",
+    "release_type": "EP",
+    "description": "Allroy for Prez is an EP by the American punk rock band All, released in 1988 through Cruz Records. Released the same year as the band's debut album, Allroy Sez, the EP was All's final release with their original singer Dave Smalley.",
+    "source": "https://en.wikipedia.org/wiki/Allroy_for_Prez",
+    "musicbrainz_id": "fb2a94a0-9249-3ac1-8ac8-88f8c6d05357",
+    "status": "described"
+  },
+  "deadbody|the requiem": {
+    "artist": "DeadBody",
+    "title": "The Requiem",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "bb1c116a-800b-45b1-9f02-c009502bfee3",
+    "status": "matched"
+  },
+  "galactic cowboys|let it go": {
+    "artist": "Galactic Cowboys",
+    "title": "Let It Go",
+    "original_year": "2000",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "00d82af3-9587-3357-a31c-691cba6633f6",
+    "status": "matched"
+  },
+  "galactic cowboys|the horse that bud bought": {
+    "artist": "Galactic Cowboys",
+    "title": "The Horse That Bud Bought",
+    "original_year": "1997",
+    "release_type": "Album",
+    "description": "The Horse That Bud Bought is the fourth studio album from heavy metal band Galactic Cowboys. The album title comes from the lyrics to the song \"Oregon\". The song is derived from real life events where bassist Monty Colvin and his family sold all of their worldly goods and joined a cult that lived in a commune up in the mountains of Oregon. The cult leader was upset that Monty's father had bought him a horse and told him he had to give it to the whole \"family\".",
+    "source": "https://en.wikipedia.org/wiki/The_Horse_That_Bud_Bought",
+    "musicbrainz_id": "7d0ad3de-a235-37b9-93a5-68d98a676724",
+    "status": "described"
+  },
+  "galactic cowboys|at the end of the day": {
+    "artist": "Galactic Cowboys",
+    "title": "At The End Of The Day",
+    "original_year": "1998",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "1c3db882-4bba-3fa7-8dee-c8db6babbfa5",
+    "status": "matched"
+  },
+  "melvins|ozma": {
+    "artist": "Melvins",
+    "title": "Ozma",
+    "original_year": "1989",
+    "release_type": "Album",
+    "description": "Ozma is the second studio album by the Melvins, released in 1989 through Boner Records. It is the first Melvins album to feature Lori Black on bass guitar and was recorded when the band relocated to San Francisco.",
+    "source": "https://en.wikipedia.org/wiki/Ozma_(album)",
+    "musicbrainz_id": "e0f8bdd4-42d0-3b36-a470-5f3fee2946a3",
+    "status": "described"
+  },
+  "undeath|live…from the grave": {
+    "artist": "Undeath",
+    "title": "Live…From The Grave",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "f5b58648-a830-4bed-83d5-d76f51910003",
+    "status": "matched"
+  },
+  "all (2), descendents|live plus one": {
+    "artist": "All (2), Descendents",
+    "title": "Live Plus One",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "melvins|stoner witch": {
+    "artist": "Melvins",
+    "title": "Stoner Witch",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "Stoner Witch is the seventh studio album by American rock band Melvins, released on October 18, 1994, by Atlantic Records. It is their second release for the label.",
+    "source": "https://en.wikipedia.org/wiki/Stoner_Witch",
+    "musicbrainz_id": "04066384-affd-32ce-9b6f-ac4a97c07671",
+    "status": "described"
+  },
+  "melvins|(a) senile animal": {
+    "artist": "Melvins",
+    "title": "(A) Senile Animal",
+    "original_year": "2006",
+    "release_type": "Album",
+    "description": "(A) Senile Animal is the fifteenth album by the American rock band Melvins, released on October 10, 2006 on Ipecac Recordings. After bassist Kevin Rutmanis' departure the two remaining members of the Melvins joined forces with Big Business, a duo consisting of Jared Warren on bass and Coady Willis on drums.",
+    "source": "https://en.wikipedia.org/wiki/(A)_Senile_Animal",
+    "musicbrainz_id": "3e9f5335-149c-302f-8eec-70e86edfebd3",
+    "status": "described"
+  },
+  "melvins|tarantula heart": {
+    "artist": "Melvins",
+    "title": "Tarantula Heart",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "Tarantula Heart is the 27th studio album by the American rock band the Melvins, released on April 19, 2024, via Ipecac Recordings. The first session took place in May 2022 with drummer / synthesist Roy Mayorga, and the second happened in January 2023 with guitarist Gary Chester.",
+    "source": "https://en.wikipedia.org/wiki/Tarantula_Heart",
+    "musicbrainz_id": "0da7f608-1403-465f-b573-34eb2bf40ba9",
+    "status": "described"
+  },
+  "ministry|the land of rape and honey": {
+    "artist": "Ministry",
+    "title": "The Land Of Rape And Honey",
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "The Land of Rape and Honey is the third studio album by American industrial metal band Ministry, released on October 11, 1988, by Sire Records. This is the first Ministry album to include bassist Paul Barker and marks a departure from the band's previous two synthpop and EBM records. It incorporates heavy metal guitars and industrial music influences, and Al Jourgensen uses distorted vocals in his natural accent, rather than the faux British accent of previous albums. The resulting sound was influential in the industrial metal genre and is Jourgensen's favorite Ministry album. The album was certified gold by the RIAA in January 1996.",
+    "source": "https://en.wikipedia.org/wiki/The_Land_of_Rape_and_Honey",
+    "musicbrainz_id": "7a18b986-afcc-359c-add1-7aa3a79104a2",
+    "status": "described"
+  },
+  "fugazi|instrument soundtrack": {
+    "artist": "Fugazi",
+    "title": "Instrument Soundtrack",
+    "original_year": "1999",
+    "release_type": "Album",
+    "description": "Instrument Soundtrack is a 1999 soundtrack album by the American post-hardcore band Fugazi. It serves as the score for Jem Cohen's documentary film Instrument (1999), which follows the band.",
+    "source": "https://en.wikipedia.org/wiki/Instrument_Soundtrack",
+    "musicbrainz_id": "8525edf9-61aa-3500-8627-34ca597fed29",
+    "status": "described"
+  },
+  "various|airheads - original soundtrack album": {
+    "artist": "Various",
+    "title": "Airheads - Original Soundtrack Album",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "winger|winger": {
+    "artist": "Winger",
+    "title": "Winger",
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d38060fb-6eba-3152-8010-d9e211c0f3aa",
+    "status": "matched"
   }
 }

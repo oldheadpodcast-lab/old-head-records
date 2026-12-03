@@ -4918,5 +4918,255 @@
     "source": "",
     "musicbrainz_id": "d38060fb-6eba-3152-8010-d9e211c0f3aa",
     "status": "matched"
+  },
+  "nofx|22 songs that weren't good enough to go on our other records": {
+    "artist": "NOFX",
+    "title": "22 Songs That Weren't Good Enough To Go On Our Other Records",
+    "original_year": "2002",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "33bb01ea-38d0-371d-9701-0099a9fa5b8b",
+    "status": "matched"
+  },
+  "q and not u|power": {
+    "artist": "Q And Not U",
+    "title": "Power",
+    "original_year": "2004",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "da2420c1-0aeb-3e67-ac0f-a16363625769",
+    "status": "matched"
+  },
+  "pailhead|trait": {
+    "artist": "Pailhead",
+    "title": "Trait",
+    "original_year": "1988",
+    "release_type": "EP",
+    "description": "Trait is the sole extended play by American industrial rock band Pailhead. The original EP was released in 1988, containing the first four songs in a slightly different order. When re-released on CD in the early 1990s, the group's first single was added as a bonus.",
+    "source": "https://en.wikipedia.org/wiki/Trait_(album)",
+    "musicbrainz_id": "aac84b21-e145-3ad5-8213-990dc992bd6c",
+    "status": "described"
+  },
+  "rollkicker laydown|rollkicker laydown": {
+    "artist": "Rollkicker Laydown",
+    "title": "Rollkicker Laydown",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "sunny day real estate|the rising tide": {
+    "artist": "Sunny Day Real Estate",
+    "title": "The Rising Tide",
+    "original_year": "2000",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d964aea2-5250-3b71-a561-16829da8e00e",
+    "status": "matched"
+  },
+  "descendents|enjoy!": {
+    "artist": "Descendents",
+    "title": "Enjoy!",
+    "original_year": "1986",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "54e7a7cb-78f5-38cc-b515-bbd3d77f9c79",
+    "status": "matched"
+  },
+  "pailhead|i will refuse": {
+    "artist": "Pailhead",
+    "title": "I Will Refuse",
+    "original_year": "1987",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "0ef115d8-7883-4512-9834-6f8c298535a9",
+    "status": "matched"
+  },
+  "fugazi|margin walker": {
+    "artist": "Fugazi",
+    "title": "Margin Walker",
+    "original_year": "1989",
+    "release_type": "EP",
+    "description": "Margin Walker is the second EP by the American post-hardcore band Fugazi. It was originally released in June 1989 on vinyl and again in the same year on the compilation release 13 Songs along with the debut EP Fugazi. The 12\" vinyl went out of print, but was remastered and reissued by Dischord Records in October 2009.",
+    "source": "https://en.wikipedia.org/wiki/Margin_Walker",
+    "musicbrainz_id": "0cd03748-df2f-322f-985b-cb03079ff483",
+    "status": "described"
+  },
+  "madonna|burning up / physical attraction": {
+    "artist": "Madonna",
+    "title": "Burning Up / Physical Attraction",
+    "original_year": "1983",
+    "release_type": "Single",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "3df3ca6c-b503-4778-8a74-6617a1395e91",
+    "status": "matched"
+  },
+  "tar|jackson": {
+    "artist": "Tar",
+    "title": "Jackson",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "3077cbff-ed50-37d2-ac0f-a22786c5d0fa",
+    "status": "matched"
+  },
+  "sacred reich|heal": {
+    "artist": "Sacred Reich",
+    "title": "Heal",
+    "original_year": "1996",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "3d1c2942-79e3-34b1-9915-e3c8467ce80b",
+    "status": "matched"
+  },
+  "madonna|live to tell": {
+    "artist": "Madonna",
+    "title": "Live To Tell",
+    "original_year": "1996",
+    "release_type": "Other",
+    "description": "\"Live to Tell\" is a song by American singer Madonna from her third studio album, True Blue (1986). Patrick Leonard originally composed the music for the film Fire with Fire (1986), but following its rejection by Paramount Pictures, Madonna wrote lyrics for it and suggested its use in At Close Range (1986), a crime drama starring her then-husband Sean Penn. Co-produced by Madonna and Leonard, \"Live to Tell\" was released on March 26, 1986, as the lead single from True Blue. A slow, atmospheric pop ballad, the song features synthesizers, electric piano, guitar, and a restrained vocal delivery. Its lyrics explore secrecy, emotional suffering, and resilience, drawing on both the film's themes and Madonna's childhood experiences.",
+    "source": "https://en.wikipedia.org/wiki/Live_to_Tell",
+    "musicbrainz_id": "f51e0eee-768e-32b5-85fb-db82aac67b58",
+    "status": "described"
+  },
+  "madonna|like a virgin": {
+    "artist": "Madonna",
+    "title": "Like A Virgin",
+    "original_year": "1984",
+    "release_type": "Album",
+    "description": "Like a Virgin is the second studio album by American singer and songwriter Madonna. It was released on November 12, 1984, by Sire Records. Following the success of her 1983 eponymous debut album, Madonna was eager to start working on its follow-up. She selected Nile Rodgers to produce the album due to his work on Let's Dance (1983) by David Bowie, of which she was a fan. To ensure it was exactly as she envisioned it, Madonna chose all the songs for the album: she penned five of her own, four of which were co-written with former boyfriend and collaborator Stephen Bray, and four were written by other artists. Recording sessions took place at Power Station studio in New York City. Rodgers enlisted the help of his former Chic bandmates Bernard Edwards and Tony Thompson.",
+    "source": "https://en.wikipedia.org/wiki/Like_a_Virgin_(album)",
+    "musicbrainz_id": "b69580b9-7050-3994-b544-4407a22c097a",
+    "status": "described"
+  },
+  "madonna|dress you up": {
+    "artist": "Madonna",
+    "title": "Dress You Up",
+    "original_year": "1985",
+    "release_type": "Single",
+    "description": "\"Dress You Up\" is a song by American singer Madonna from her second studio album, Like a Virgin (1984). Written by Andrea LaRusso and Peggy Stanziale and produced by Nile Rodgers, it was released by Sire Records on July 31, 1985, as the album's fourth and final single. A dance-pop track with elements of electropop, the song combines disco-influenced rhythms, synthesizers, and guitars with lyrics that use fashion as a metaphor for romantic desire.",
+    "source": "https://en.wikipedia.org/wiki/Dress_You_Up",
+    "musicbrainz_id": "b5929b15-94f2-42cf-a1ba-6266a08e2540",
+    "status": "described"
+  },
+  "madonna|crazy for you": {
+    "artist": "Madonna",
+    "title": "Crazy For You",
+    "original_year": "1985",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "2d5faff4-ae9d-47b0-b9d2-c08bd865536a",
+    "status": "matched"
+  },
+  "madonna|causing a commotion": {
+    "artist": "Madonna",
+    "title": "Causing A Commotion",
+    "original_year": "1987",
+    "release_type": "Single",
+    "description": "\"Causing a Commotion\" is a song by American singer Madonna from the soundtrack to the 1987 film Who's That Girl. Written and produced by Madonna and Stephen Bray, it is an uptempo dance-pop track with a prominent bassline and layered vocal harmonies. Its lyrics explore romantic tension and media scrutiny, drawing in part on Madonna's marriage to actor Sean Penn and her role in the film, while also referencing her 1985 single \"Into the Groove\". The song was released as the soundtrack's second single on August 25, 1987, following early airplay on American radio.",
+    "source": "https://en.wikipedia.org/wiki/Causing_a_Commotion",
+    "musicbrainz_id": "720a4c56-ce3e-3ffd-908e-7065d711b148",
+    "status": "described"
+  },
+  "ghost|popestar": {
+    "artist": "Ghost",
+    "title": "Popestar",
+    "original_year": "2016",
+    "release_type": "EP",
+    "description": "Popestar is the second EP by the Swedish rock band Ghost. It consists mainly of covers and was produced by Tom Dalgety. The EP was released on 16 September 2016, by Loma Vista Recordings. The band began the Popestar Tour of North America following its release.",
+    "source": "https://en.wikipedia.org/wiki/Popestar",
+    "musicbrainz_id": "a555d6b8-1086-458e-a638-c84eb25b262d",
+    "status": "described"
+  },
+  "ghost|meliora": {
+    "artist": "Ghost",
+    "title": "Meliora",
+    "original_year": "2015",
+    "release_type": "Album",
+    "description": "Meliora is the third studio album by the Swedish rock band Ghost. The album was produced by Klas Åhlund and released on August 21, 2015. The album was generally well received, placing on several music publications' lists of the best heavy metal albums of the year and winning Best Hard Rock/Metal Album at the 2015 Grammis Awards. The lead single \"Cirice\" won the 2016 Grammy Award for Best Metal Performance. In September 2016, the band released a special edition of the album, called Meliora Redux.",
+    "source": "https://en.wikipedia.org/wiki/Meliora_(album)",
+    "musicbrainz_id": "02be3272-739c-46a4-9668-1d7dab9cc17e",
+    "status": "described"
+  },
+  "judas priest|turbo lover (hi-octane mix)": {
+    "artist": "Judas Priest",
+    "title": "Turbo Lover (Hi-Octane Mix)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "radiohead|kid a": {
+    "artist": "Radiohead",
+    "title": "Kid A",
+    "original_year": "2000",
+    "release_type": "Album",
+    "description": "Kid A is the fourth studio album by the English rock band Radiohead, released on 2 October 2000 by Parlophone. It was recorded with their producer, Nigel Godrich, in Paris, Copenhagen, Gloucestershire and Oxfordshire. Departing from their earlier sound, Radiohead incorporated influences from electronic music, krautrock, jazz and 20th-century classical music, with a wider range of instruments and effects. The singer, Thom Yorke, wrote abstract lyrics, cutting up phrases and assembling them at random.",
+    "source": "https://en.wikipedia.org/wiki/Kid_A",
+    "musicbrainz_id": "e75c0549-ad55-39e3-8025-c72c5d4a3c5d",
+    "status": "described"
+  },
+  "the psychedelic furs|forever now": {
+    "artist": "The Psychedelic Furs",
+    "title": "Forever Now",
+    "original_year": "1982",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "3e57a062-8b5f-33b2-9ea5-694976da9d7d",
+    "status": "matched"
+  },
+  "mastodon|call of the mastodon": {
+    "artist": "Mastodon",
+    "title": "Call Of The Mastodon",
+    "original_year": "2006",
+    "release_type": "Album",
+    "description": "Call of the Mastodon is a compilation album of early recordings from the American metal band Mastodon. It was released on February 7, 2006, by Relapse Records.",
+    "source": "https://en.wikipedia.org/wiki/Call_of_the_Mastodon",
+    "musicbrainz_id": "651ef42c-7f7f-3688-ba2b-7bc91bce5182",
+    "status": "described"
+  },
+  "jack white|no name": {
+    "artist": "Jack White",
+    "title": "No Name",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "No Name is the sixth studio album by American rock musician Jack White. It was initially surprise released on vinyl on July 19, 2024, as a gift to customers of Third Man Records, before a wider digital release on August 2, 2024. The record was written, recorded, and produced entirely by White at Third Man Studio in Nashville, Tennessee. Musically, it is a garage rock, blues rock, and punk blues album.",
+    "source": "https://en.wikipedia.org/wiki/No_Name_(album)",
+    "musicbrainz_id": "5ef2a512-3680-4661-bfea-870cb8bf6507",
+    "status": "described"
+  },
+  "tv on the radio|young liars": {
+    "artist": "TV On The Radio",
+    "title": "Young Liars",
+    "original_year": "2003",
+    "release_type": "EP",
+    "description": "Young Liars is the first major release by the New York City band TV on the Radio. Released in 2003 on Touch & Go Records, the EP helped establish the band's distinctive blending of electronica, doo wop, post-rock, and avant-garde styles. The release featured the single \"Staring at the Sun,\" which would later be remixed and reissued in their full-length album Desperate Youth, Blood Thirsty Babes. It ends with an unlisted fifth track which is an a cappella version of the Pixies song \"Mr. Grieves\".",
+    "source": "https://en.wikipedia.org/wiki/Young_Liars",
+    "musicbrainz_id": "4d51381f-1599-3548-9b06-b0a15f5c7ae1",
+    "status": "described"
+  },
+  "gojira|fortitude": {
+    "artist": "Gojira",
+    "title": "Fortitude",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "Fortitude is the seventh studio album by French heavy metal band Gojira. The album was released on 30 April 2021 through Roadrunner Records. Recorded at the band's studio in New York City, it was produced by lead vocalist Joe Duplantier, mixed by Andy Wallace and mastered by Ted Jensen.",
+    "source": "https://en.wikipedia.org/wiki/Fortitude_(album)",
+    "musicbrainz_id": "80f680f2-7aeb-4b30-a40b-e6c1e06a010c",
+    "status": "described"
   }
 }

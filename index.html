@@ -327,20 +327,22 @@ async function createStatsImage(list){
  ctx.fillStyle='#0a0a0c';ctx.fillRect(0,0,1200,1600);ctx.strokeStyle='#e3262e';ctx.lineWidth=16;ctx.strokeRect(8,8,1184,1584);
  heavyText(ctx,'SPIN STATS',600,100,1080,90,'#e3262e');
  drawFittedText(ctx,historyPeriod(list),600,180,1080,38,'#eee');
- heavyText(ctx,st.total,600,300,1050,120,'#f5f5f5');heavyText(ctx,'TOTAL SPINS',600,390,1050,36,'#e3262e');
- const rows=[['MOST PLAYED ARTIST',st.artist],...(st.album?[['MOST PLAYED ALBUM',st.album]]:[]),['MOST PLAYED RELEASE YEAR',st.year]];
- const height=740/rows.length;
+ heavyText(ctx,st.total,600,300,1050,120,'#f5f5f5');heavyText(ctx,st.total===1?'TOTAL SPIN':'TOTAL SPINS',600,390,1050,36,'#e3262e');
+ const rows=[['MOST PLAYED ARTIST',st.artist],...(st.album?[['MOST PLAYED ALBUM',st.album]]:[]),...(st.year?[['MOST PLAYED RELEASE YEAR',st.year]]:[])];
+ const height=790/rows.length;
  rows.forEach(([label,v],i)=>{
- const y=450+i*height;ctx.fillStyle='#e3262e';ctx.fillRect(100,y,1000,3);
- heavyText(ctx,label,600,y+42,1000,36,'#e3262e');
- if(!v){drawFittedText(ctx,'No verified years',600,y+110,1000,44,'#eee');return}
+ const y=440+i*height;ctx.fillStyle='#e3262e';ctx.fillRect(100,y,1000,3);
  const names=v.labels.length<=2?v.labels:v.labels.slice(0,2).concat('+'+(v.labels.length-2)+' more tied');
- names.forEach((name,j)=>drawFittedText(ctx,name,600,y+86+j*34,1000,names.length>1?30:48,'#f5f5f5','900'));
- drawFittedText(ctx,v.count+' spins'+(v.labels.length>1?' each · '+v.labels.length+' tied':''),600,y+height-22,1000,30,'#aaa');
+ const center=y+height/2,step=names.length>1?36:58;
+ heavyText(ctx,label,600,center-(names.length-1)*step/2-64,1000,36,'#e3262e');
+ names.forEach((name,j)=>heavyText(ctx,name,600,center+(j-(names.length-1)/2)*step,1000,names.length>1?36:Math.min(68,height*.23),'#f5f5f5'));
+ drawFittedText(ctx,v.count+(v.count===1?' spin':' spins')+(v.labels.length>1?' each · '+v.labels.length+' tied':''),600,center+(names.length-1)*step/2+56,1000,32,'#aaa');
  });
- heavyText(ctx,st.albums+' UNIQUE ALBUMS',600,1240,1050,42,'#f5f5f5');
- heavyText(ctx,st.artists+' UNIQUE ARTISTS',600,1300,1050,42,'#f5f5f5');
- drawFittedText(ctx,st.known+' of '+st.total+' spins have verified original years',600,1360,1050,28,'#aaa');
+ ctx.fillStyle='#e3262e';ctx.fillRect(100,1230,1000,3);
+ heavyText(ctx,st.albums,330,1290,450,58,'#f5f5f5');
+ heavyText(ctx,st.artists,870,1290,450,58,'#f5f5f5');
+ heavyText(ctx,st.albums===1?'UNIQUE ALBUM':'UNIQUE ALBUMS',330,1350,450,30,'#aaaab2');
+ heavyText(ctx,st.artists===1?'UNIQUE ARTIST':'UNIQUE ARTISTS',870,1350,450,30,'#aaaab2');
  ctx.fillStyle='#e3262e';ctx.fillRect(100,1410,1000,4);historyBrand(ctx,1480);
  drawFittedText(ctx,'The next spin awaits.',600,1550,1080,25,'#aaa');
  return new Promise((resolve,reject)=>c.toBlob(v=>v?resolve(v):reject(Error('Stats image unavailable')),'image/png'));

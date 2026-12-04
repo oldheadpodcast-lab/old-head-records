@@ -5192,12 +5192,12 @@
   "nofx|the war on errorism": {
     "artist": "NOFX",
     "title": "The War On Errorism",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "2003",
+    "release_type": "Album",
+    "description": "The War on Errorism is the ninth studio album by the American punk rock band NOFX. It was released on May 6, 2003, through Fat Wreck Chords.",
+    "source": "https://en.wikipedia.org/wiki/The_War_on_Errorism",
+    "musicbrainz_id": "5694c92c-b074-32a1-8770-1a216d3110c3",
+    "status": "described"
   },
   "korn|untouchables": {
     "artist": "Korn",
@@ -5327,7 +5327,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "the dillinger escape plan|option paralysis": {
     "artist": "The Dillinger Escape Plan",
@@ -5417,6 +5417,236 @@
     "description": "Tortured Existence is the debut album by American thrash metal band Demolition Hammer. It was released on August 27, 1990, in Europe and on February 12, 1991, in the US by Century Media Records.",
     "source": "https://en.wikipedia.org/wiki/Tortured_Existence",
     "musicbrainz_id": "a09faf80-7f3d-3cd3-b0a8-17ffc673b872",
+    "status": "described"
+  },
+  "pop unknown|if arsenic fails, try algebra": {
+    "artist": "Pop Unknown",
+    "title": "If Arsenic Fails, Try Algebra",
+    "original_year": "1999",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "069099cb-9f15-321d-9927-016634949d03",
+    "status": "matched"
+  },
+  "pop unknown|summer season kills": {
+    "artist": "Pop Unknown",
+    "title": "Summer Season Kills",
+    "original_year": "1999",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "eed37c26-6bf6-31e9-996c-ed8fb1eddb08",
+    "status": "matched"
+  },
+  "course of empire|initiation": {
+    "artist": "Course Of Empire",
+    "title": "Initiation",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "0350a2a9-37f2-434c-94a8-f75013139ad8",
+    "status": "matched"
+  },
+  "nofx|pump up the valuum": {
+    "artist": "NOFX",
+    "title": "Pump Up The Valuum",
+    "original_year": "2000",
+    "release_type": "Album",
+    "description": "Pump Up the Valuum is the eighth studio album by the American punk rock band NOFX. It was released on June 13, 2000, on Epitaph Records, their last through the company.",
+    "source": "https://en.wikipedia.org/wiki/Pump_Up_the_Valuum",
+    "musicbrainz_id": "a6b6254a-59ed-3667-b5e2-c11fe7811bf6",
+    "status": "described"
+  },
+  "kid dynamite|shorter, faster, louder": {
+    "artist": "Kid Dynamite",
+    "title": "Shorter, Faster, Louder",
+    "original_year": "2000",
+    "release_type": "Album",
+    "description": "Shorter, Faster, Louder is the second album by the Philadelphia hardcore punk band Kid Dynamite. Their final album, it was released in 2000 by Jade Tree.",
+    "source": "https://en.wikipedia.org/wiki/Shorter%2C_Faster%2C_Louder",
+    "musicbrainz_id": "cf19cf52-284f-3a95-a844-0269478e868e",
+    "status": "described"
+  },
+  "beastie boys|ill communication": {
+    "artist": "Beastie Boys",
+    "title": "Ill Communication",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "Ill Communication is the fourth studio album by the American hip-hop group Beastie Boys, released on May 23, 1994, by Grand Royal and Capitol Records. Co-produced by Beastie Boys and Mario Caldato, Jr., it is among the band's most varied releases, drawing from hip-hop, punk rock, jazz, and funk, and continues their trend away from sampling and towards live instruments, which began with their previous release, Check Your Head (1992). The album features musical contributions from Money Mark, Eric Bobo and Amery \"AWOL\" Smith, and vocal contributions from Q-Tip and Biz Markie. Beastie Boys were influenced by Miles Davis's jazz rock albums On the Corner (1972) and Agharta (1975) while recording Ill Communication.",
+    "source": "https://en.wikipedia.org/wiki/Ill_Communication",
+    "musicbrainz_id": "1134696c-1078-3c38-bcaa-4ee7c320670a",
+    "status": "described"
+  },
+  "blink-182|the mark, tom and travis show (the enema strikes back!)": {
+    "artist": "Blink-182",
+    "title": "The Mark, Tom And Travis Show (The Enema Strikes Back!)",
+    "original_year": "2000",
+    "release_type": "Album",
+    "description": "The Mark, Tom, and Travis Show  is a live album by American rock band Blink-182. It was released on November 7, 2000, by MCA Records. Blink-182 had risen to fame at the turn of the millennium on the strength of its third album, Enema of the State, which went multiplatinum. Capturing the band's stage show—known for its irreverent humor—with a live release was designed to satisfy fans between new studio albums. The album was recorded over two nights at performances in their native California, on the group's inaugural arena tour.",
+    "source": "https://en.wikipedia.org/wiki/The_Mark%2C_Tom%2C_and_Travis_Show_(The_Enema_Strikes_Back!)",
+    "musicbrainz_id": "916dacf4-041d-382f-bdd6-e8bd24c8b83e",
+    "status": "described"
+  },
+  "therapy?|nurse": {
+    "artist": "Therapy?",
+    "title": "Nurse",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "Nurse is the first major label album released by the rock band Therapy?, released in 1992 on A&M Records.",
+    "source": "https://en.wikipedia.org/wiki/Nurse_(album)",
+    "musicbrainz_id": "d35bb253-9284-3405-a99f-a38ffd0d1336",
+    "status": "described"
+  },
+  "judas priest|priest... live!": {
+    "artist": "Judas Priest",
+    "title": "Priest... Live!",
+    "original_year": "1987",
+    "release_type": "Album",
+    "description": "Priest...Live! is the second live album by English heavy metal band Judas Priest, recorded at The Omni, Atlanta, Georgia on 15 June 1986 and the Reunion Arena, Dallas, Texas on 27 June 1986, and released in the UK on 1 June 1987.",
+    "source": "https://en.wikipedia.org/wiki/Priest...Live!",
+    "musicbrainz_id": "d8265f7e-6463-328b-bbe4-d863174db3fe",
+    "status": "described"
+  },
+  "therapy?|troublegum": {
+    "artist": "Therapy?",
+    "title": "Troublegum",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "Troublegum is the fourth studio album by the Northern Irish rock band Therapy?, released on 7 February 1994 by A&M Records. The album features a more punk-oriented style after the success of \"Screamager\", and is compared to Stiff Little Fingers and the Undertones after the band's previous noise rock-influenced works. It was promoted with several singles, most of which received promo videos. Troublegum is the band's most successful album, selling over one million copies worldwide; Kerrang! rated it as the best album of 1994.",
+    "source": "https://en.wikipedia.org/wiki/Troublegum",
+    "musicbrainz_id": "a7fe04fa-0f36-3c18-9e63-25b55d33fca6",
+    "status": "described"
+  },
+  "primus|miscellaneous debris": {
+    "artist": "Primus",
+    "title": "Miscellaneous Debris",
+    "original_year": "1992",
+    "release_type": "EP",
+    "description": "Miscellaneous Debris is an EP of five cover songs by Primus, released on March 12, 1992. The EP is the first release by the band to feature Les Claypool playing his fretless six-string Carl Thompson bass, nicknamed the \"Rainbow Bass\".",
+    "source": "https://en.wikipedia.org/wiki/Miscellaneous_Debris",
+    "musicbrainz_id": "6cc709ff-6e6d-3219-ae58-ef7f0f546773",
+    "status": "described"
+  },
+  "refused|the shape of punk to come (a chimerical bombination in 12 bursts)": {
+    "artist": "Refused",
+    "title": "The Shape Of Punk To Come (A Chimerical Bombination In 12 Bursts)",
+    "original_year": "1998",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "8a3b8b22-7eef-3d3a-9cec-90b2ae712bcb",
+    "status": "matched"
+  },
+  "soundgarden|screaming life / fopp": {
+    "artist": "Soundgarden",
+    "title": "Screaming Life / Fopp",
+    "original_year": "1990",
+    "release_type": "Album",
+    "description": "Screaming Life/Fopp is a compilation album by the American rock band Soundgarden that combines their debut EPs in their entirety into a single release. It was originally released on May 11, 1990, through Sub Pop Records. Sub Pop later remastered and reissued the album on November 24, 2013.",
+    "source": "https://en.wikipedia.org/wiki/Screaming_Life%2FFopp",
+    "musicbrainz_id": "f72610aa-be6b-37dd-b068-b21d07bb717d",
+    "status": "described"
+  },
+  "ghost|ceremony and devotion": {
+    "artist": "Ghost",
+    "title": "Ceremony And Devotion",
+    "original_year": "2017",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "c666656e-6fa1-47d1-ae33-871d7c2ef44f",
+    "status": "matched"
+  },
+  "blink-182|enema of the state": {
+    "artist": "Blink-182",
+    "title": "Enema Of The State",
+    "original_year": "1999",
+    "release_type": "Album",
+    "description": "Enema of the State is the third studio album by the American rock band Blink-182, released on June 1, 1999, by MCA Records. The band formed in Southern California, earning an early fanbase with their fast tempos, catchy hooks, and trademark irreverence. The band gained greater visibility after releasing their second album, Dude Ranch (1997), which featured the modern rock hit \"Dammit\". For its follow-up, the band recruited veteran producer Jerry Finn, who became a key creative partner and an important figure in defining their sound. It also marked their first recording with drummer Travis Barker, whose speed, precision, and versatility helped elevate their musicianship.",
+    "source": "https://en.wikipedia.org/wiki/Enema_of_the_State",
+    "musicbrainz_id": "cd367c59-eb86-384b-bbc7-62f6d2d677b9",
+    "status": "described"
+  },
+  "green day|dookie": {
+    "artist": "Green Day",
+    "title": "Dookie",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "Dookie is the third studio album by the American rock band Green Day, released on February 1, 1994, by Reprise Records. The band's first collaboration with producer Rob Cavallo, it was recorded in 1993 at Fantasy Studios in Berkeley, California and Music Grinder Studio in Hollywood, California. Written mostly by the singer and guitarist Billie Joe Armstrong, the album is largely based on his personal experiences and includes themes such as boredom, anxiety, relationships, and sexuality. It was promoted with four singles: \"Longview\", \"Basket Case\", a re-recorded version of \"Welcome to Paradise\", and \"When I Come Around\".",
+    "source": "https://en.wikipedia.org/wiki/Dookie",
+    "musicbrainz_id": "314cffd4-daa5-3337-85e5-e54165a96113",
+    "status": "described"
+  },
+  "ghost|if you have ghost": {
+    "artist": "Ghost",
+    "title": "If You Have Ghost",
+    "original_year": "2013",
+    "release_type": "EP",
+    "description": "If You Have Ghost is the first EP by the Swedish rock band Ghost. It was produced by Dave Grohl and released on 20 November 2013 by Republic Records. Four of the five tracks are covers of other acts; \"I'm a Marionette\" and \"Waiting for the Night\" were originally released on various editions of Ghost's second album, Infestissumam, while the two others were newly recorded. The titular track is a cover of If You Have Ghosts from the 1981 album The Evil One, written by Roky Erickson during his incarceration in a Rusk State sanatorium. The fifth is a live recording of Ghost's own \"Secular Haze\" from the band's performance of 28 July 2013 at Music Hall of Williamsburg in New York City.",
+    "source": "https://en.wikipedia.org/wiki/If_You_Have_Ghost",
+    "musicbrainz_id": "4a5ff916-24ef-45f7-8d84-23ed18bb02dc",
+    "status": "described"
+  },
+  "primus|tales from the punchbowl": {
+    "artist": "Primus",
+    "title": "Tales From The Punchbowl",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "Tales from the Punchbowl is the fourth studio album by the American rock band Primus, released on June 6, 1995. It was the band's last album with Tim Alexander before he rejoined Primus seven years later, and again in September 2013. It was certified Gold on July 20, 1995.",
+    "source": "https://en.wikipedia.org/wiki/Tales_from_the_Punchbowl",
+    "musicbrainz_id": "8e1055fe-66e7-3c2b-983e-c58675666fb3",
+    "status": "described"
+  },
+  "obscene|agony & wounds": {
+    "artist": "Obscene",
+    "title": "Agony & Wounds",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "c767f083-cbd7-4c8d-9b87-a70575fa5c9c",
+    "status": "matched"
+  },
+  "ghost|phantomime": {
+    "artist": "Ghost",
+    "title": "Phantomime",
+    "original_year": "2023",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "4b25918e-36b1-4741-b804-792faf7658c2",
+    "status": "matched"
+  },
+  "bad religion|stranger than fiction": {
+    "artist": "Bad Religion",
+    "title": "Stranger Than Fiction",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "6415981c-4a20-3035-8817-7bf5a5398035",
+    "status": "matched"
+  },
+  "ghost|rite here rite now (original motion picture soundtrack)": {
+    "artist": "Ghost",
+    "title": "Rite Here Rite Now (Original Motion Picture Soundtrack)",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "9f69c994-71f1-4a50-b0b3-db98e44468b5",
+    "status": "matched"
+  },
+  "sugar|file under: easy listening": {
+    "artist": "Sugar",
+    "title": "File Under: Easy Listening",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "File Under: Easy Listening is the second and final studio album by Sugar.",
+    "source": "https://en.wikipedia.org/wiki/File_Under%3A_Easy_Listening",
+    "musicbrainz_id": "81056119-f9f4-383a-b808-b1cb656069c7",
     "status": "described"
   }
 }

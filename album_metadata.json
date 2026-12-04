@@ -5168,5 +5168,255 @@
     "source": "https://en.wikipedia.org/wiki/Fortitude_(album)",
     "musicbrainz_id": "80f680f2-7aeb-4b30-a40b-e6c1e06a010c",
     "status": "described"
+  },
+  "broken teeth|guilty pleasure": {
+    "artist": "Broken Teeth",
+    "title": "Guilty Pleasure",
+    "original_year": "2002",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "5aff7add-d16f-330f-a1db-429a54e4da8e",
+    "status": "matched"
+  },
+  "judas priest|unleashed in the east (live in japan)": {
+    "artist": "Judas Priest",
+    "title": "Unleashed In The East (Live In Japan)",
+    "original_year": "1979",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "fc646256-f2f1-3c51-8004-0b6b1efe50c4",
+    "status": "matched"
+  },
+  "nofx|the war on errorism": {
+    "artist": "NOFX",
+    "title": "The War On Errorism",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "korn|untouchables": {
+    "artist": "Korn",
+    "title": "Untouchables",
+    "original_year": "2002",
+    "release_type": "Album",
+    "description": "Untouchables is the fifth studio album by American nu metal band Korn. The album was officially released on June 11, 2002, and featured the Grammy-winning single \"Here to Stay\". Untouchables debuted at number two on the Billboard 200 with 495,991 copies sold during its first week, second only to Eminem's The Eminem Show. The album received positive reviews from music critics. It was certified platinum on July 11, 2002, and has sold at least 1.4 million copies in the United States.",
+    "source": "https://en.wikipedia.org/wiki/Untouchables_(album)",
+    "musicbrainz_id": "4041334a-fdca-3a73-878e-8513b464a88d",
+    "status": "described"
+  },
+  "the blood brothers|crimes": {
+    "artist": "The Blood Brothers",
+    "title": "Crimes",
+    "original_year": "2004",
+    "release_type": "Album",
+    "description": "Crimes is the fourth studio album by the American band The Blood Brothers, released on October 12, 2004, by V2 Records. It was the band's first major label album. Produced by John Goodmanson, the album was recorded in two months in the band's hometown of Seattle.",
+    "source": "https://en.wikipedia.org/wiki/Crimes_(album)",
+    "musicbrainz_id": "7f04b470-a997-3789-a18d-4c9dfc0f6700",
+    "status": "described"
+  },
+  "undeath|more insane": {
+    "artist": "Undeath",
+    "title": "More Insane",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d0f0df95-ab7f-4a50-b97c-6147ff8f2de4",
+    "status": "matched"
+  },
+  "dig|dig": {
+    "artist": "Dig",
+    "title": "Dig",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "f5f2871b-2b09-327c-b0c4-94af2d243135",
+    "status": "matched"
+  },
+  "maul|in the jaws of bereavement": {
+    "artist": "Maul",
+    "title": "In The Jaws Of Bereavement",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "758a7696-f3d5-4fcf-87f5-a751e2c24093",
+    "status": "matched"
+  },
+  "tombstoner|rot stink rip": {
+    "artist": "Tombstoner",
+    "title": "Rot Stink Rip",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "398303ac-4d25-4e6e-ae66-bc220b9252c7",
+    "status": "matched"
+  },
+  "sepultura|kairos": {
+    "artist": "Sepultura",
+    "title": "Kairos",
+    "original_year": "2011",
+    "release_type": "Album",
+    "description": "Kairos is the twelfth studio album by Brazilian heavy metal band Sepultura. It was released on June 24, 2011 by independent German record label Nuclear Blast Records. This is the band's first release on the label, marking their first album not released on SPV/Steamhammer since 2001's Nation.",
+    "source": "https://en.wikipedia.org/wiki/Kairos_(album)",
+    "musicbrainz_id": "d5a2ca6d-9e7b-4d11-b44a-64d44eeb9394",
+    "status": "described"
+  },
+  "green apple quick step|wonderful virus": {
+    "artist": "Green Apple Quick Step",
+    "title": "Wonderful Virus",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "Wonderful Virus is the debut album by the American band Green Apple Quick Step. It was released in 1993 on the Medicine label. The album was produced by Daniel Rey.",
+    "source": "https://en.wikipedia.org/wiki/Wonderful_Virus",
+    "musicbrainz_id": "28f74958-bd05-34d2-998d-bcafde151797",
+    "status": "described"
+  },
+  "oasis|definitely maybe": {
+    "artist": "Oasis",
+    "title": "Definitely Maybe",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "Definitely Maybe is the debut studio album by the English rock band Oasis, released on 29 August 1994 by Creation Records. The album features Noel Gallagher on lead guitar, backing vocals and as chief songwriter, Liam Gallagher on lead vocals, Paul \"Bonehead\" Arthurs on rhythm guitar, Paul \"Guigsy\" McGuigan on bass guitar and Tony McCarroll on drums.",
+    "source": "https://en.wikipedia.org/wiki/Definitely_Maybe",
+    "musicbrainz_id": "451dca98-c118-32e1-9244-c47ca9c3c0f9",
+    "status": "described"
+  },
+  "the jesus lizard|rack": {
+    "artist": "The Jesus Lizard",
+    "title": "Rack",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "Rack is the seventh studio album by American rock band the Jesus Lizard, which was released on September 13, 2024, on Ipecac Recordings. It is the first studio release by the band in 26 years since Blue (1998). The record was praised by music critics upon release.",
+    "source": "https://en.wikipedia.org/wiki/Rack_(album)",
+    "musicbrainz_id": "06614b4d-40b2-4b5d-a17e-dad3b50cde79",
+    "status": "described"
+  },
+  "radiohead|the bends": {
+    "artist": "Radiohead",
+    "title": "The Bends",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "The Bends is the second studio album by the English rock band Radiohead, released on 13 March 1995 by Parlophone. It was produced by John Leckie, with extra production by Radiohead, Nigel Godrich and Jim Warren. The Bends combines guitar songs and ballads, with more restrained arrangements and cryptic lyrics than Radiohead's debut album, Pablo Honey (1993).",
+    "source": "https://en.wikipedia.org/wiki/The_Bends_(album)",
+    "musicbrainz_id": "b8048f24-c026-3398-b23a-b5e50716cbc7",
+    "status": "described"
+  },
+  "sunny day real estate|how it feels to be something on": {
+    "artist": "Sunny Day Real Estate",
+    "title": "How It Feels To Be Something On",
+    "original_year": "1998",
+    "release_type": "Album",
+    "description": "How It Feels to Be Something On is the third studio album by American rock band Sunny Day Real Estate, and the first following their 1997 reunion. It was released September 8, 1998.",
+    "source": "https://en.wikipedia.org/wiki/How_It_Feels_to_Be_Something_On",
+    "musicbrainz_id": "11cc396d-9e51-37b4-afc3-e83cf175d782",
+    "status": "described"
+  },
+  "sunny day real estate|sunny day real estate": {
+    "artist": "Sunny Day Real Estate",
+    "title": "Sunny Day Real Estate",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "the dillinger escape plan|option paralysis": {
+    "artist": "The Dillinger Escape Plan",
+    "title": "Option Paralysis",
+    "original_year": "2010",
+    "release_type": "Album",
+    "description": "Option Paralysis is the fourth studio album by American mathcore band The Dillinger Escape Plan, released on March 23, 2010. After having fulfilled their contract with Relapse Records, the band released the album through Party Smasher Inc., their own new imprint in collaboration with French record label Season of Mist. It marks The Dillinger Escape Plan's first release to feature Billy Rymer on drums, since Gil Sharone left the band in September 2008 due to the frequent touring schedule and to focus on his brother's band Stolen Babies.",
+    "source": "https://en.wikipedia.org/wiki/Option_Paralysis",
+    "musicbrainz_id": "d08f7870-2ce2-4635-9ca0-65c6f8592d57",
+    "status": "described"
+  },
+  "pixies|trompe le monde": {
+    "artist": "Pixies",
+    "title": "Trompe Le Monde",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "Trompe le Monde is the fourth studio album by the American alternative rock band Pixies, released on September 23, 1991 on 4AD in the United Kingdom and on September 24, 1991, on Elektra Records in the United States. Recorded in Burbank, California, Paris and London, the album was produced by Gil Norton, and was the Pixies' final studio album before their break-up two years later. Additionally, it was the band's last album to feature founding bassist Kim Deal. A remastered release of the album, featuring additional songs \"Brackish Boy\" and \"Punk Loop\", was released on September 11, 2026.",
+    "source": "https://en.wikipedia.org/wiki/Trompe_le_Monde",
+    "musicbrainz_id": "ac9b0a0c-0da6-387f-8c09-65783187346a",
+    "status": "described"
+  },
+  "shiner|schadenfreude": {
+    "artist": "Shiner",
+    "title": "Schadenfreude",
+    "original_year": "2020",
+    "release_type": "Album",
+    "description": "Schadenfreude is a 2020 studio album by American post-hardcore band Shiner, their first release in almost 20 years. The album comes after Shiner reunited for a series of performances in the 2010s and reissued all of their previous studio albums as vinyl LPs. After slowly piecing together musical fragments and songs from individual band members and demoing in 2018, the band finalized the recordings and released it in 2020. The reunited band supported the album with a tour through 2022.",
+    "source": "https://en.wikipedia.org/wiki/Schadenfreude_(album)",
+    "musicbrainz_id": "863f2e6f-7d53-473a-9e93-fd0a8ba984ce",
+    "status": "described"
+  },
+  "shiner|the egg": {
+    "artist": "Shiner",
+    "title": "The Egg",
+    "original_year": "2001",
+    "release_type": "Album",
+    "description": "The Egg is the fourth studio album by post-hardcore band Shiner. It was released in 2001 on DeSoto Records.",
+    "source": "https://en.wikipedia.org/wiki/The_Egg_(album)",
+    "musicbrainz_id": "0ed18baa-bad8-3788-ac94-268ca486807b",
+    "status": "described"
+  },
+  "shiner|splay": {
+    "artist": "Shiner",
+    "title": "Splay",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "464f0bac-8050-3be2-a673-1a9f5117f49c",
+    "status": "matched"
+  },
+  "shiner|starless": {
+    "artist": "Shiner",
+    "title": "Starless",
+    "original_year": "2000",
+    "release_type": "Album",
+    "description": "Starless is the third studio album by the American post-hardcore band Shiner. It was released in April 2000.",
+    "source": "https://en.wikipedia.org/wiki/Starless_(album)",
+    "musicbrainz_id": "34e11ed0-1c69-3d7f-895e-611e5c5ea6ff",
+    "status": "described"
+  },
+  "shiner|lula divinia": {
+    "artist": "Shiner",
+    "title": "Lula Divinia",
+    "original_year": "1997",
+    "release_type": "Album",
+    "description": "Lula Divinia is the second studio album by American post-hardcore band Shiner. It was released in March 1997 on Hit It! Recordings, in partnership with DeSoto Records. The album was recorded at the Chicago Recording Company in the summer of 1996 and mixed in Kansas City by the band and Ken Waagner.",
+    "source": "https://en.wikipedia.org/wiki/Lula_Divinia",
+    "musicbrainz_id": "413821a5-ffe4-37a7-83a3-a8f188269bf4",
+    "status": "described"
+  },
+  "demolition hammer|epidemic of violence": {
+    "artist": "Demolition Hammer",
+    "title": "Epidemic Of Violence",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "Epidemic of Violence is the second album by American thrash metal band Demolition Hammer. It was released in early 1992 to critical acclaim and is considered a cult classic in the thrash metal and death metal genres.",
+    "source": "https://en.wikipedia.org/wiki/Epidemic_of_Violence",
+    "musicbrainz_id": "438c2233-05bf-3d29-bb9b-cc298c4faed9",
+    "status": "described"
+  },
+  "demolition hammer|tortured existence": {
+    "artist": "Demolition Hammer",
+    "title": "Tortured Existence",
+    "original_year": "1990",
+    "release_type": "Album",
+    "description": "Tortured Existence is the debut album by American thrash metal band Demolition Hammer. It was released on August 27, 1990, in Europe and on February 12, 1991, in the US by Century Media Records.",
+    "source": "https://en.wikipedia.org/wiki/Tortured_Existence",
+    "musicbrainz_id": "a09faf80-7f3d-3cd3-b0a8-17ffc673b872",
+    "status": "described"
   }
 }

@@ -1,8 +1,36 @@
 {
   "username": "Vinyl.Date.Night",
-  "last_synced": "2026-12-04T18:01:10.450031+00:00",
-  "count": 2580,
+  "last_synced": "2026-12-04T20:20:27.236607+00:00",
+  "count": 2582,
   "records": [
+    {
+      "id": "25491994",
+      "instance_id": "2211482520",
+      "artist": "Pop Unknown",
+      "title": "If Arsenic Fails, Try Algebra",
+      "year": "2022",
+      "format": "Vinyl",
+      "label": "Thirty Something Records, Deep Elm Records",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/nyU3RIrWAOAxdY9jt3FcUi3Wi4kIy9i4oK4NJNcMo3Y/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDkx/OTk0LTE2NzEyODgz/MjgtMTMzNC5qcGVn.jpeg",
+      "thumb": "https://i.discogs.com/xefWlroo4L78vNLFm3It_oQ7xnUTSgB9qkjXx1N0PMg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDkx/OTk0LTE2NzEyODgz/MjgtMTMzNC5qcGVn.jpeg",
+      "master_id": 156164
+    },
+    {
+      "id": "25582552",
+      "instance_id": "2211482377",
+      "artist": "Pop Unknown",
+      "title": "Summer Season Kills",
+      "year": "2022",
+      "format": "Vinyl",
+      "label": "Thirty Something Records, Deep Elm Records",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/gFueKoCVKlm8OzDGRuxHMtfW90o7ehcYps3MHz7rsZA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTgy/NTUyLTE3MTQ1Mzkz/ODEtOTMyMy5qcGVn.jpeg",
+      "thumb": "https://i.discogs.com/cO8BVtuIlB2wD5O96D4J1c22RM_aW42V8-QDwpf0W88/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTgy/NTUyLTE3MTQ1Mzkz/ODEtOTMyMy5qcGVn.jpeg",
+      "master_id": 2907403
+    },
     {
       "id": "4048886",
       "instance_id": "2210230565",
@@ -29135,7 +29163,7 @@
       "folder": "1",
       "cover_image": "https://i.discogs.com/N3zyqgPshd_vPz_arNEY6gIsgbThsce4iawc2G4RfBQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTE5/MjA3LTE1MTc3NzE5/NDktMzc0OC5qcGVn.jpeg",
       "thumb": "https://i.discogs.com/ZXn1WN1AvEzrw2LzD9D2JlWPoCc28p-TlR4cTY6ve-0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTE5/MjA3LTE1MTc3NzE5/NDktMzc0OC5qcGVn.jpeg",
-      "master_id": 4428510
+      "master_id": 14360
     },
     {
       "id": "1456569",

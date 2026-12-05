@@ -5648,5 +5648,255 @@
     "source": "https://en.wikipedia.org/wiki/File_Under%3A_Easy_Listening",
     "musicbrainz_id": "81056119-f9f4-383a-b808-b1cb656069c7",
     "status": "described"
+  },
+  "sugar|copper blue / beaster": {
+    "artist": "Sugar",
+    "title": "Copper Blue / Beaster",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "cannibal corpse|torture": {
+    "artist": "Cannibal Corpse",
+    "title": "Torture",
+    "original_year": "2012",
+    "release_type": "Album",
+    "description": "Torture is the twelfth studio album by American death metal band Cannibal Corpse, released on March 13, 2012 by Metal Blade Records. The album was produced at Sonic Ranch Studios by Hate Eternal guitarist Erik Rutan.",
+    "source": "https://en.wikipedia.org/wiki/Torture_(album)",
+    "musicbrainz_id": "6e5e828a-2d3e-4042-9dd1-928cb657e587",
+    "status": "described"
+  },
+  "cannibal corpse|evisceration plague": {
+    "artist": "Cannibal Corpse",
+    "title": "Evisceration Plague",
+    "original_year": "2009",
+    "release_type": "Album",
+    "description": "Evisceration Plague is the eleventh studio album by American death metal band Cannibal Corpse. Released on February 3, 2009, by Metal Blade Records, the album was produced at Mana Recording Studios by Hate Eternal guitarist Erik Rutan.",
+    "source": "https://en.wikipedia.org/wiki/Evisceration_Plague",
+    "musicbrainz_id": "21c87fb0-af42-3f50-986f-3b0fcee01176",
+    "status": "described"
+  },
+  "the dillinger escape plan|ire works": {
+    "artist": "The Dillinger Escape Plan",
+    "title": "Ire Works",
+    "original_year": "2007",
+    "release_type": "Album",
+    "description": "Ire Works is the third studio album by American band the Dillinger Escape Plan. The album was released in the UK on November 5, 2007, in the US on November 13 through Relapse Records, and in Japan on November 28. The album was their last album on Relapse. The album is Gil Sharone's only album with the band and their first without founding drummer Chris Pennie. Lead guitarist Ben Weinman plays guitar alone on the record, due to Brian Benoit's injury. The album is described as mathcore, post-hardcore, and metalcore, incorporating a wide variety of influences including electronic music.",
+    "source": "https://en.wikipedia.org/wiki/Ire_Works",
+    "musicbrainz_id": "1608b4bf-4909-3a7a-b318-f3b045a090f6",
+    "status": "described"
+  },
+  "mutilation barbecue|amalgamations of gore": {
+    "artist": "Mutilation Barbecue",
+    "title": "Amalgamations Of Gore",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "ghost work|light a candle for the lonely": {
+    "artist": "Ghost Work",
+    "title": "Light A Candle For The Lonely",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "31ef6276-a839-4faa-88ff-a6f2683a5996",
+    "status": "matched"
+  },
+  "the lonely island|incredibad": {
+    "artist": "The Lonely Island",
+    "title": "Incredibad",
+    "original_year": "2009",
+    "release_type": "Album",
+    "description": "Incredibad is the debut studio album of the American comedy troupe The Lonely Island, released on February 10, 2009, through Universal Republic Records. Composed of writers and childhood best friends Andy Samberg, Akiva Schaffer, and Jorma Taccone, the album consists of hip hop-inspired comedy songs and skits with a satirical slant on traditional hip hop culture.",
+    "source": "https://en.wikipedia.org/wiki/Incredibad",
+    "musicbrainz_id": "ee979dde-aba0-368f-9d9c-82d9f948befc",
+    "status": "described"
+  },
+  "the mighty boosh|the mighty boosh - the complete radio series": {
+    "artist": "The Mighty Boosh",
+    "title": "The Mighty Boosh - The Complete Radio Series",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "the b-52's|cosmic thing": {
+    "artist": "The B-52's",
+    "title": "Cosmic Thing",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "various|hiding out (original motion picture soundtrack)": {
+    "artist": "Various",
+    "title": "Hiding Out (Original Motion Picture Soundtrack)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "level 42|world machine": {
+    "artist": "Level 42",
+    "title": "World Machine",
+    "original_year": "1985",
+    "release_type": "Album",
+    "description": "World Machine is the sixth studio album by the English jazz-funk band Level 42, released on 18 October 1985 by Polydor Records. It was the band's breakthrough album internationally and features one of their most successful singles, \"Something About You\".",
+    "source": "https://en.wikipedia.org/wiki/World_Machine",
+    "musicbrainz_id": "dc7464eb-9213-3984-881c-d75551d4c92c",
+    "status": "described"
+  },
+  "toto|fahrenheit": {
+    "artist": "Toto",
+    "title": "Fahrenheit",
+    "original_year": "1986",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "f30db5ca-fcee-3617-bae1-a7709f06787e",
+    "status": "matched"
+  },
+  "christopher cross|christopher cross": {
+    "artist": "Christopher Cross",
+    "title": "Christopher Cross",
+    "original_year": "1979",
+    "release_type": "Album",
+    "description": "Christopher Cross is the debut studio album by American singer-songwriter Christopher Cross, released on December 27, 1979, by Warner Bros. Records. Produced by Michael Omartian and recorded in July 1979, the album was one of the first in popular music to be digitally recorded, utilizing the 3M Digital Recording System. Cross dedicated the song \"Ride Like the Wind\" to Lowell George of Little Feat, who died during the making of the album.",
+    "source": "https://en.wikipedia.org/wiki/Christopher_Cross_(album)",
+    "musicbrainz_id": "f74eeaf0-6415-378e-a4bf-79ca3937b9e3",
+    "status": "described"
+  },
+  "andy gibb|shadow dancing": {
+    "artist": "Andy Gibb",
+    "title": "Shadow Dancing",
+    "original_year": "1978",
+    "release_type": "Album",
+    "description": "Shadow Dancing is the second studio album by English singer Andy Gibb, released by RSO Records in June 1978 in the United States and September 1978 in the United Kingdom. It was Gibb's highest-charting album in some countries including America and in Canada. This LP was his only album to chart in the UK. Four singles, including the three US Top 10 singles, were released from the album.",
+    "source": "https://en.wikipedia.org/wiki/Shadow_Dancing_(album)",
+    "musicbrainz_id": "8dda3aa5-652e-371a-8d62-8403a354cf21",
+    "status": "described"
+  },
+  "ghost|seven inches of satanic panic": {
+    "artist": "Ghost",
+    "title": "Seven Inches Of Satanic Panic",
+    "original_year": "2019",
+    "release_type": "EP",
+    "description": "Seven Inches of Satanic Panic is the third EP by the Swedish rock band Ghost. First released digitally on 13 September 2019 by Loma Vista Recordings, it features the songs \"Kiss the Go-Goat\", \"Mary on a Cross\" and \"The Future Is A Foreign Land\", written by vocalist Tobias Forge along with songwriters Salem al Fakir and Vincent Pontare. It was later released on 7\" vinyl. Seven Inches of Satanic Panic has been described as a two-track EP and as a single.",
+    "source": "https://en.wikipedia.org/wiki/Seven_Inches_of_Satanic_Panic",
+    "musicbrainz_id": "58720e08-c2f3-4285-b3b3-855ca15758db",
+    "status": "described"
+  },
+  "ghost|infestissumam": {
+    "artist": "Ghost",
+    "title": "Infestissumam",
+    "original_year": "2013",
+    "release_type": "Album",
+    "description": "Infestissumam is the second studio album by the Swedish rock band Ghost. It was recorded in Nashville, Tennessee, produced by Nick Raskulinecz and released on April 10, 2013. It was released in North America by Loma Vista Recordings on April 16 in partnership with Republic Records, a division of Universal Music Group, marking the band's major label debut. The album was generally well-received, with several music publications placing it on their list of the best heavy metal albums of the year, and won the 2014 Grammis Award for Best Hard Rock/Metal Album. In late 2013, the band released a special edition of the album, called Infestissumam Redux.",
+    "source": "https://en.wikipedia.org/wiki/Infestissumam",
+    "musicbrainz_id": "e271f07e-8478-4c0e-9613-3a89800da193",
+    "status": "described"
+  },
+  "ghost|opvs eponymovs": {
+    "artist": "Ghost",
+    "title": "Opvs Eponymovs",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "cavalera|schizophrenia": {
+    "artist": "Cavalera",
+    "title": "Schizophrenia",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "200 stab wounds|manual manic procedures": {
+    "artist": "200 Stab Wounds",
+    "title": "Manual Manic Procedures",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "6164ae93-b5aa-4d06-b85a-1e86faba8e81",
+    "status": "matched"
+  },
+  "poison|native tongue": {
+    "artist": "Poison",
+    "title": "Native Tongue",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d0660d28-4865-3c5d-80a1-ca2ada30d5c8",
+    "status": "matched"
+  },
+  "muzza chunka|meaty greedy": {
+    "artist": "Muzza Chunka",
+    "title": "Meaty Greedy",
+    "original_year": "1993",
+    "release_type": "Single",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "421eb453-355c-498d-a1cd-f6f00f15ca4b",
+    "status": "matched"
+  },
+  "muzza chunka|loaded": {
+    "artist": "Muzza Chunka",
+    "title": "Loaded",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "lambrini girls|you're welcome": {
+    "artist": "Lambrini Girls",
+    "title": "You're Welcome",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "lambrini girls|god's country": {
+    "artist": "Lambrini Girls",
+    "title": "God's Country",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "four stroke baron|data diamond": {
+    "artist": "Four Stroke Baron",
+    "title": "Data Diamond",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "2657bb92-e453-421f-bec2-5515c673aa32",
+    "status": "matched"
   }
 }

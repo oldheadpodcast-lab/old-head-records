@@ -1,8 +1,36 @@
 {
   "username": "Vinyl.Date.Night",
-  "last_synced": "2026-12-05T18:02:39.758138+00:00",
-  "count": 2582,
+  "last_synced": "2026-12-06T17:55:08.441813+00:00",
+  "count": 2584,
   "records": [
+    {
+      "id": "18183772",
+      "instance_id": "2211868249",
+      "artist": "Various",
+      "title": "Streets Of Fire (Music From The Original Motion Picture Soundtrack)",
+      "year": "1984",
+      "format": "Vinyl",
+      "label": "MCA Records",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/-C1KEDVb1k6l23LZl-gTPiQGZlunIXzCjbr8VYowGV0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTgz/NzcyLTE3MDg3ODcw/MTMtNzgzMi5qcGVn.jpeg",
+      "thumb": "https://i.discogs.com/0cS1S7YAt4D6vAR5DRdlWGfpMBT8ihPYleY4Fh5ZZ-Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTgz/NzcyLTE3MDg3ODcw/MTMtNzgzMi5qcGVn.jpeg",
+      "master_id": 70209
+    },
+    {
+      "id": "37925004",
+      "instance_id": "2211861261",
+      "artist": "SWV",
+      "title": "It's About Time",
+      "year": "2026",
+      "format": "Vinyl",
+      "label": "RCA, Legacy",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/E75Kz-AEC6K_4bpr6KiahaEB1eK_BelaghVnn2E8F7U/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTI1/MDA0LTE3ODU4NDg1/MDctNDc2NS5qcGVn.jpeg",
+      "thumb": "https://i.discogs.com/ZvVd4htBF0Fjt8MP8QwrbsmkbAQhpd8MjaFNya5-r90/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTI1/MDA0LTE3ODU4NDg1/MDctNDc2NS5qcGVn.jpeg",
+      "master_id": 78359
+    },
     {
       "id": "25491994",
       "instance_id": "2211482520",

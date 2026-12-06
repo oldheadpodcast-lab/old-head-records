@@ -5692,12 +5692,12 @@
   "mutilation barbecue|amalgamations of gore": {
     "artist": "Mutilation Barbecue",
     "title": "Amalgamations Of Gore",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2024",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "f71d9254-e669-4031-b8e8-9615cffbd5fe",
+    "status": "matched"
   },
   "ghost work|light a candle for the lonely": {
     "artist": "Ghost Work",
@@ -5727,7 +5727,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "the b-52's|cosmic thing": {
     "artist": "The B-52's",
@@ -5867,17 +5867,17 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "lambrini girls|you're welcome": {
     "artist": "Lambrini Girls",
     "title": "You're Welcome",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2023",
+    "release_type": "EP",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "043835d9-e094-448c-91d0-6f1ba45a74fe",
+    "status": "matched"
   },
   "lambrini girls|god's country": {
     "artist": "Lambrini Girls",
@@ -5898,5 +5898,215 @@
     "source": "",
     "musicbrainz_id": "2657bb92-e453-421f-bec2-5515c673aa32",
     "status": "matched"
+  },
+  "various|streets of fire (music from the original motion picture soundtrack)": {
+    "artist": "Various",
+    "title": "Streets Of Fire (Music From The Original Motion Picture Soundtrack)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "swv|it's about time": {
+    "artist": "SWV",
+    "title": "It's About Time",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "99d83046-c0b4-3731-a702-ced83c1d83b6",
+    "status": "matched"
+  },
+  "the blood brothers|...burn, piano island, burn": {
+    "artist": "The Blood Brothers",
+    "title": "...Burn, Piano Island, Burn",
+    "original_year": "2003",
+    "release_type": "Album",
+    "description": "...Burn, Piano Island, Burn is the third full-length studio album by the American post-hardcore band The Blood Brothers, released in March 2003. Produced by Ross Robinson, the album was recorded over two months with a roughly $25,000 budget. The album drew widespread critical acclaim, reflected by an average score 82 on Metacritic.",
+    "source": "https://en.wikipedia.org/wiki/...Burn%2C_Piano_Island%2C_Burn",
+    "musicbrainz_id": "bbc83b56-11eb-3ceb-94b3-830e218699eb",
+    "status": "described"
+  },
+  "slayer|divine intervention": {
+    "artist": "Slayer",
+    "title": "Divine Intervention",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "1ff864b6-0132-30ad-b653-13d28a931c17",
+    "status": "matched"
+  },
+  "pearl jam|vitalogy": {
+    "artist": "Pearl Jam",
+    "title": "Vitalogy",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "Vitalogy is the third studio album by American rock band Pearl Jam, released on November 22, 1994, through Epic Records. Pearl Jam wrote and recorded Vitalogy while touring in support of their previous album Vs. (1993). Vitalogy is generally considered to be a departure for the band, incorporating a more diverse range of influences than prior releases; the album features a number of experimental tracks, subdued ballads and punk-influenced hard rock songs.",
+    "source": "https://en.wikipedia.org/wiki/Vitalogy",
+    "musicbrainz_id": "6e384e83-6cb1-36bd-813c-ca7d4cf4b9ba",
+    "status": "described"
+  },
+  "guns n' roses|g n' r lies": {
+    "artist": "Guns N' Roses",
+    "title": "G N' R Lies",
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "G N' R Lies is the second studio album by American hard rock band Guns N' Roses, released by Geffen Records on November 29, 1988. It is the band's shortest studio album, running at 33 and a half minutes. The album reached number two on the US Billboard 200, and according to the RIAA, has shipped over five million copies in the United States.",
+    "source": "https://en.wikipedia.org/wiki/G_N'_R_Lies",
+    "musicbrainz_id": "b1b42d92-bbd0-349d-b2f8-ee4e6ef1bd9c",
+    "status": "described"
+  },
+  "anthrax|stomp 442": {
+    "artist": "Anthrax",
+    "title": "Stomp 442",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "Stomp 442 is the seventh studio album by American heavy metal band Anthrax. It was released in 1995 by Elektra Records. The band and the Philadelphia-based Butcher Brothers produced the album, which includes the singles, \"Fueled\" and \"Nothing\". The album debuted at No. 47 on the Billboard 200 charts. The album is their last to be released by Elektra Records, as they left the label after claiming that they did not do enough to promote the album.",
+    "source": "https://en.wikipedia.org/wiki/Stomp_442",
+    "musicbrainz_id": "b88346b1-f8b2-3220-abca-807fa3b091cf",
+    "status": "described"
+  },
+  "toto|isolation": {
+    "artist": "Toto",
+    "title": "Isolation",
+    "original_year": "1984",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "5a3e4982-00f9-3ae0-85e1-080fef3141ab",
+    "status": "matched"
+  },
+  "municipal waste|tango and thrash": {
+    "artist": "Municipal Waste",
+    "title": "Tango And Thrash",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "clutch|transnational speedway league: anthems, anecdotes and undeniable truths": {
+    "artist": "Clutch",
+    "title": "Transnational Speedway League: Anthems, Anecdotes And Undeniable Truths",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "Transnational Speedway League: Anthems, Anecdotes and Undeniable Truths is the debut studio album by American hard rock band Clutch. Recorded at Razor's Edge Studio in San Francisco, California, with producer Jonathan Burnside and at Spa Studio Inc. in New York City with producer Steven Haigler, it was released by EastWest Records on June 17, 1993. The album was promoted by a music video for opening track \"A Shogun Named Marcus\", directed by Dan Winters.",
+    "source": "https://en.wikipedia.org/wiki/Transnational_Speedway_League%3A_Anthems%2C_Anecdotes_and_Undeniable_Truths",
+    "musicbrainz_id": "06e39acb-aae9-3c9a-a8c9-35651a9ad43c",
+    "status": "described"
+  },
+  "take offense|t.o.tality": {
+    "artist": "Take Offense",
+    "title": "T.O.tality",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "bae6b2de-fb9d-4130-8e1c-c51d4eaabca6",
+    "status": "matched"
+  },
+  "white zombie|la sexorcisto: devil music vol. 1": {
+    "artist": "White Zombie",
+    "title": "La Sexorcisto: Devil Music Vol. 1",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "1bdbee32-2410-304e-92d5-463e8e89d639",
+    "status": "matched"
+  },
+  "smirl|edgewater": {
+    "artist": "SMIRL",
+    "title": "EDGEWATER",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "whores.|war.": {
+    "artist": "Whores.",
+    "title": "War.",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "4ddc8986-2b0d-4f86-892e-42cab886596d",
+    "status": "matched"
+  },
+  "fantômas|fantômas": {
+    "artist": "Fantômas",
+    "title": "Fantômas",
+    "original_year": "1999",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "c37c7fb1-3c0b-38c6-9a7a-52ba5378f3f9",
+    "status": "matched"
+  },
+  "william s. burroughs, kurt cobain|the \"priest\" they called him": {
+    "artist": "William S. Burroughs, Kurt Cobain",
+    "title": "The \"Priest\" They Called Him",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "l7|bricks are heavy": {
+    "artist": "L7",
+    "title": "Bricks Are Heavy",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "Bricks Are Heavy is the third studio album by American rock band L7, released on April 14, 1992, by Slash Records. The album peaked at number 160 on the US Billboard 200 and number one on the Heatseekers Albums chart. As of June 2000, Bricks Are Heavy has sold 327,000 copies in the United States, according to Nielsen Soundscan.",
+    "source": "https://en.wikipedia.org/wiki/Bricks_Are_Heavy",
+    "musicbrainz_id": "9f7bedef-5588-3bca-8c81-06a102c4eb8d",
+    "status": "described"
+  },
+  "tzompantli|beating the drums of ancestral force": {
+    "artist": "Tzompantli",
+    "title": "Beating The Drums Of Ancestral Force",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "a10525ea-bfb8-451a-a10c-7baf550c6ad9",
+    "status": "matched"
+  },
+  "madonna|i'm breathless (music from and inspired by the film dick tracy)": {
+    "artist": "Madonna",
+    "title": "I'm Breathless (Music From And Inspired By The Film Dick Tracy)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "slammer|slammer": {
+    "artist": "Slammer",
+    "title": "Slammer",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "c196cf14-1970-4617-abcd-048b6137adac",
+    "status": "matched"
+  },
+  "wehrmacht|biērmächt": {
+    "artist": "Wehrmacht",
+    "title": "Biērmächt",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
   }
 }

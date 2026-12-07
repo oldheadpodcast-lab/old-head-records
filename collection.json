@@ -1,8 +1,22 @@
 {
   "username": "Vinyl.Date.Night",
-  "last_synced": "2026-12-06T17:55:08.441813+00:00",
-  "count": 2584,
+  "last_synced": "2026-12-07T22:55:28.186266+00:00",
+  "count": 2585,
   "records": [
+    {
+      "id": "2189494",
+      "instance_id": "2212674296",
+      "artist": "Monsterland",
+      "title": "Destroy What You Love",
+      "year": "1993",
+      "format": "Vinyl",
+      "label": "Seed Records (3)",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/6_IHuwFOmnjrCfDsWsWhCxIEq5Q-LPKOWwYPabABmQ4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODk0/OTQtMTc1MTI4MDcz/MS05NjI0LmpwZWc.jpeg",
+      "thumb": "https://i.discogs.com/GRtsN1QUIxl2DXSRseIjlvDZ7tasYrQL-JKgUKUIc7Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODk0/OTQtMTc1MTI4MDcz/MS05NjI0LmpwZWc.jpeg",
+      "master_id": 347516
+    },
     {
       "id": "18183772",
       "instance_id": "2211868249",

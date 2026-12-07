@@ -6108,5 +6108,255 @@
     "source": "",
     "musicbrainz_id": "",
     "status": "not_found"
+  },
+  "monsterland|destroy what you love": {
+    "artist": "Monsterland",
+    "title": "Destroy What You Love",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "b9617c7a-8c66-3fb8-a96e-888963d58efe",
+    "status": "matched"
+  },
+  "terminal nation|echoes of the devil's den": {
+    "artist": "Terminal Nation",
+    "title": "Echoes of the Devil's Den",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "veruca salt|blow it out your ass it's veruca salt": {
+    "artist": "Veruca Salt",
+    "title": "Blow It Out Your Ass It's Veruca Salt",
+    "original_year": "1996",
+    "release_type": "EP",
+    "description": "Blow It Out Your Ass It's Veruca Salt is an EP by Veruca Salt released on April 16, 1996. It followed the band's hit album American Thighs (1994). The EP contains four songs, two written by Nina Gordon and two by Louise Post.",
+    "source": "https://en.wikipedia.org/wiki/Blow_It_Out_Your_Ass_It's_Veruca_Salt",
+    "musicbrainz_id": "bd7ab4c2-9606-3ad3-be7a-53d651a992e3",
+    "status": "described"
+  },
+  "brutal truth|extreme conditions demand extreme responses": {
+    "artist": "Brutal Truth",
+    "title": "Extreme Conditions Demand Extreme Responses",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "Extreme Conditions Demand Extreme Responses is the debut full-length album by American grindcore band Brutal Truth, released on September 7, 1992 by Earache Records.",
+    "source": "https://en.wikipedia.org/wiki/Extreme_Conditions_Demand_Extreme_Responses",
+    "musicbrainz_id": "e0e948dd-65b2-30ac-b8b8-f4a28c9db87f",
+    "status": "described"
+  },
+  "morbid angel|altars of madness": {
+    "artist": "Morbid Angel",
+    "title": "Altars Of Madness",
+    "original_year": "1989",
+    "release_type": "Album",
+    "description": "Altars of Madness is the debut studio album by American death metal band Morbid Angel. It was released in the UK by Earache Records on May 12, 1989 and in the United States by Combat Records on December 7, 1990. Considered a groundbreaking and important release in extreme metal, the album set a new precedent for heaviness and extremity in terms of lyrics and instrumentation. It is one of the most celebrated albums in death metal, and one of the most influential death metal albums of all time.",
+    "source": "https://en.wikipedia.org/wiki/Altars_of_Madness",
+    "musicbrainz_id": "e5be441e-53ec-376a-b261-426e8f06e144",
+    "status": "described"
+  },
+  "morbid angel|blessed are the sick": {
+    "artist": "Morbid Angel",
+    "title": "Blessed Are The Sick",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "Blessed Are the Sick is the second studio album by American death metal band Morbid Angel, released on May 22, 1991 through Earache Records. The album followed the band's landmark debut Altars of Madness, and is similarly regarded as a seminal release in the then-burgeoning death metal genre.",
+    "source": "https://en.wikipedia.org/wiki/Blessed_Are_the_Sick",
+    "musicbrainz_id": "cae89c54-820c-3b2f-b211-bb5e29a079ea",
+    "status": "described"
+  },
+  "ac/dc|dirty deeds done dirt cheap": {
+    "artist": "AC/DC",
+    "title": "Dirty Deeds Done Dirt Cheap",
+    "original_year": "1976",
+    "release_type": "Album",
+    "description": "Dirty Deeds Done Dirt Cheap is the third studio album by Australian hard rock band AC/DC, originally released only in Europe, Australia and New Zealand in 1976. The album was not released in the United States until 1981, more than one year after lead singer Bon Scott's death. This was also AC/DC's first album in its entirety to be recorded with the same lineup, rather than including at least one track recorded with a different bassist or drummer.",
+    "source": "https://en.wikipedia.org/wiki/Dirty_Deeds_Done_Dirt_Cheap",
+    "musicbrainz_id": "f30734f4-333c-344c-98e9-71174cc5ebde",
+    "status": "described"
+  },
+  "toto|toto iv": {
+    "artist": "Toto",
+    "title": "Toto IV",
+    "original_year": "1982",
+    "release_type": "Album",
+    "description": "Toto IV is the fourth studio album by American rock band Toto, released on March 29, 1982, by Columbia Records. The album's lead single, \"Rosanna\", peaked at number 2 for five weeks on the Billboard Hot 100 charts, while the album's third single, \"Africa\", topping the Hot 100 chart, became the group's first and only number 1 hit. Both songs were hits in the UK as well, reaching number 12 and 3, respectively. The fourth single, \"I Won't Hold You Back\", also peaked within the top ten on the Hot 100, at number 10 and atop the Billboard Adult Contemporary charts for three weeks. It also went into the top 40 in the UK. With the success of \"Africa\", the album climbed back into the top 10 in early 1983 on both sides of the Atlantic.",
+    "source": "https://en.wikipedia.org/wiki/Toto_IV",
+    "musicbrainz_id": "0d70d25f-a64a-3eed-8b26-13fe068a4519",
+    "status": "described"
+  },
+  "the jesus lizard, nirvana|puss / oh, the guilt": {
+    "artist": "The Jesus Lizard, Nirvana",
+    "title": "Puss / Oh, The Guilt",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "bitter end|have a nice death!": {
+    "artist": "Bitter End",
+    "title": "Have A Nice Death!",
+    "original_year": "2011",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "214bf8d8-011c-469f-b242-1ab09400480c",
+    "status": "matched"
+  },
+  "corpse pile|hardgore deathmetal": {
+    "artist": "Corpse Pile",
+    "title": "Hardgore Deathmetal",
+    "original_year": "2024",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d011d670-44ab-4d2e-a689-e906640f49ce",
+    "status": "matched"
+  },
+  "death|individual thought patterns": {
+    "artist": "Death",
+    "title": "Individual Thought Patterns",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "Individual Thought Patterns is the fifth studio album by American death metal band Death, released on June 22, 1993, by Relativity Records. It is the only album by the band to feature guitarist Andy LaRocque, the first to feature drummer Gene Hoglan and the second and last to feature bassist Steve Di Giorgio. The album expands upon the technical death metal of the band's previous album, Human, and has been described as \"one of the genre's most forward-thinking pieces,\" by Invisible Oranges.",
+    "source": "https://en.wikipedia.org/wiki/Individual_Thought_Patterns",
+    "musicbrainz_id": "94554b6c-2d9e-3174-89f0-94aec0b285e9",
+    "status": "described"
+  },
+  "g.b.i|the regulator": {
+    "artist": "G.B.I",
+    "title": "The Regulator",
+    "original_year": "2024",
+    "release_type": "Single",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d0b1510e-8570-486f-8abf-d771b538bd5e",
+    "status": "matched"
+  },
+  "tad|infrared riding hood": {
+    "artist": "Tad",
+    "title": "Infrared Riding Hood",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "Infrared Riding Hood is the fourth and final studio album by the American rock band Tad, released in 1995 on EastWest/Elektra Records. It was the follow-up to their major label debut, Inhaler.",
+    "source": "https://en.wikipedia.org/wiki/Infrared_Riding_Hood",
+    "musicbrainz_id": "5b64475b-e7d7-33fb-8cf1-0be4eefc4403",
+    "status": "described"
+  },
+  "forbidden|omega wave": {
+    "artist": "Forbidden",
+    "title": "Omega Wave",
+    "original_year": "2010",
+    "release_type": "Album",
+    "description": "Omega Wave is the fifth studio album by American thrash metal band Forbidden, released on October 22, 2010. It was the band's first studio recording in 13 years and the first album to feature two new band members, Steve Smyth on guitar and Mark Hernandez on drums. This is also the final Forbidden studio album to feature vocalist Russ Anderson.",
+    "source": "https://en.wikipedia.org/wiki/Omega_Wave",
+    "musicbrainz_id": "83500ffc-4faa-4b16-9b20-098c15a8052c",
+    "status": "described"
+  },
+  "excel|seeking refuge": {
+    "artist": "Excel",
+    "title": "Seeking Refuge",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "Seeking Refuge is the third studio album by Excel. It was released in 1995. Some of the material on this album dates back to 1991 when Excel began writing The Joke's on You's follow-up. Due to lineup changes and band members being involved in their own activities at the time, Seeking Refuge was set aside for a number of years before finally being completed in 1995. With this album, Excel once again presented a change in musical style, beginning to merge the thrash metal of The Joke's on You with funk music.",
+    "source": "https://en.wikipedia.org/wiki/Seeking_Refuge",
+    "musicbrainz_id": "76de8e37-e849-3127-8508-c469ff29cec9",
+    "status": "described"
+  },
+  "at the drive-in|in/casino/out": {
+    "artist": "At The Drive-In",
+    "title": "In/Casino/Out",
+    "original_year": "1998",
+    "release_type": "Album",
+    "description": "In/Casino/Out is the second studio album by the American post-hardcore band At the Drive-In, released on August 18, 1998, through Fearless Records. Produced by Alex Newport, it is the band's first full studio album to feature bass guitarist Paul Hinojos and drummer Tony Hajjar, who joined the band in 1996 for the tour in support of their debut album, Acrobatic Tenement, and appeared on the subsequent El Gran Orgo EP.",
+    "source": "https://en.wikipedia.org/wiki/In%2FCasino%2FOut",
+    "musicbrainz_id": "6e672015-9666-3169-907a-35bac0655eaa",
+    "status": "described"
+  },
+  "black breath|slaves beyond death": {
+    "artist": "Black Breath",
+    "title": "Slaves Beyond Death",
+    "original_year": "2015",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "4878adb7-4a5f-4d5f-9cb9-855915e0fa05",
+    "status": "matched"
+  },
+  "fairweather|if they move...kill them": {
+    "artist": "Fairweather",
+    "title": "If They Move...Kill Them",
+    "original_year": "2001",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "1455ae42-a36d-366e-8a25-8b68b803ed4b",
+    "status": "matched"
+  },
+  "bobby brown|every little step": {
+    "artist": "Bobby Brown",
+    "title": "Every Little Step",
+    "original_year": "1989",
+    "release_type": "Single",
+    "description": "\"Every Little Step\" is a song by American singer Bobby Brown, written by L.A. Reid and Kenneth \"Babyface\" Edmonds and released by MCA Records. Released as the fourth single on his second album Don't Be Cruel it reached number three on the US Billboard Hot 100, number two on the Cash Box Top 100 chart, number one on the Billboard Hot Black Singles chart, and number six on the UK Singles Chart. The song also appears on Brown's remix album Dance!...Ya Know It!. The single garnered Brown's first career Grammy Award for Best Male R&B Vocal Performance at the 32nd Grammy Awards in 1990.",
+    "source": "https://en.wikipedia.org/wiki/Every_Little_Step",
+    "musicbrainz_id": "f904b646-4133-4ee8-bb54-b8d0fc5ab029",
+    "status": "described"
+  },
+  "minus the bear|highly refined pirates": {
+    "artist": "Minus The Bear",
+    "title": "Highly Refined Pirates",
+    "original_year": "2002",
+    "release_type": "Album",
+    "description": "Highly Refined Pirates is the debut studio album by American indie rock band Minus the Bear. It was released on November 19, 2002, by Suicide Squeeze Records.",
+    "source": "https://en.wikipedia.org/wiki/Highly_Refined_Pirates",
+    "musicbrainz_id": "6fc3b39d-339b-3ded-b8fb-f44ceee71244",
+    "status": "described"
+  },
+  "bobby brown|on our own": {
+    "artist": "Bobby Brown",
+    "title": "On Our Own",
+    "original_year": "1989",
+    "release_type": "Single",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "2235784d-8397-3c4b-b6d2-94672a660ab3",
+    "status": "matched"
+  },
+  "e.u.|da butt": {
+    "artist": "E.U.",
+    "title": "Da Butt",
+    "original_year": "1988",
+    "release_type": "Single",
+    "description": "\"Da Butt\" is a single released in 1988 from the original soundtrack to the film School Daze. The song was written by Marcus Miller and performed by the D.C.-based go-go band E.U. The song reached number one on the Billboard's Hot Black Singles chart for the week of April 23, 1988, and was ranked #61 on VH1's 100 Greatest One Hit Wonders of the 80s. The music video was directed by Spike Lee.",
+    "source": "https://en.wikipedia.org/wiki/Da_Butt",
+    "musicbrainz_id": "105743fd-7b2a-45c1-b4ea-2cfd593120c3",
+    "status": "described"
+  },
+  "sunny day real estate|diary": {
+    "artist": "Sunny Day Real Estate",
+    "title": "Diary",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "12e88251-2cde-3bea-9cee-2d8c7fe65039",
+    "status": "matched"
+  },
+  "howling sycamore|seven pathways to annihilation": {
+    "artist": "Howling Sycamore",
+    "title": "Seven Pathways To Annihilation",
+    "original_year": "2019",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "686a600f-5e76-4df8-becb-2648da2050b5",
+    "status": "matched"
   }
 }

@@ -6122,12 +6122,12 @@
   "terminal nation|echoes of the devil's den": {
     "artist": "Terminal Nation",
     "title": "Echoes of the Devil's Den",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2024",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "42595b44-a31a-4aff-aab9-cda2369672c3",
+    "status": "matched"
   },
   "veruca salt|blow it out your ass it's veruca salt": {
     "artist": "Veruca Salt",
@@ -6358,5 +6358,245 @@
     "source": "",
     "musicbrainz_id": "686a600f-5e76-4df8-becb-2648da2050b5",
     "status": "matched"
+  },
+  "sparta|wiretap scars": {
+    "artist": "Sparta",
+    "title": "Wiretap Scars",
+    "original_year": "2002",
+    "release_type": "Album",
+    "description": "Wiretap Scars is the debut studio album by American rock band Sparta. It was released on August 13, 2002 by DreamWorks Records and peaked at number 71 on the Billboard 200. Only months separated this release from their debut EP, Austere. The album is greatly influenced by the music of At the Drive-In, with whom most of Sparta's members played before their split in 2001.",
+    "source": "https://en.wikipedia.org/wiki/Wiretap_Scars",
+    "musicbrainz_id": "a71e0005-e1d1-3e1b-98c1-696ffd7141f7",
+    "status": "described"
+  },
+  "evil united|honored by fire": {
+    "artist": "Evil United",
+    "title": "Honored By Fire",
+    "original_year": "2014",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "acb77510-ab72-48ba-b1f0-42fcf3429310",
+    "status": "matched"
+  },
+  "flesher|tales of grotesque demise": {
+    "artist": "Flesher",
+    "title": "Tales Of Grotesque Demise",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "c8eb1a8a-a19f-4714-a710-515e2158226a",
+    "status": "matched"
+  },
+  "toto|turn back": {
+    "artist": "Toto",
+    "title": "Turn Back",
+    "original_year": "1981",
+    "release_type": "Album",
+    "description": "Turn Back is the third studio album by the American rock band Toto, released in January 1981. Although it yielded the band's first top-ten hit in Japan and steady sales in that country, the album was a commercial disappointment elsewhere, failing to produce any charting singles and selling approximately 900,000 copies worldwide.",
+    "source": "https://en.wikipedia.org/wiki/Turn_Back_(album)",
+    "musicbrainz_id": "41ef9903-80e9-32d6-af07-ada9adda7359",
+    "status": "described"
+  },
+  "mizery|absolute light": {
+    "artist": "Mizery",
+    "title": "Absolute Light",
+    "original_year": "2016",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "a4e5ba46-60dd-4ed8-96f8-0c5f6e6555c7",
+    "status": "matched"
+  },
+  "toto|hydra": {
+    "artist": "Toto",
+    "title": "Hydra",
+    "original_year": "1979",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "7ec9c16b-429b-36ef-98dc-79d0e0110353",
+    "status": "matched"
+  },
+  "heaven's gate|s/t 12\"": {
+    "artist": "Heaven's Gate",
+    "title": "S/T 12\"",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "madonna|vogue": {
+    "artist": "Madonna",
+    "title": "Vogue",
+    "original_year": "1990",
+    "release_type": "Single",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "beea9671-29f9-3ddf-aeca-4033816735bf",
+    "status": "matched"
+  },
+  "paula abdul|forever your girl": {
+    "artist": "Paula Abdul",
+    "title": "Forever Your Girl",
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "Forever Your Girl is the debut album by American singer Paula Abdul. It was released on June 13, 1988 through Virgin Records. The album was Abdul's breakthrough into the music industry after being a choreographer for high-profile clients including the California Raisins, George Michael, ZZ Top, Duran Duran and most notably Janet Jackson. At the time of its release, it was the most successful debut album and was the first time that a female artist scored four US Billboard Hot 100 number-one singles from her first album. It is currently certified 7× Platinum by the RIAA.",
+    "source": "https://en.wikipedia.org/wiki/Forever_Your_Girl",
+    "musicbrainz_id": "55a07a9b-9461-384e-8ab1-a62e0ea37580",
+    "status": "described"
+  },
+  "prince|batman™ (motion picture soundtrack)": {
+    "artist": "Prince",
+    "title": "Batman™ (Motion Picture Soundtrack)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "blitzspeer|saves": {
+    "artist": "Blitzspeer",
+    "title": "Saves",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "9e96bbb6-7bb8-48c2-bd59-ec82dfebaf83",
+    "status": "matched"
+  },
+  "the escape club|wild, wild west (dance mix)": {
+    "artist": "The Escape Club",
+    "title": "Wild, Wild West (Dance Mix)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "dangerous toys|vitamins and crash helmets live": {
+    "artist": "Dangerous Toys",
+    "title": "Vitamins And Crash Helmets Live",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "the gorge|mechanical fiction": {
+    "artist": "The Gorge",
+    "title": "Mechanical Fiction",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "b7fbdf79-26f2-4bbe-a683-b956acc4a439",
+    "status": "matched"
+  },
+  "wasted death|season of evil": {
+    "artist": "Wasted Death",
+    "title": "Season Of Evil",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "9c55e8f7-eb04-4bfe-beed-d5e89e55349c",
+    "status": "matched"
+  },
+  "manitoba's wild kingdom|...and you?": {
+    "artist": "Manitoba's Wild Kingdom",
+    "title": "...And You?",
+    "original_year": "1990",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "de7f8a69-ff27-370f-9eae-767b837d687a",
+    "status": "matched"
+  },
+  "municipal waste|the art of partying": {
+    "artist": "Municipal Waste",
+    "title": "The Art Of Partying",
+    "original_year": "2007",
+    "release_type": "Album",
+    "description": "The Art of Partying is the third studio album from the crossover thrash band Municipal Waste, released on June 11, 2007, through Earache Records.",
+    "source": "https://en.wikipedia.org/wiki/The_Art_of_Partying",
+    "musicbrainz_id": "f78bae5a-610d-32af-a5cc-eb9fb1230fda",
+    "status": "described"
+  },
+  "enuff z'nuff|animals with human intelligence": {
+    "artist": "Enuff Z'nuff",
+    "title": "Animals With Human Intelligence",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "Animals with Human Intelligence is the third studio album by the American rock band Enuff Z'nuff and is also their only album on Arista Records. Original drummer Vikki Foxx left the group right after the recording sessions ended, to join rocker Vince Neil's band. In addition to the promotional video for the song \"Right by Your Side,\" the band made a live appearance on the Late Night with David Letterman TV show, performing the song \"Superstitious\". The song \"Innocence\" was released as a follow-up single, however, none of the album's singles charted on the US Hot 100.",
+    "source": "https://en.wikipedia.org/wiki/Animals_with_Human_Intelligence",
+    "musicbrainz_id": "5d980eb3-dddc-3a09-995a-aa9d9c36b81a",
+    "status": "described"
+  },
+  "nofx|the decline": {
+    "artist": "NOFX",
+    "title": "The Decline",
+    "original_year": "1999",
+    "release_type": "EP",
+    "description": "The Decline is an EP by NOFX. It was released on November 23, 1999. The CD version consisted of only the 18-minute title track, but the vinyl included a different version of \"Clams Have Feelings Too\" on the B-side. The Decline is largely a satire of American politics and law, with an overwhelming concern for blind behaviors of the masses, such as complacency, indifference, gun violence, drug-use, and conformity, as well as destruction of constitutional rights, and condemnation of the religious right. Although the lyrics are somewhat disjointed, they all refer back to the unifying theme of the \"decline\" of America. The trombone is played by Lars Nylander of Skankin' Pickle.",
+    "source": "https://en.wikipedia.org/wiki/The_Decline_(EP)",
+    "musicbrainz_id": "826859eb-1608-3ef4-ac4d-86c57f50c493",
+    "status": "described"
+  },
+  "iron reagan, gatecreeper|iron reagan / gatecreeper": {
+    "artist": "Iron Reagan, Gatecreeper",
+    "title": "Iron Reagan / Gatecreeper",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "municipal waste, toxic holocaust|toxic waste": {
+    "artist": "Municipal Waste, Toxic Holocaust",
+    "title": "Toxic Waste",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "municipal waste|hazardous mutation": {
+    "artist": "Municipal Waste",
+    "title": "Hazardous Mutation",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "sly fox|let's go all the way": {
+    "artist": "Sly Fox",
+    "title": "Let's Go All The Way",
+    "original_year": "1985",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "58f24d95-45ff-30d6-9fc8-d3262f751cb0",
+    "status": "matched"
+  },
+  "municipal waste|the fatal feast (waste in space)": {
+    "artist": "Municipal Waste",
+    "title": "The Fatal Feast (Waste In Space)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
   }
 }

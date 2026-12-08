@@ -1,8 +1,22 @@
 {
   "username": "Vinyl.Date.Night",
-  "last_synced": "2026-12-07T22:55:28.186266+00:00",
-  "count": 2585,
+  "last_synced": "2026-12-08T21:24:29.574462+00:00",
+  "count": 2586,
   "records": [
+    {
+      "id": "28352590",
+      "instance_id": "2212991269",
+      "artist": "Sparta",
+      "title": "Wiretap Scars",
+      "year": "2023",
+      "format": "Vinyl",
+      "label": "Dine Alone Records, Geffen Records, UMe",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/_WNz7dumKWGMHOsR6QzWV0EY6u00meNRntfaTGg_CcU/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MzUy/NTkwLTE2OTU2NDI0/MzEtNDI2Ni5qcGVn.jpeg",
+      "thumb": "https://i.discogs.com/83CQx6GIq_2z5KSjyN8lZknOnhFDMUj-bwzQJy0tc70/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MzUy/NTkwLTE2OTU2NDI0/MzEtNDI2Ni5qcGVn.jpeg",
+      "master_id": 158153
+    },
     {
       "id": "2189494",
       "instance_id": "2212674296",

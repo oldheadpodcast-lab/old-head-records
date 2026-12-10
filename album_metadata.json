@@ -6572,12 +6572,12 @@
   "municipal waste|hazardous mutation": {
     "artist": "Municipal Waste",
     "title": "Hazardous Mutation",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "2005",
+    "release_type": "Album",
+    "description": "Hazardous Mutation is the second album by the American crossover thrash band Municipal Waste. It is also the band's debut on Earache Records. The album's main theme is zombies, other monsters, and partying all tied together with humorous yet brutal lyrics. It was also released as a special edition with a bonus live DVD. It was the first album produced by Nick Poulos.",
+    "source": "https://en.wikipedia.org/wiki/Hazardous_Mutation",
+    "musicbrainz_id": "7b7d32ae-8f11-3a50-8588-251ee1482f6c",
+    "status": "described"
   },
   "sly fox|let's go all the way": {
     "artist": "Sly Fox",
@@ -6598,5 +6598,245 @@
     "source": "",
     "musicbrainz_id": "",
     "status": "not_found"
+  },
+  "rick astley|whenever you need somebody": {
+    "artist": "Rick Astley",
+    "title": "Whenever You Need Somebody",
+    "original_year": "1987",
+    "release_type": "Album",
+    "description": "Whenever You Need Somebody is the debut studio album by English singer Rick Astley, released on 16 November 1987 by RCA Records. It is his highest-selling album and has sold 15.2 million copies worldwide. The album is listed as the 136th best-selling album in Spain and was the seventh best-selling album of 1987 in the United Kingdom. A remastered version, containing rare remixes and extended versions, was released on 12 April 2010.",
+    "source": "https://en.wikipedia.org/wiki/Whenever_You_Need_Somebody",
+    "musicbrainz_id": "082c6aff-a7cc-36e0-a960-35a578ecd937",
+    "status": "described"
+  },
+  "the escape club|wild wild west": {
+    "artist": "The Escape Club",
+    "title": "Wild Wild West",
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "Wild Wild West is the second album by rock band The Escape Club, released in 1988. It includes their most well-known song, \"Wild, Wild West\". The album also included the singles \"Shake for the Sheik\" and \"Walking Through Walls\".",
+    "source": "https://en.wikipedia.org/wiki/Wild_Wild_West_(album)",
+    "musicbrainz_id": "823003e8-4864-3686-b7a2-67e2d2c99582",
+    "status": "described"
+  },
+  "various|hard to believe (a kiss covers compilation)": {
+    "artist": "Various",
+    "title": "Hard To Believe (A Kiss Covers Compilation)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "municipal waste|the last rager": {
+    "artist": "Municipal Waste",
+    "title": "The Last Rager",
+    "original_year": "2019",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "89917e8c-828d-4372-bff2-44f0d5e00aad",
+    "status": "matched"
+  },
+  "madonna|bedtime stories": {
+    "artist": "Madonna",
+    "title": "Bedtime Stories",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "Bedtime Stories is the sixth studio album by American singer and songwriter Madonna. It was released on October 24, 1994, by Maverick and Sire Records. After criticism ensued following multiple sexually explicit releases in 1992 and 1993—including her album Erotica, her book Sex, and her film appearances in Body of Evidence and Dangerous Game—Madonna decided to tone these themes down for Bedtime Stories.",
+    "source": "https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+    "musicbrainz_id": "b3c83c83-4280-363f-8ecc-9cb453a8ea18",
+    "status": "described"
+  },
+  "tiffany|tiffany": {
+    "artist": "Tiffany",
+    "title": "Tiffany",
+    "original_year": "1987",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "4b69db8a-13ec-3410-9d24-c41ed7ff215a",
+    "status": "matched"
+  },
+  "honeymoon suite|honeymoon suite": {
+    "artist": "Honeymoon Suite",
+    "title": "Honeymoon Suite",
+    "original_year": "1984",
+    "release_type": "Album",
+    "description": "Honeymoon Suite is the debut album by the Canadian rock band Honeymoon Suite, released in 1984 on Warner Bros. Records. In 1990 it was certified Triple Platinum in Canada. All four singles - \"New Girl Now\", \"Burning in Love\", \"Wave Babies\" and \"Stay in the Light\" - were also certified Gold in Canada.",
+    "source": "https://en.wikipedia.org/wiki/Honeymoon_Suite_(album)",
+    "musicbrainz_id": "29cb27f5-ab0f-3239-b858-c8c6f4cb5802",
+    "status": "described"
+  },
+  "ac/dc|let there be rock": {
+    "artist": "AC/DC",
+    "title": "Let There Be Rock",
+    "original_year": "1977",
+    "release_type": "Album",
+    "description": "Let There Be Rock is the fourth studio album by Australian rock band AC/DC. It was originally released on 21 March 1977 in Australasia, through Albert Productions label. A modified international edition was released on 25 July 1977, through Atlantic Records. It was the last AC/DC album to feature Mark Evans on bass.",
+    "source": "https://en.wikipedia.org/wiki/Let_There_Be_Rock",
+    "musicbrainz_id": "c9673ff0-15b5-394d-a5ec-3d2a27dfce83",
+    "status": "described"
+  },
+  "jan hammer|miami vice theme": {
+    "artist": "Jan Hammer",
+    "title": "Miami Vice Theme",
+    "original_year": "1985",
+    "release_type": "Single",
+    "description": "\"Miami Vice Theme\" is a musical piece composed and performed by Jan Hammer as the theme to the television series Miami Vice. It was first presented as part of the television broadcast of the show in September 1984, was released as a single in 1985, and peaked at number one on the Billboard Hot 100. It was the last instrumental to top the Hot 100 until 2013, when \"Harlem Shake\" by Baauer reached number one. \"Miami Vice Theme\" also peaked at number five in the UK and number four in Canada. In 1986, it won Grammy Awards for \"Best Instrumental Composition\" and \"Best Pop Instrumental Performance\". This piece, along with Glenn Frey's number two hit \"You Belong to the City\", put the Miami Vice soundtrack on the top of the US album chart for 11 weeks in 1985, making it the most successful TV soundtrack of all time until 2006, when Disney Channel's High School Musical beat its record.",
+    "source": "https://en.wikipedia.org/wiki/Miami_Vice_Theme",
+    "musicbrainz_id": "4da50127-b137-445b-8e1d-ab94a4ce2aa9",
+    "status": "described"
+  },
+  "various|miami vice ii (new music from the television series, \"miami vice\")": {
+    "artist": "Various",
+    "title": "Miami Vice II (New Music From The Television Series, \"Miami Vice\")",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "various|fat music for fat people": {
+    "artist": "Various",
+    "title": "Fat Music For Fat People",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "various|miami vice (music from the television series \"miami vice\")": {
+    "artist": "Various",
+    "title": "Miami Vice (Music From The Television Series \"Miami Vice\")",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "dipygus|dipygus": {
+    "artist": "Dipygus",
+    "title": "Dipygus",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "0b138c97-76bb-43e5-85f4-4fa4d19150b1",
+    "status": "matched"
+  },
+  "dangerous toys|greatest tricks": {
+    "artist": "Dangerous Toys",
+    "title": "Greatest Tricks",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "transit method|othervoid": {
+    "artist": "Transit Method",
+    "title": "Othervoid",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "a83f8598-36dd-44f7-9fc5-d2e066ffea9d",
+    "status": "matched"
+  },
+  "mean mistreater|razor wire": {
+    "artist": "Mean Mistreater",
+    "title": "Razor Wire",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "463e69ab-ece9-4151-890c-5b2bc7ea4fef",
+    "status": "matched"
+  },
+  "dipygus|wet market": {
+    "artist": "Dipygus",
+    "title": "Wet Market",
+    "original_year": "2023",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "1153762c-f73e-4bd0-9082-b04750216380",
+    "status": "matched"
+  },
+  "napalm death|greed killing / breed to breathe": {
+    "artist": "Napalm Death",
+    "title": "Greed Killing / Breed To Breathe",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "f3089aaa-9f7a-444f-b29d-ab49ffb823f0",
+    "status": "matched"
+  },
+  "the promise ring|nothing feels good": {
+    "artist": "The Promise Ring",
+    "title": "Nothing Feels Good",
+    "original_year": "1997",
+    "release_type": "Album",
+    "description": "Nothing Feels Good is the second studio album by American rock band the Promise Ring, released on October 14, 1997. The Promise Ring's lineup at the time of recording comprised Davey von Bohlen on vocals and guitar, Jason Gnewikow on guitar, Scott Beschta on bass guitar, and Dan Didier on drums. Produced by J. Robbins, the album marked a shift in the band's sound, refining to a more pop aesthetic while retaining their emo sound.",
+    "source": "https://en.wikipedia.org/wiki/Nothing_Feels_Good",
+    "musicbrainz_id": "a6cda2ba-f741-3f65-9dd9-9fcb7a7fcdce",
+    "status": "described"
+  },
+  "j. robbins|basilisk": {
+    "artist": "J. Robbins",
+    "title": "Basilisk",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d453f2d6-5dff-4c6a-af50-8b420dfbeca0",
+    "status": "matched"
+  },
+  "slope|freak dreams": {
+    "artist": "Slope",
+    "title": "Freak Dreams",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "542cacf6-0c3e-4a06-8407-5e916f75740e",
+    "status": "matched"
+  },
+  "jimmy eat world|static prevails": {
+    "artist": "Jimmy Eat World",
+    "title": "Static Prevails",
+    "original_year": "1996",
+    "release_type": "Album",
+    "description": "Static Prevails is the second studio album by American rock band Jimmy Eat World, released on July 23, 1996, through Capitol Records. Following the release of the band's self-titled debut album (1994), they signed to Capitol in mid-1995 for further releases. Carrier member Rick Burch replaced bassist Mitchel Porter, who left to become a Mormon missionary. Recorded at Sound City in Los Angeles and Big Fish in Encinitas, California, Wes Kidd, Mark Trombino, and Jimmy Eat World acted as producers for the album.",
+    "source": "https://en.wikipedia.org/wiki/Static_Prevails",
+    "musicbrainz_id": "29de996b-6655-310d-9c00-9b93d6514514",
+    "status": "described"
+  },
+  "maul|seraphic punishment": {
+    "artist": "Maul",
+    "title": "Seraphic Punishment",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "65e744b8-4da6-461b-ac71-629951a2074c",
+    "status": "matched"
+  },
+  "dissimulator|lower form resistance": {
+    "artist": "Dissimulator",
+    "title": "Lower Form Resistance",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "103b6846-feda-42ac-ab36-642f1d559086",
+    "status": "matched"
   }
 }

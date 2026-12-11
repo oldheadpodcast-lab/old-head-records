@@ -1,8 +1,36 @@
 {
   "username": "Vinyl.Date.Night",
-  "last_synced": "2026-12-10T00:08:10.854749+00:00",
-  "count": 2586,
+  "last_synced": "2026-12-11T02:40:23.745664+00:00",
+  "count": 2588,
   "records": [
+    {
+      "id": "38943682",
+      "instance_id": "2213707324",
+      "artist": "Xentrix (2)",
+      "title": "Allied With The Enemy",
+      "year": "2026",
+      "format": "Vinyl",
+      "label": "Listenable Records",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/aE7qoNY2ZVXo6yt9sYIIXmqxLL5xDNTK9KqIhiTxayQ/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTQz/NjgyLTE3OTQwNDI5/MjctMzQ0MS5qcGVn.jpeg",
+      "thumb": "https://i.discogs.com/HF9QpxyYLPCTWnH0fjYOp_bFNMLvpqJUsBUm10Zx5gY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTQz/NjgyLTE3OTQwNDI5/MjctMzQ0MS5qcGVn.jpeg",
+      "master_id": 4390284
+    },
+    {
+      "id": "34810013",
+      "instance_id": "2213707116",
+      "artist": "Camp Lo",
+      "title": "Uptown Saturday Night",
+      "year": "2025",
+      "format": "Vinyl",
+      "label": "Music On Vinyl",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/-KcA8t_o6D7k98OrpkePa4ieCSx-RSRbg1NfC0u8F-g/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODEw/MDEzLTE3NTY5MzEy/MDUtMzUzNC5qcGVn.jpeg",
+      "thumb": "https://i.discogs.com/MnTlwGUB77UspdQGXN4ur4J8pyuTBuEinKO25-Tz6TA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODEw/MDEzLTE3NTY5MzEy/MDUtMzUzNC5qcGVn.jpeg",
+      "master_id": 102891
+    },
     {
       "id": "28352590",
       "instance_id": "2212991269",

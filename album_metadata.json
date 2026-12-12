@@ -7088,5 +7088,255 @@
     "source": "",
     "musicbrainz_id": "",
     "status": "not_found"
+  },
+  "limp bizkit|still sucks": {
+    "artist": "Limp Bizkit",
+    "title": "Still Sucks",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "Still Sucks is the sixth studio album by American nu metal band Limp Bizkit. It was released on October 31, 2021, through Suretone Records. Work on the album began in 2012 but was marred by numerous delays for the next nine years. The album's lead single \"Dad Vibes\" was premiered at the end of a performance at Lollapalooza on August 2, 2021, and officially released on September 30, 2021, marking their first brand-new material to be released in seven years. This is the band's final album to feature longtime bassist Sam Rivers, before his death in October 2025, and also being the final album to feature the classic line-up.",
+    "source": "https://en.wikipedia.org/wiki/Still_Sucks",
+    "musicbrainz_id": "39bcad85-bc28-4b8c-beec-04573bdf4dc9",
+    "status": "described"
+  },
+  "fight|a small deadly space": {
+    "artist": "Fight",
+    "title": "A Small Deadly Space",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "fleshrot|unburied corpse": {
+    "artist": "Fleshrot",
+    "title": "Unburied Corpse",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "e48105f9-7e86-4505-91b6-4ff95c5d02b3",
+    "status": "matched"
+  },
+  "ac/dc|the razors edge": {
+    "artist": "AC/DC",
+    "title": "The Razors Edge",
+    "original_year": "1990",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "03759365-2f74-3f12-b884-280d3aa17f0e",
+    "status": "matched"
+  },
+  "judas priest|painkiller": {
+    "artist": "Judas Priest",
+    "title": "Painkiller",
+    "original_year": "1990",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "384f9bb3-6437-386f-8f1e-ff7c1b772455",
+    "status": "matched"
+  },
+  "sentenced 2 die|parasitic infection": {
+    "artist": "Sentenced 2 Die",
+    "title": "Parasitic Infection",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "various|summer school • original motion picture soundtrack": {
+    "artist": "Various",
+    "title": "Summer School • Original Motion Picture Soundtrack",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "various|kiss my ass: classic kiss regrooved": {
+    "artist": "Various",
+    "title": "Kiss My Ass: Classic Kiss Regrooved",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "red hot chili peppers|one hot minute": {
+    "artist": "Red Hot Chili Peppers",
+    "title": "One Hot Minute",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "One Hot Minute is the sixth studio album by American rock band Red Hot Chili Peppers, released on September 12, 1995 by Warner Bros. Records. The world-wide success of the band's previous studio album Blood Sugar Sex Magik (1991) caused their guitarist John Frusciante to become un-comfortable with their popularity, eventually quitting mid-tour in 1992. Following a series of short-term replacements, the band hired guitarist Dave Navarro in 1993; making it his only studio album with the band. Recording for the album took place at the Sound Factory in Hollywood, Los Angeles, California from June 1994 to February 1995. It marked their second collaboration between the band and producer Rick Rubin.",
+    "source": "https://en.wikipedia.org/wiki/One_Hot_Minute",
+    "musicbrainz_id": "0228aef5-0a09-369a-b848-349567572fa5",
+    "status": "described"
+  },
+  "rage against the machine|the battle of los angeles": {
+    "artist": "Rage Against The Machine",
+    "title": "The Battle Of Los Angeles",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "primus|pork soda": {
+    "artist": "Primus",
+    "title": "Pork Soda",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "Pork Soda is the third studio album by the American rock band Primus. It was released on April 20, 1993, by Interscope Records and Prawn Song Records. The album was certified gold in September 1993 and platinum in May 1997. The 2005 reissue comes in a digipak and contains a booklet with lyrics printed to nine songs, omitting \"Pork Soda\", which consists of a series of unintelligible rants. Claypool explained the term \"pork soda\" was meant to refer to how Primus – a band that, in his eyes, wasn't suitable for radio play – was \"an acquired taste, like a meat-flavored soda would be\", and that \"Pork Soda is the exact opposite of what people want from a soda these days. It’s got all the cholesterol, all the calories\".",
+    "source": "https://en.wikipedia.org/wiki/Pork_Soda",
+    "musicbrainz_id": "83e9f236-6687-3123-ad41-7338f4c22117",
+    "status": "described"
+  },
+  "various|a nightmare on elm street 4: the dream master": {
+    "artist": "Various",
+    "title": "A Nightmare On Elm Street 4: The Dream Master",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "fight|war of words": {
+    "artist": "Fight",
+    "title": "War Of Words",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "9d9f7ff0-174f-336c-9f5e-40a51680f2e0",
+    "status": "matched"
+  },
+  "helmet|aftertaste": {
+    "artist": "Helmet",
+    "title": "Aftertaste",
+    "original_year": "1997",
+    "release_type": "Album",
+    "description": "Aftertaste is the fourth studio album by American alternative metal band Helmet, released in 1997 on Interscope. It was the band's final album with original members John Stanier (drums) and Henry Bogdan (bass). Guitarist Rob Echeverria, who appeared on Helmet's previous outing, Betty, left the group to join Biohazard. Subsequently, the album was recorded as a three-piece, with Page Hamilton covering all the guitar parts. Guitarist Chris Traynor came on board for the supporting tour.",
+    "source": "https://en.wikipedia.org/wiki/Aftertaste_(album)",
+    "musicbrainz_id": "95f4c550-b6f8-3694-aef2-1b098e381c2a",
+    "status": "described"
+  },
+  "soundgarden|ultramega ok": {
+    "artist": "Soundgarden",
+    "title": "Ultramega OK",
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "Ultramega OK is the debut studio album by the American rock band Soundgarden, released on October 31, 1988, by SST Records. Following the release of the EPs Screaming Life (1987) and Fopp (1988), both for the Sub Pop record label, Soundgarden signed with SST and went to work on their first full-length release. The resulting album contained elements of psychedelic rock, hard rock, heavy metal and hardcore punk. The band supported the album with a tour in the United States, as well as its first overseas tour.",
+    "source": "https://en.wikipedia.org/wiki/Ultramega_OK",
+    "musicbrainz_id": "ea22eb82-c3b2-32c6-84cf-10f7e28b0230",
+    "status": "described"
+  },
+  "whitesnake|whitesnake": {
+    "artist": "Whitesnake",
+    "title": "Whitesnake",
+    "original_year": "1987",
+    "release_type": "Album",
+    "description": "Whitesnake, commonly known as 1987, is the seventh studio album by British rock band Whitesnake. The album was released by Geffen Records in the US on 16 March 1987 and by EMI Records in the UK two weeks later.",
+    "source": "https://en.wikipedia.org/wiki/Whitesnake_(album)",
+    "musicbrainz_id": "4182146e-3f7a-38e0-96d2-8ec32077f224",
+    "status": "described"
+  },
+  "europe|out of this world": {
+    "artist": "Europe",
+    "title": "Out Of This World",
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "8a2ac0cf-ff97-3894-bb42-8f1f57d9c791",
+    "status": "matched"
+  },
+  "teenage fanclub, de la soul|fallin'": {
+    "artist": "Teenage Fanclub, De La Soul",
+    "title": "Fallin'",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "silverchair|neon ballroom": {
+    "artist": "Silverchair",
+    "title": "Neon Ballroom",
+    "original_year": "1999",
+    "release_type": "Album",
+    "description": "Neon Ballroom is the third studio album by Australian rock band Silverchair, released in March 1999 by record labels Murmur and Epic. The songs \"Anthem for the Year 2000\", \"Ana's Song \" and \"Miss You Love\" were released as singles and a short film was released for the song \"Emotion Sickness\". Neon Ballroom debuted at No. 1 on the Australian albums chart and peaked at No. 50 on the US Billboard 200 chart. It was also their most successful album on the UK Albums Chart, where it peaked at No. 29. The album was nominated for 10 ARIA Awards and was certified Triple Platinum by the ARIA for selling over 210,000 copies in Australia. The album has been described as \"heavy rock with orchestral flourishes and synthetic touches with powerfully emotional lyrics\" that reflects the personal demons of frontman Daniel Johns due to the band's rapid international success.",
+    "source": "https://en.wikipedia.org/wiki/Neon_Ballroom",
+    "musicbrainz_id": "68e3a9aa-89cb-38b9-951f-16d35620aa1f",
+    "status": "described"
+  },
+  "silverchair|diorama": {
+    "artist": "Silverchair",
+    "title": "Diorama",
+    "original_year": "2002",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "5272623a-0545-307b-b811-025f14e24669",
+    "status": "matched"
+  },
+  "young black teenagers|young black teenagers": {
+    "artist": "Young Black Teenagers",
+    "title": "Young Black Teenagers",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "Young Black Teenagers is the debut album by the American rap group Young Black Teenagers, released in 1991. \"Loud & Hard to Hit\" peaked at No. 25 on the Hot Rap Singles chart. The album cover art is modeled after the Beatles' With the Beatles. After a negative radio response to the track \"Proud to Be Black\", MCA Records chose not to use its logo on the packaging. The group supported the album by touring with Public Enemy.",
+    "source": "https://en.wikipedia.org/wiki/Young_Black_Teenagers_(album)",
+    "musicbrainz_id": "44fa06b4-f2e1-318d-bbf4-037edc433700",
+    "status": "described"
+  },
+  "dan reed network|the heat": {
+    "artist": "Dan Reed Network",
+    "title": "The Heat",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "81858220-d529-3bec-af7e-5d2834bd27d9",
+    "status": "matched"
+  },
+  "alice in chains|unchained - the 1989 demos": {
+    "artist": "Alice In Chains",
+    "title": "Unchained - The 1989 Demos",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "white lion|big game": {
+    "artist": "White Lion",
+    "title": "Big Game",
+    "original_year": "1989",
+    "release_type": "Album",
+    "description": "Big Game is the third studio album by the American glam metal band White Lion. It was released on June 5, 1989, by Atlantic Records, reaching #19 on The Billboard 200 album chart, #28 in Canada and #47 In the UK. The album contains the MTV hits, \"Little Fighter\", \"Radar Love\" and \"Cry for Freedom\". This album has a lighter sound than previous albums.",
+    "source": "https://en.wikipedia.org/wiki/Big_Game_(album)",
+    "musicbrainz_id": "d1968208-beff-3ede-92bb-b704fdc8f07d",
+    "status": "described"
+  },
+  "silverchair|freak show": {
+    "artist": "Silverchair",
+    "title": "Freak Show",
+    "original_year": "1996",
+    "release_type": "Album",
+    "description": "Freak Show is the second studio album by Australian rock band Silverchair. It was released on 3 February 1997 by Murmur record label.",
+    "source": "https://en.wikipedia.org/wiki/Freak_Show_(album)",
+    "musicbrainz_id": "f5c21025-eab7-3dec-9995-8c503cc42a9e",
+    "status": "described"
   }
 }

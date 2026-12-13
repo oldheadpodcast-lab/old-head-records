@@ -1,8 +1,22 @@
 {
   "username": "Vinyl.Date.Night",
-  "last_synced": "2026-12-12T02:31:19.264082+00:00",
-  "count": 2588,
+  "last_synced": "2026-12-13T01:12:47.893539+00:00",
+  "count": 2589,
   "records": [
+    {
+      "id": "4104645",
+      "instance_id": "2214378172",
+      "artist": "The Art Of Noise",
+      "title": "In Visible Silence",
+      "year": "1986",
+      "format": "Vinyl",
+      "label": "Chrysalis, China Records",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/kUno37qmGWiAammwWzzCuxjMEW8mXzKn5zHah4NASeo/rs:fit/g:sm/q:90/h:598/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMDQ2/NDUtMTYxNDM3MDk4/Ny02NzI5LnBuZw.jpeg",
+      "thumb": "https://i.discogs.com/oZ2hAEFB3VHdpQSSGFk4OJs3OJBkw75PdWW9whZyvpI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMDQ2/NDUtMTYxNDM3MDk4/Ny02NzI5LnBuZw.jpeg",
+      "master_id": 2600
+    },
     {
       "id": "38943682",
       "instance_id": "2213707324",
@@ -4770,7 +4784,7 @@
       "title": "Cobra Kai Original Score",
       "year": "2021",
       "format": "Vinyl",
-      "label": "Mondo Tees LLC",
+      "label": "Mondo (3)",
       "notes": "",
       "folder": "1",
       "cover_image": "https://i.discogs.com/uBnux4-ErKYB4scO-raL0hCV-9dQZIi1LsRcLuuX7kU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjIy/NjI2LTE2MjcyNDAz/MjEtODM0Ni5qcGVn.jpeg",

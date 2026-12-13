@@ -7102,12 +7102,12 @@
   "fight|a small deadly space": {
     "artist": "Fight",
     "title": "A Small Deadly Space",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "A Small Deadly Space is the second and final studio album by heavy metal band Fight, released in April 1995. The album exudes a much darker and grungier sound than War of Words. A music video was made for \"Blowout in the Radio Room\".",
+    "source": "https://en.wikipedia.org/wiki/A_Small_Deadly_Space",
+    "musicbrainz_id": "2315bdab-d90f-3492-adaf-c295115d5a0f",
+    "status": "described"
   },
   "fleshrot|unburied corpse": {
     "artist": "Fleshrot",
@@ -7142,12 +7142,12 @@
   "sentenced 2 die|parasitic infection": {
     "artist": "Sentenced 2 Die",
     "title": "Parasitic Infection",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2023",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "517701f4-946c-47d8-bfe1-6ff77d668eb5",
+    "status": "matched"
   },
   "various|summer school • original motion picture soundtrack": {
     "artist": "Various",
@@ -7182,12 +7182,12 @@
   "rage against the machine|the battle of los angeles": {
     "artist": "Rage Against The Machine",
     "title": "The Battle Of Los Angeles",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1999",
+    "release_type": "Album",
+    "description": "The Battle of Los Angeles is the third studio album by the American rock band Rage Against the Machine, released on November 2, 1999, by Epic Records. At the 43rd Annual Grammy Awards, it was nominated for Best Rock Album, and the song \"Guerrilla Radio\" won the award for Best Hard Rock Performance. In their year-end lists, Time and Rolling Stone magazines both named the album the best of 1999.",
+    "source": "https://en.wikipedia.org/wiki/The_Battle_of_Los_Angeles_(album)",
+    "musicbrainz_id": "25e72bf4-09fc-3e66-9d31-9247d91b4819",
+    "status": "described"
   },
   "primus|pork soda": {
     "artist": "Primus",
@@ -7338,5 +7338,215 @@
     "source": "https://en.wikipedia.org/wiki/Freak_Show_(album)",
     "musicbrainz_id": "f5c21025-eab7-3dec-9995-8c503cc42a9e",
     "status": "described"
+  },
+  "the art of noise|in visible silence": {
+    "artist": "The Art Of Noise",
+    "title": "In Visible Silence",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "anthrax|the greater of two evils": {
+    "artist": "Anthrax",
+    "title": "The Greater Of Two Evils",
+    "original_year": "2004",
+    "release_type": "Album",
+    "description": "The Greater of Two Evils is a studio album by American heavy metal band Anthrax. It was released in November 2004 via Sanctuary.",
+    "source": "https://en.wikipedia.org/wiki/The_Greater_of_Two_Evils",
+    "musicbrainz_id": "a43e19ad-09e5-4100-b4d3-935297ef9674",
+    "status": "described"
+  },
+  "nirvana|keep you in a jar (live at u4, vienna, austria, nov 22nd, 1989 - fm broadcast)": {
+    "artist": "Nirvana",
+    "title": "Keep You In A Jar (Live At U4, Vienna, Austria, Nov 22nd, 1989 - FM Broadcast)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "hum|inlet": {
+    "artist": "Hum",
+    "title": "Inlet",
+    "original_year": "2020",
+    "release_type": "Album",
+    "description": "Inlet is the fifth studio album by the Champaign, Illinois alternative rock band Hum. It was surprise-released digitally to Bandcamp on June 23, 2020. The album has been received positively by critics. It is the final album to feature original drummer Bryan St. Pere who died on June 29, 2021.",
+    "source": "https://en.wikipedia.org/wiki/Inlet_(album)",
+    "musicbrainz_id": "213c3c06-f954-4a60-b655-721fabb52042",
+    "status": "described"
+  },
+  "hum|downward is heavenward": {
+    "artist": "Hum",
+    "title": "Downward Is Heavenward",
+    "original_year": "1998",
+    "release_type": "Album",
+    "description": "Downward Is Heavenward is the fourth studio album by the American post-hardcore/alternative rock band Hum. This was the band’s final album before their initial disbandment in 2000. Their next album Inlet was surprise released in 2020, 22 years after Downward is Heavenward.",
+    "source": "https://en.wikipedia.org/wiki/Downward_Is_Heavenward",
+    "musicbrainz_id": "f1afe4a3-5d81-3112-a048-999ad80db702",
+    "status": "described"
+  },
+  "hum|you'd prefer an astronaut": {
+    "artist": "Hum",
+    "title": "You'd Prefer An Astronaut",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "You'd Prefer an Astronaut is the third studio album by the American alternative rock band Hum, released on April 11, 1995, by RCA Records as their major label debut. The title of the album is a lyric lifted from the song \"I'd Like Your Hair Long\".",
+    "source": "https://en.wikipedia.org/wiki/You'd_Prefer_an_Astronaut",
+    "musicbrainz_id": "99b74f6b-49e6-37a9-8caf-e4d03533622d",
+    "status": "described"
+  },
+  "hum|electra 2000": {
+    "artist": "Hum",
+    "title": "Electra 2000",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "Electra 2000 is the second studio album by the American alternative rock band Hum. Originally released in 1993 by 12 Inch Records, the first run was limited to 1,000 copies had the band's name printed in black lettering. The album also included \"Monty Python Organ Grinder,\" an instrumental Monty Python song included as a secret track. The second release contains the same track listing as the first, but slightly different cover art, with red lettering rather than black. The album was released for a third time in 1997 by Martians Go Home and contains \"Diffuse\" as the final track. The song was recorded during the Electra 2000 sessions, but was initially released on the various artists compilation Feast of the Sybarites.",
+    "source": "https://en.wikipedia.org/wiki/Electra_2000",
+    "musicbrainz_id": "4e1612a2-e277-3dc8-b545-ad651090e426",
+    "status": "described"
+  },
+  "kylesa|from the vaults | vol. 1": {
+    "artist": "KYLESA",
+    "title": "From The Vaults | Vol. 1",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "alice in chains|live at la reina, sheraton 15th september 1990 kpfk 90.7 fm broadcast": {
+    "artist": "Alice In Chains",
+    "title": "Live At La Reina, Sheraton 15th September 1990 KPFK 90.7 FM Broadcast",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "nirvana|live at hollywood underground club, seattle, wa. 28th december 1988 - fm broadcast": {
+    "artist": "Nirvana",
+    "title": "Live At Hollywood Underground Club, Seattle, WA. 28th December 1988 - FM Broadcast",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "nirvana|evergreen state college (the broadcast 1987, april 17)": {
+    "artist": "Nirvana",
+    "title": "Evergreen State College (The Broadcast 1987, April 17)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "pantera|cowboys in la (live at the hollywood palladium june 27th, 1992)": {
+    "artist": "Pantera",
+    "title": "Cowboys In LA (Live At The Hollywood Palladium June 27th, 1992)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "red hot chili peppers|blood sugar sex magik": {
+    "artist": "Red Hot Chili Peppers",
+    "title": "Blood Sugar Sex Magik",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "Blood Sugar Sex Magik is the fifth album by the American rock band Red Hot Chili Peppers, released on September 24, 1991, by Warner Bros. Records. Produced by Rick Rubin, its musical style differed notably from the band's previous album Mother's Milk (1989), reducing the use of heavy metal guitar riffs and accentuating the melodic songwriting contributions of guitarist John Frusciante. The album's subject matter continues to incorporate the sexual innuendos and references to drugs and death that fascinate lead singer Anthony Kiedis, as well as themes of lust and exuberance.",
+    "source": "https://en.wikipedia.org/wiki/Blood_Sugar_Sex_Magik",
+    "musicbrainz_id": "68bee70d-b425-3813-aca7-dd7b912c3d11",
+    "status": "described"
+  },
+  "silverchair|frogstomp": {
+    "artist": "Silverchair",
+    "title": "Frogstomp",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "Frogstomp is the debut studio album by Australian rock band Silverchair. It was released on 27 March 1995, when the band members were only 15 years of age, by record label Murmur. The album features the band's most commercially successful single, \"Tomorrow\", which was first released on the band's debut EP of the same name six months earlier on 16 September 1994. Music videos were made for the album's four singles: \"Tomorrow\", \"Pure Massacre\", \"Israel's Son\", and \"Shade\".",
+    "source": "https://en.wikipedia.org/wiki/Frogstomp",
+    "musicbrainz_id": "51006b33-e0b6-33c0-958c-becd513d3a4f",
+    "status": "described"
+  },
+  "nailbomb|proud to commit commercial suicide": {
+    "artist": "Nailbomb",
+    "title": "Proud To Commit Commercial Suicide",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "Proud to Commit Commercial Suicide is a live album by industrial metal band Nailbomb which captures the band's live appearance at the 1995 Dynamo Open Air Festival. The album cover is a picture of the aftermath of the infamous Jonestown suicides. The album's title is a reference to the fact that the band promised they would release only one album.",
+    "source": "https://en.wikipedia.org/wiki/Proud_to_Commit_Commercial_Suicide",
+    "musicbrainz_id": "5363c8d6-8d5e-30e9-9112-ee8c89f9941a",
+    "status": "described"
+  },
+  "nothingness|supraliminal": {
+    "artist": "Nothingness",
+    "title": "Supraliminal",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "f3b15207-5a56-4516-a4a4-c2a02fcb307d",
+    "status": "matched"
+  },
+  "ac/dc|powerage": {
+    "artist": "AC/DC",
+    "title": "Powerage",
+    "original_year": "1978",
+    "release_type": "Album",
+    "description": "Powerage is the fifth studio album by Australian hard rock band AC/DC, released on 5 May 1978 in the United Kingdom and 25 May 1978 in the United States, by Albert Productions and Atlantic Records. This was the band's first album to feature Cliff Williams on bass guitar, and it was also the first AC/DC album not to have a title track and the first worldwide not to be released with a different album cover. Powerage was re-released in 2003 as part of the AC/DC Remasters series.",
+    "source": "https://en.wikipedia.org/wiki/Powerage",
+    "musicbrainz_id": "d1b829ec-6112-3562-b38f-26949564e106",
+    "status": "described"
+  },
+  "stabbing|extirpated mortal process": {
+    "artist": "Stabbing",
+    "title": "Extirpated Mortal Process",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "freaky fukin weirdoz|senseless wonder": {
+    "artist": "Freaky Fukin Weirdoz",
+    "title": "Senseless Wonder",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "9428235c-190f-377f-aab6-cfa66ca10161",
+    "status": "matched"
+  },
+  "j. robbins|un-becoming": {
+    "artist": "J. Robbins",
+    "title": "Un-Becoming",
+    "original_year": "2019",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "a23bb41a-346a-4812-9768-e3cb30902c58",
+    "status": "matched"
+  },
+  "atom seed|get in line": {
+    "artist": "Atom Seed",
+    "title": "Get In Line",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
   }
 }

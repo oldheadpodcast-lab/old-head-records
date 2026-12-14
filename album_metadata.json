@@ -7157,7 +7157,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "various|kiss my ass: classic kiss regrooved": {
     "artist": "Various",
@@ -7512,12 +7512,12 @@
   "stabbing|extirpated mortal process": {
     "artist": "Stabbing",
     "title": "Extirpated Mortal Process",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2022",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "7fbe6e4b-eead-480e-992f-b4dea61d3036",
+    "status": "matched"
   },
   "freaky fukin weirdoz|senseless wonder": {
     "artist": "Freaky Fukin Weirdoz",
@@ -7548,5 +7548,215 @@
     "source": "",
     "musicbrainz_id": "",
     "status": "error"
+  },
+  "anthrax|boston breakout (massachusetts broadcast 1993)": {
+    "artist": "Anthrax",
+    "title": "Boston Breakout (Massachusetts Broadcast 1993)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "madonna|express yourself": {
+    "artist": "Madonna",
+    "title": "Express Yourself",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "testament|dark roots of earth": {
+    "artist": "Testament",
+    "title": "Dark Roots Of Earth",
+    "original_year": "2012",
+    "release_type": "Album",
+    "description": "Dark Roots of Earth is the eleventh studio album by American thrash metal band Testament. It was released on July 27, 2012, in Europe, and four days later in North America by independent German record label Nuclear Blast Records. The album is available in three configurations, CD, CD/DVD and vinyl, with the latter two versions including four bonus tracks. The album was produced by Andy Sneap, who mixed and engineered the band's previous three studio releases, The Gathering (1999), First Strike Still Deadly (2001), and The Formation of Damnation (2008). The album artwork was created by Eliran Kantor. A music video was made for the track \"Native Blood\". Dark Roots of Earth entered the Billboard 200 at number 12, Testament's highest position ever.",
+    "source": "https://en.wikipedia.org/wiki/Dark_Roots_of_Earth",
+    "musicbrainz_id": "f40b7679-500f-4ed1-97c9-df732f3dc67c",
+    "status": "described"
+  },
+  "dan reed network|slam": {
+    "artist": "Dan Reed Network",
+    "title": "Slam",
+    "original_year": "1989",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "38ead3fb-2c12-3427-97ee-99ff7aa69a1d",
+    "status": "matched"
+  },
+  "metallica|master of puppets": {
+    "artist": "Metallica",
+    "title": "Master Of Puppets",
+    "original_year": "1986",
+    "release_type": "Album",
+    "description": "Master of Puppets is the third studio album by the American heavy metal band Metallica, released on March 3, 1986, by Elektra Records. Recorded in Copenhagen, Denmark, at Sweet Silence Studios with producer Flemming Rasmussen, it is the band's final album to feature bassist Cliff Burton. While touring in support of Master of Puppets, he died on September 27, 1986, after the band's tour bus was involved in an accident in Dörarp, Sweden.",
+    "source": "https://en.wikipedia.org/wiki/Master_of_Puppets",
+    "musicbrainz_id": "3d00fb45-f8ab-3436-a8e1-b4bfc4d66913",
+    "status": "described"
+  },
+  "milemarker|frigid forms sell": {
+    "artist": "Milemarker",
+    "title": "Frigid Forms Sell",
+    "original_year": "2000",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "b3d6f937-0c02-3f81-b7b2-304c343cedfd",
+    "status": "matched"
+  },
+  "snuff|flibbiddydibbiddydob": {
+    "artist": "Snuff",
+    "title": "Flibbiddydibbiddydob",
+    "original_year": "1990",
+    "release_type": "Album",
+    "description": "Flibbidydibbidydob is an EP of cover versions, including commercial jingles and a TV theme, by English punk rock band, Snuff. It was originally released in 1990 by Workers Playtime Records in the UK, and was later re-released in August 1996 on Fat Wreck Chords.",
+    "source": "https://en.wikipedia.org/wiki/Flibbiddydibbiddydob",
+    "musicbrainz_id": "12ee4c94-aaa4-3a8f-8b60-63fa763108ec",
+    "status": "described"
+  },
+  "skourge|torrential torment": {
+    "artist": "Skourge",
+    "title": "Torrential Torment",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "black breath|sentenced to life": {
+    "artist": "Black Breath",
+    "title": "Sentenced To Life",
+    "original_year": "2012",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "9f43e48e-3649-4aab-ab39-e6a3bf670f5c",
+    "status": "matched"
+  },
+  "revocation|existence is futile": {
+    "artist": "Revocation",
+    "title": "Existence Is Futile",
+    "original_year": "2009",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "38c6bc64-3ae2-4c1a-853e-653cc0e9a6ec",
+    "status": "matched"
+  },
+  "john williams|raiders of the lost ark: the movie on record": {
+    "artist": "John Williams",
+    "title": "Raiders Of The Lost Ark: The Movie On Record",
+    "original_year": "1981",
+    "release_type": "Other",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "5179891b-a6d1-49a8-bef7-4721768bab90",
+    "status": "matched"
+  },
+  "new kids on the block|hangin' tough": {
+    "artist": "New Kids On The Block",
+    "title": "Hangin' Tough",
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "Hangin' Tough is the second studio album by American boy band New Kids on the Block, released on August 12, 1988, by Columbia Records. It is widely regarded as the group's breakthrough album, gaining positive reviews for their musical transition from bubblegum pop to urban contemporary, blended with popular rock music. The group's label had planned to end their contract when their 1986 debut garnered little commercial and critical attention, which nearly led to their breakup. However, Maurice Starr, the group's producer, diligently persuaded the label to let them record a second album.",
+    "source": "https://en.wikipedia.org/wiki/Hangin'_Tough",
+    "musicbrainz_id": "6cdfe30c-1548-3206-90e3-f1442097bb42",
+    "status": "described"
+  },
+  "madonna|borderline": {
+    "artist": "Madonna",
+    "title": "Borderline",
+    "original_year": "1984",
+    "release_type": "Single",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "de175894-77c5-4e9a-b158-3927c64b8be0",
+    "status": "matched"
+  },
+  "david lee roth|skyscraper": {
+    "artist": "David Lee Roth",
+    "title": "Skyscraper",
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "Skyscraper is the second full-length studio album by David Lee Roth, released during his solo career after his departure from Van Halen. It was released on January 21, 1988, on Warner Bros. Records, shortly after the commercially and critically successful Eat 'Em and Smile Tour of 1986–1987.",
+    "source": "https://en.wikipedia.org/wiki/Skyscraper_(album)",
+    "musicbrainz_id": "12eae008-20ae-3b0d-a613-ddadc6618a58",
+    "status": "described"
+  },
+  "madonna|you can dance": {
+    "artist": "Madonna",
+    "title": "You Can Dance",
+    "original_year": "1987",
+    "release_type": "Album",
+    "description": "You Can Dance is the first remix album by American singer and songwriter Madonna. It was released on November 16, 1987, in the UK and November 17, 1987, in the US by Sire Records. The album contains remixes of tracks from her first three studio albums—Madonna (1983), Like a Virgin (1984) and True Blue (1986)—and a new track, \"Spotlight\". In the 1980s, remixing was still a new concept. The mixes on You Can Dance exhibited a number of typical mixing techniques. Instrumental passages were lengthened to increase the time for dancing and vocal phrases were repeated and subjected to multiple echoes. The album cover denoted Madonna's continuous fascination with Hispanic culture.",
+    "source": "https://en.wikipedia.org/wiki/You_Can_Dance",
+    "musicbrainz_id": "a70bd0f3-2af4-3fb0-b4af-d94b0c3a882f",
+    "status": "described"
+  },
+  "black breath|heavy breathing": {
+    "artist": "Black Breath",
+    "title": "Heavy Breathing",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "madonna|who's that girl (original motion picture soundtrack)": {
+    "artist": "Madonna",
+    "title": "Who's That Girl (Original Motion Picture Soundtrack)",
+    "original_year": "1987",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "ef3ddb39-4ac9-3339-b0ee-a86f8fc4be25",
+    "status": "matched"
+  },
+  "zoinks!|bad move space cadet": {
+    "artist": "Zoinks!",
+    "title": "Bad Move Space Cadet",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "f32a0131-4a63-3994-ab99-0cbcde6041c2",
+    "status": "matched"
+  },
+  "madonna|angel": {
+    "artist": "Madonna",
+    "title": "Angel",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "metallica|kill 'em all": {
+    "artist": "Metallica",
+    "title": "Kill 'Em All",
+    "original_year": "1983",
+    "release_type": "Album",
+    "description": "Kill 'Em All is the debut album by the American heavy metal band Metallica, released on July 25, 1983 in San Francisco, California, through the independent label Megaforce Records. After forming in 1981, Metallica began by playing shows in local clubs in Los Angeles. They recorded several demos to gain attention from club owners and eventually relocated to San Francisco to secure the services of bassist Cliff Burton. The group's No Life 'til Leather demo tape (1982) was noticed by Megaforce label head Jon Zazula, who signed them and provided a $15,000 recording budget. Guitarist Dave Mustaine, who co-wrote several of Kill 'Em All's songs, was fired shortly before recording began; he was replaced by Kirk Hammett.",
+    "source": "https://en.wikipedia.org/wiki/Kill_'Em_All",
+    "musicbrainz_id": "f44f4f73-a714-31a1-a4b8-bfcaaf311f50",
+    "status": "described"
+  },
+  "madonna|like a prayer": {
+    "artist": "Madonna",
+    "title": "Like A Prayer",
+    "original_year": "1989",
+    "release_type": "Album",
+    "description": "Like a Prayer is the fourth studio album by American singer and songwriter Madonna. It was released on March 20, 1989, by Sire Records. It saw Madonna continue to work with the producers Patrick Leonard and Stephen Bray, with whom she had collaborated on her previous album True Blue (1986), and the soundtrack for the 1987 film Who's That Girl. The musician Prince also collaborated on the record, co-writing and co-producing one of the tracks alongside Madonna. Her most introspective release at the time, Like a Prayer is a pop record with elements of rock and dance-pop. Its lyrics deal with personal themes she had been too afraid to approach on previous albums: her Catholic upbringing, her troubled marriage to actor Sean Penn, the death of her mother, and her relationship with her father.",
+    "source": "https://en.wikipedia.org/wiki/Like_a_Prayer_(album)",
+    "musicbrainz_id": "1f75a8df-176c-3d23-8f1f-b0c8935682ec",
+    "status": "described"
   }
 }

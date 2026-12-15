@@ -7437,7 +7437,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "nirvana|evergreen state college (the broadcast 1987, april 17)": {
     "artist": "Nirvana",
@@ -7542,12 +7542,12 @@
   "atom seed|get in line": {
     "artist": "Atom Seed",
     "title": "Get In Line",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1990",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "acf7f630-c8f5-31b9-a8cd-52157f65e2de",
+    "status": "matched"
   },
   "anthrax|boston breakout (massachusetts broadcast 1993)": {
     "artist": "Anthrax",
@@ -7562,12 +7562,12 @@
   "madonna|express yourself": {
     "artist": "Madonna",
     "title": "Express Yourself",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1989",
+    "release_type": "Single",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "3edd9444-9bad-4aa6-b8e8-bbeba4b35b61",
+    "status": "matched"
   },
   "testament|dark roots of earth": {
     "artist": "Testament",
@@ -7622,12 +7622,12 @@
   "skourge|torrential torment": {
     "artist": "Skourge",
     "title": "Torrential Torment",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2023",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "bffeafc0-8ba8-48bf-baad-a38c26706bb8",
+    "status": "matched"
   },
   "black breath|sentenced to life": {
     "artist": "Black Breath",
@@ -7732,12 +7732,12 @@
   "madonna|angel": {
     "artist": "Madonna",
     "title": "Angel",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1985",
+    "release_type": "Single",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "8d0d5786-bf73-4950-ac27-6943e70bd2cc",
+    "status": "matched"
   },
   "metallica|kill 'em all": {
     "artist": "Metallica",
@@ -7757,6 +7757,196 @@
     "description": "Like a Prayer is the fourth studio album by American singer and songwriter Madonna. It was released on March 20, 1989, by Sire Records. It saw Madonna continue to work with the producers Patrick Leonard and Stephen Bray, with whom she had collaborated on her previous album True Blue (1986), and the soundtrack for the 1987 film Who's That Girl. The musician Prince also collaborated on the record, co-writing and co-producing one of the tracks alongside Madonna. Her most introspective release at the time, Like a Prayer is a pop record with elements of rock and dance-pop. Its lyrics deal with personal themes she had been too afraid to approach on previous albums: her Catholic upbringing, her troubled marriage to actor Sean Penn, the death of her mother, and her relationship with her father.",
     "source": "https://en.wikipedia.org/wiki/Like_a_Prayer_(album)",
     "musicbrainz_id": "1f75a8df-176c-3d23-8f1f-b0c8935682ec",
+    "status": "described"
+  },
+  "the art of noise|in no sense? nonsense!": {
+    "artist": "The Art Of Noise",
+    "title": "In No Sense? Nonsense!",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "joe public|joe public": {
+    "artist": "Joe Public",
+    "title": "Joe Public",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "Joe Public is the debut studio album by American new jack swing quartet Joe Public. from Buffalo New York. It was released on January 28, 1992, via Columbia Records. The recording sessions took place at Minot Sound Studio in White Plains, New York. The album was produced by Lionel Job and Joe Public.",
+    "source": "https://en.wikipedia.org/wiki/Joe_Public_(album)",
+    "musicbrainz_id": "34381cce-828e-3c5f-86a4-c134818837c6",
+    "status": "described"
+  },
+  "hemotoxin|when time becomes loss": {
+    "artist": "Hemotoxin",
+    "title": "When Time Becomes Loss",
+    "original_year": "2024",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "91b74b80-f293-4e69-93cb-4a20d6b756ac",
+    "status": "matched"
+  },
+  "judas priest|sad wings of destiny": {
+    "artist": "Judas Priest",
+    "title": "Sad Wings Of Destiny",
+    "original_year": "1976",
+    "release_type": "Album",
+    "description": "Sad Wings of Destiny is the second studio album by English heavy metal band Judas Priest, released on 26 March 1976 by Gull Records. It is considered the album on which Judas Priest consolidated their sound and image, and songs from it such as \"Victim of Changes\" and \"The Ripper\" have since become live standards. It was the band's only album to feature drummer Alan Moore on every track.",
+    "source": "https://en.wikipedia.org/wiki/Sad_Wings_of_Destiny",
+    "musicbrainz_id": "04b8ba32-4b02-3f06-a533-f9938b70b925",
+    "status": "described"
+  },
+  "henry rollins|big ugly mouth": {
+    "artist": "Henry Rollins",
+    "title": "Big Ugly Mouth",
+    "original_year": "1987",
+    "release_type": "Album",
+    "description": "Big Ugly Mouth is the second live spoken word album by Henry Rollins, released in 1987 on Quarterstick Records. It was reissued with his first spoken word album, Short Walk On A Long Pier, (1985) and new artwork on 2.13.61 Records in 2005. It was recorded at various tour dates in 1987 at Madison, WI, Chicago, IL, Minneapolis, MN, Denver, CO, Los Angeles, CA and New Brunswick, NJ.",
+    "source": "https://en.wikipedia.org/wiki/Big_Ugly_Mouth",
+    "musicbrainz_id": "4ed343f2-eed8-430c-9d44-7f4f84a2bac3",
+    "status": "described"
+  },
+  "exposé|exposure": {
+    "artist": "Exposé",
+    "title": "Exposure",
+    "original_year": "1987",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "88482a4b-5ec1-3f17-8a83-e8f782bc3f1b",
+    "status": "matched"
+  },
+  "madonna|true blue": {
+    "artist": "Madonna",
+    "title": "True Blue",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "crown roast|george": {
+    "artist": "Crown Roast",
+    "title": "George",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "dan reed network|dan reed network": {
+    "artist": "Dan Reed Network",
+    "title": "Dan Reed Network",
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "da24c064-8c2f-3ef4-ab33-d03f8af0ba85",
+    "status": "matched"
+  },
+  "kris kross|warm it up": {
+    "artist": "Kris Kross",
+    "title": "Warm It Up",
+    "original_year": "1992",
+    "release_type": "Single",
+    "description": "\"Warm It Up\" is a song by American hip-hop duo Kris Kross, released in June 1992 by Ruffhouse and Columbia Records as the second single from their debut album, Totally Krossed Out (1992). Written and produced by Jermaine Dupri, the song was released as the follow-up to the duo's multi-platinum chart topping hit, \"Jump\" on June 4. It became the second consecutive top-15 hit released from the album, reaching number 13 on both the US Billboard Hot 100 and Cash Box Top 100 charts. Additionally, it peaked at number four in Canada, as well as becoming the duo's second consecutive single to reach number one on the Billboard and Cash Box Rap charts. \"Warm It Up\" was certified gold on August 8, 1992 and the accompanying music video was directed by Rich Murray, who had previously directed the video for \"Jump\". It was awarded Best Rap Video by a new artist by Billboard magazine in 1992.",
+    "source": "https://en.wikipedia.org/wiki/Warm_It_Up",
+    "musicbrainz_id": "6d4c8f42-2cc2-4e11-9f8d-11e9efa663c7",
+    "status": "described"
+  },
+  "living colour|leave it alone": {
+    "artist": "Living Colour",
+    "title": "Leave It Alone",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "skatenigs|stupid people shouldn't breed": {
+    "artist": "Skatenigs",
+    "title": "Stupid People Shouldn't Breed",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "97b657b7-acdc-361c-9091-04b062c24168",
+    "status": "matched"
+  },
+  "daryl hall & john oates|say it isn't so": {
+    "artist": "Daryl Hall & John Oates",
+    "title": "Say It Isn't So",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "daryl hall & john oates|a nite at the apollo live!": {
+    "artist": "Daryl Hall & John Oates",
+    "title": "A Nite At The Apollo Live!",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "living colour|type": {
+    "artist": "Living Colour",
+    "title": "Type",
+    "original_year": "1990",
+    "release_type": "Single",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "0e52b415-deaa-4762-9d69-86edfe915ec1",
+    "status": "matched"
+  },
+  "stick|resistance": {
+    "artist": "Stick",
+    "title": "Resistance",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "phil collins|a groovy kind of love": {
+    "artist": "Phil Collins",
+    "title": "A Groovy Kind Of Love",
+    "original_year": "1988",
+    "release_type": "Single",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "af48083a-a106-42a3-90c7-a9d87c241e90",
+    "status": "matched"
+  },
+  "bobby brown|roni": {
+    "artist": "Bobby Brown",
+    "title": "Roni",
+    "original_year": "1988",
+    "release_type": "Single",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "71d9e640-4ef4-4c69-ac22-45a753c9d128",
+    "status": "matched"
+  },
+  "tad|8-way santa": {
+    "artist": "Tad",
+    "title": "8-Way Santa",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "8-Way Santa is the second album by the Seattle grunge band Tad. It was released on February 15, 1991, through Sub Pop.",
+    "source": "https://en.wikipedia.org/wiki/8-Way_Santa",
+    "musicbrainz_id": "03bfdc4f-fa1e-3c45-ba09-78885696be05",
     "status": "described"
   }
 }

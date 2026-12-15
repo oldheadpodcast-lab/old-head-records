@@ -1,8 +1,50 @@
 {
   "username": "Vinyl.Date.Night",
-  "last_synced": "2026-12-14T00:58:08.568921+00:00",
-  "count": 2589,
+  "last_synced": "2026-12-15T06:42:27.639921+00:00",
+  "count": 2592,
   "records": [
+    {
+      "id": "1360507",
+      "instance_id": "2215271628",
+      "artist": "The Art Of Noise",
+      "title": "In No Sense? Nonsense!",
+      "year": "1987",
+      "format": "Vinyl",
+      "label": "Chrysalis, China Records",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/I2RcF15o1myHkKPRM04bQ8w470Lee16G-mf6yibOEm8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjA1/MDctMTUyMjU0MjY2/OC00MzE0LmpwZWc.jpeg",
+      "thumb": "https://i.discogs.com/F94iINAiOb69Pewj49ELyKuP51Cn63bOu39uP9oYWpg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjA1/MDctMTUyMjU0MjY2/OC00MzE0LmpwZWc.jpeg",
+      "master_id": 2496
+    },
+    {
+      "id": "1572175",
+      "instance_id": "2215271576",
+      "artist": "Joe Public",
+      "title": "Joe Public",
+      "year": "1992",
+      "format": "Vinyl",
+      "label": "Columbia",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/PpQzyxR_f2fnBlEp-PuwwVlTc81Tkx0tYieXvImH49Q/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzIx/NzUtMTIyOTM1MzY5/Ni5qcGVn.jpeg",
+      "thumb": "https://i.discogs.com/0IVWbo988VNHk-j4uWR6TG5LZKiMlxydzU3yBXt8OOY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzIx/NzUtMTIyOTM1MzY5/Ni5qcGVn.jpeg",
+      "master_id": 112199
+    },
+    {
+      "id": "30667330",
+      "instance_id": "2215167867",
+      "artist": "Hemotoxin",
+      "title": "When Time Becomes Loss",
+      "year": "2024",
+      "format": "Vinyl",
+      "label": "Pulverised Records",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/aaW1ccxhdkABgS4bW4OUS5GWmnS8xCky88av32gS_-c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjY3/MzMwLTE3MTU2MDUy/OTgtOTg4MS5qcGVn.jpeg",
+      "thumb": "https://i.discogs.com/yeq0V1vDxIjoBnoSMo9sIlNtpfJAB8OfvaluxMZNK50/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjY3/MzMwLTE3MTU2MDUy/OTgtOTg4MS5qcGVn.jpeg",
+      "master_id": 3484969
+    },
     {
       "id": "4104645",
       "instance_id": "2214378172",

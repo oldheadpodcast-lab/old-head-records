@@ -1,8 +1,22 @@
 {
   "username": "Vinyl.Date.Night",
-  "last_synced": "2026-12-15T06:42:27.639921+00:00",
-  "count": 2592,
+  "last_synced": "2026-12-16T04:21:25.908876+00:00",
+  "count": 2593,
   "records": [
+    {
+      "id": "21302191",
+      "instance_id": "2215460259",
+      "artist": "Naughty By Nature",
+      "title": "Naughty By Nature",
+      "year": "2021",
+      "format": "Vinyl",
+      "label": "Tommy Boy",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/S4nEBvio6Tjc8agFtdSFkfBf7k02YKnAx6lTLGkoopk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzAy/MTkxLTE2MzkxOTA5/ODAtMjMxNC5qcGVn.jpeg",
+      "thumb": "https://i.discogs.com/GjhUg0xXfvAqkA1kZ3X-6VSk-VCll7PJicoguxC2M9E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzAy/MTkxLTE2MzkxOTA5/ODAtMjMxNC5qcGVn.jpeg",
+      "master_id": 130529
+    },
     {
       "id": "1360507",
       "instance_id": "2215271628",
@@ -415,7 +429,7 @@
       "artist": "Slift",
       "title": "Fantasia",
       "year": "2026",
-      "format": "Vinyl",
+      "format": "Vinyl, Vinyl, All Media",
       "label": "Sub Pop",
       "notes": "",
       "folder": "1",

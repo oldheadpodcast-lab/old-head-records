@@ -7982,12 +7982,12 @@
   "tad|quick and dirty": {
     "artist": "Tad",
     "title": "Quick And Dirty",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2018",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "e2912041-c351-47c5-8e83-b58e078631df",
+    "status": "matched"
   },
   "atheist|piece of time": {
     "artist": "Atheist",
@@ -8167,6 +8167,226 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "c2e2e813-2388-47d9-a100-0af9fcfeb9fc",
+    "status": "matched"
+  },
+  "hanson|middle of nowhere": {
+    "artist": "Hanson",
+    "title": "Middle Of Nowhere",
+    "original_year": "1997",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "fc604ad1-405b-3aa2-bc24-8565ee2e622d",
+    "status": "matched"
+  },
+  "200 stab wounds|masters of morbidity": {
+    "artist": "200 Stab Wounds",
+    "title": "Masters Of Morbidity",
+    "original_year": "2022",
+    "release_type": "Single",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "1c584fa2-a293-4b74-bb9e-3151dbf275be",
+    "status": "matched"
+  },
+  "descendents|cool to be you": {
+    "artist": "Descendents",
+    "title": "Cool To Be You",
+    "original_year": "2004",
+    "release_type": "Album",
+    "description": "Cool to Be You is the sixth studio album by the American punk rock band the Descendents, released on March 23, 2004, through Fat Wreck Chords. It was their first album of new studio material since 1996's Everything Sucks, which had been released through Epitaph Records. Following Everything Sucks, singer Milo Aukerman had returned to his biochemistry career while the other members—bassist Karl Alvarez, guitarist Stephen Egerton, and drummer Bill Stevenson—had continued with their other band All, releasing two more studio albums and a live album through Epitaph between 1998 and 2001 with singer Chad Price. Cool to Be You was recorded with Aukerman in 2002, but its release was delayed until 2004. The band switched from Epitaph to Fat Wreck Chords partly due to the enthusiasm of label head Fat Mike, who cited the Descendents as one of his favorite bands. Cool to Be You became the fourth Descendents release to chart, reaching No. 143 on the Billboard 200 and No. 6 amongst independent albums.",
+    "source": "https://en.wikipedia.org/wiki/Cool_to_Be_You",
+    "musicbrainz_id": "3dfb6829-5d58-3847-9449-d199d5e5a1af",
+    "status": "described"
+  },
+  "blink-182|dude ranch": {
+    "artist": "Blink-182",
+    "title": "Dude Ranch",
+    "original_year": "1997",
+    "release_type": "Album",
+    "description": "Dude Ranch is the second studio album by the American rock band Blink-182, released on June 17, 1997. The trio formed in 1992 amid the San Diego skate-punk circuit, and built a growing grassroots following through heavy touring. The growing commercial appeal of punk rock brought the band to the attention of major labels, and the resulting arrangement saw Dude Ranch issued on indie Cargo Music with MCA Records handling distribution. It is the band's final album recorded with all three original members, as drummer Scott Raynor was dismissed from the band in 1998.",
+    "source": "https://en.wikipedia.org/wiki/Dude_Ranch_(album)",
+    "musicbrainz_id": "19b6b24f-b273-3d4b-91f4-0720cd0f3bcd",
+    "status": "described"
+  },
+  "filth is eternal|love is a lie, filth is eternal": {
+    "artist": "Filth Is Eternal",
+    "title": "Love Is A Lie, Filth Is Eternal",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "ef6a2741-2b74-4132-b14d-5aeafbba9b08",
+    "status": "matched"
+  },
+  "judas priest|stained class": {
+    "artist": "Judas Priest",
+    "title": "Stained Class",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "judas priest|sin after sin": {
+    "artist": "Judas Priest",
+    "title": "Sin After Sin",
+    "original_year": "1977",
+    "release_type": "Album",
+    "description": "Sin After Sin is the third studio album by English heavy metal band Judas Priest, released on 8 April 1977 by Columbia Records, and on 22 April in the UK, by CBS Records. Produced by Deep Purple bassist Roger Glover, it was the band's major label debut, their first album for the label, and their only album to feature drummer Simon Phillips, a studio musician who replaced drummer Alan Moore for the recording sessions.",
+    "source": "https://en.wikipedia.org/wiki/Sin_After_Sin",
+    "musicbrainz_id": "7ce1b3f3-4524-3db3-a228-5624bafec8e0",
+    "status": "described"
+  },
+  "nirvana|in utero": {
+    "artist": "Nirvana",
+    "title": "In Utero",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "In Utero is the third and final studio album by American rock band Nirvana, first released on September 13, 1993 in the UK and Europe, and internationally on 21 September by DGC Records. Displeased with the polished production of their previous album Nevermind (1991), Nirvana hired Steve Albini to give In Utero a more abrasive tone.",
+    "source": "https://en.wikipedia.org/wiki/In_Utero",
+    "musicbrainz_id": "2a0981fb-9593-3019-864b-ce934d97a16e",
+    "status": "described"
+  },
+  "static-x|wisconsin death trip": {
+    "artist": "Static-X",
+    "title": "Wisconsin Death Trip",
+    "original_year": "1999",
+    "release_type": "Album",
+    "description": "Wisconsin Death Trip is the debut studio album by American industrial metal band Static-X, released on March 23, 1999, by Warner Bros. Records.",
+    "source": "https://en.wikipedia.org/wiki/Wisconsin_Death_Trip_(album)",
+    "musicbrainz_id": "a4f77289-1d1c-3e28-8bb1-e14f8160d705",
+    "status": "described"
+  },
+  "peeping tom|peeping tom": {
+    "artist": "Peeping Tom",
+    "title": "Peeping Tom",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "4ad2bc22-90c6-42bf-9bfd-7befcb4f1b58",
+    "status": "matched"
+  },
+  "dangerous toys|the r*tist 4*merly known as dangerous toys": {
+    "artist": "Dangerous Toys",
+    "title": "The R*tist 4*merly Known As Dangerous Toys",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "blink-182|one more time...": {
+    "artist": "Blink-182",
+    "title": "One More Time...",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "blink-182|cheshire cat": {
+    "artist": "Blink-182",
+    "title": "Cheshire Cat",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "korn|life is peachy": {
+    "artist": "Korn",
+    "title": "Life Is Peachy",
+    "original_year": "1996",
+    "release_type": "Album",
+    "description": "Life Is Peachy is the second studio album by American nu metal band Korn. It was released on October 15, 1996, through both Immortal Records and Epic Records. After the release of Korn's 1994 self-titled debut album, the band reunited with Ross Robinson to produce and went back to Indigo Ranch Studios to record. Life Is Peachy features such themes as drugs, social encounters, sex, betrayal, and revenge. The album has fourteen tracks, excluding the hidden track after \"Kill You\". Martin Riedl photographed its cover art, and its title is credited to Korn's bassist Reginald \"Fieldy\" Arvizu. Life Is Peachy was Korn's first significant breakthrough, which came from constant touring after the debut album's release and building a fan base, thus fueling great expectations.",
+    "source": "https://en.wikipedia.org/wiki/Life_Is_Peachy",
+    "musicbrainz_id": "e958aac9-4f24-3077-96de-117ec44d4dbb",
+    "status": "described"
+  },
+  "fugitive|maniac": {
+    "artist": "Fugitive",
+    "title": "Maniac",
+    "original_year": "2022",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "0b4be855-0896-4fa9-a02d-3b8896c4e658",
+    "status": "matched"
+  },
+  "the lion's daughter|bath house": {
+    "artist": "The Lion's Daughter",
+    "title": "Bath House",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "rage against the machine|evil empire": {
+    "artist": "Rage Against The Machine",
+    "title": "Evil Empire",
+    "original_year": "1996",
+    "release_type": "Album",
+    "description": "Evil Empire is the second studio album by the American rock band Rage Against the Machine, released on April 16, 1996, by Epic Records. It debuted at number 1 on the US Billboard 200 chart with first-week sales of 249,000 copies, and the song \"Tire Me\" won a 1996 Grammy Award for Best Metal Performance; \"Bulls on Parade\" and \"People of the Sun\" were nominated for Grammys for Best Hard Rock Performance. On May 24, 2000, the album was certified triple platinum by the Recording Industry Association of America.",
+    "source": "https://en.wikipedia.org/wiki/Evil_Empire_(album)",
+    "musicbrainz_id": "1b469da1-e542-346b-84e6-4d7fe45be181",
+    "status": "described"
+  },
+  "van halen|the collection ii": {
+    "artist": "Van Halen",
+    "title": "The Collection II",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "0d11a87f-5978-4abc-8efd-a6a2ba886925",
+    "status": "matched"
+  },
+  "all|pummel": {
+    "artist": "All",
+    "title": "Pummel",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "Pummel is the sixth studio album by the American punk rock band All, released on April 4, 1995, through Interscope Records. It was the band's only album released through a major record label, and the first album recorded at The Blasting Room, a recording studio in Fort Collins, Colorado, built by the band members and financed with money acquired from their recording contract with Interscope.",
+    "source": "https://en.wikipedia.org/wiki/Pummel_(album)",
+    "musicbrainz_id": "116b1e13-04be-346f-b3d4-75f076660159",
+    "status": "described"
+  },
+  "brujeria|esto es brujeria": {
+    "artist": "Brujeria",
+    "title": "Esto Es Brujeria",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "grove street|the path to righteousness": {
+    "artist": "Grove Street",
+    "title": "The Path To Righteousness",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "e32d7939-21dd-409f-9158-b834465c22b6",
+    "status": "matched"
+  },
+  "filth is eternal|find out": {
+    "artist": "Filth Is Eternal",
+    "title": "Find Out",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "38ee6635-2bdf-4134-99cb-7561a08e8bff",
     "status": "matched"
   }
 }

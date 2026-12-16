@@ -7702,12 +7702,12 @@
   "black breath|heavy breathing": {
     "artist": "Black Breath",
     "title": "Heavy Breathing",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2010",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "5a9906b8-10fe-4b1c-af08-2c25b8a8e467",
+    "status": "matched"
   },
   "madonna|who's that girl (original motion picture soundtrack)": {
     "artist": "Madonna",
@@ -7822,12 +7822,12 @@
   "madonna|true blue": {
     "artist": "Madonna",
     "title": "True Blue",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1986",
+    "release_type": "Album",
+    "description": "True Blue is the third studio album by American singer and songwriter Madonna. It was released on June 30, 1986, by Sire Records. Madonna had greater control over the creative direction of True Blue than on her second studio album, Like a Virgin (1984), as she attempted to establish herself as a serious artist and appeal to a broader, more mature audience.",
+    "source": "https://en.wikipedia.org/wiki/True_Blue_(album)",
+    "musicbrainz_id": "eb9c3e50-cfa9-3502-af63-41d39c4c3fa6",
+    "status": "described"
   },
   "crown roast|george": {
     "artist": "Crown Roast",
@@ -7862,12 +7862,12 @@
   "living colour|leave it alone": {
     "artist": "Living Colour",
     "title": "Leave It Alone",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1993",
+    "release_type": "Single",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "f3e99a72-412f-353c-9cec-5bffc7d9819d",
+    "status": "matched"
   },
   "skatenigs|stupid people shouldn't breed": {
     "artist": "Skatenigs",
@@ -7948,5 +7948,225 @@
     "source": "https://en.wikipedia.org/wiki/8-Way_Santa",
     "musicbrainz_id": "03bfdc4f-fa1e-3c45-ba09-78885696be05",
     "status": "described"
+  },
+  "naughty by nature|naughty by nature": {
+    "artist": "Naughty By Nature",
+    "title": "Naughty By Nature",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "Naughty by Nature is the second album from Naughty by Nature, released on September 3, 1991, by Tommy Boy Records. It was a critical and commercial success, having been certified Platinum on February 6, 1992, thanks in large part to the hit single, \"O.P.P.,\" which reached number 6 on the Billboard Hot 100 in 1991.",
+    "source": "https://en.wikipedia.org/wiki/Naughty_by_Nature_(album)",
+    "musicbrainz_id": "d74f72d8-d7e1-3106-8fd1-749d96b975e8",
+    "status": "described"
+  },
+  "hammerbox|hammerbox": {
+    "artist": "Hammerbox",
+    "title": "Hammerbox",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "Hammerbox is the debut studio album from Seattle rock band Hammerbox.",
+    "source": "https://en.wikipedia.org/wiki/Hammerbox_(album)",
+    "musicbrainz_id": "c59e0754-0c94-3bb2-b268-b1eff2717c6f",
+    "status": "described"
+  },
+  "snuff|reach": {
+    "artist": "Snuff",
+    "title": "Reach",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d9a53215-08f9-369a-b664-0d19b2291aaa",
+    "status": "matched"
+  },
+  "tad|quick and dirty": {
+    "artist": "Tad",
+    "title": "Quick And Dirty",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "atheist|piece of time": {
+    "artist": "Atheist",
+    "title": "Piece Of Time",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "atheist|unquestionable presence": {
+    "artist": "Atheist",
+    "title": "Unquestionable Presence",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "Unquestionable Presence is the second studio album by American death metal band Atheist. It was released in 1991 and added a new sound by using jazz-like harmonies, subtle Latin rhythms, and unusual time signatures.",
+    "source": "https://en.wikipedia.org/wiki/Unquestionable_Presence",
+    "musicbrainz_id": "7be973f8-991d-35ce-91ff-e2c525fe0d9c",
+    "status": "described"
+  },
+  "atheist|jupiter": {
+    "artist": "Atheist",
+    "title": "Jupiter",
+    "original_year": "2010",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "94977673-c01a-4dd8-aa0a-446f9b3260b8",
+    "status": "matched"
+  },
+  "atheist|elements": {
+    "artist": "Atheist",
+    "title": "Elements",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "5a07c333-dbc0-3b74-902e-f015611dab18",
+    "status": "matched"
+  },
+  "all|problematic": {
+    "artist": "All",
+    "title": "Problematic",
+    "original_year": "2000",
+    "release_type": "Album",
+    "description": "Problematic is the eighth and final studio album by American hardcore punk band All. It was recorded at the band's own recording studio, The Blasting Room in Fort Collins, Colorado, and released on Epitaph Records in 2000.",
+    "source": "https://en.wikipedia.org/wiki/Problematic_(album)",
+    "musicbrainz_id": "9f853e3c-b022-36ad-ab40-7e865d2244a7",
+    "status": "described"
+  },
+  "all|mass nerder": {
+    "artist": "All",
+    "title": "Mass Nerder",
+    "original_year": "1998",
+    "release_type": "Album",
+    "description": "Mass Nerder is the seventh album by the punk rock band All. It was released on Epitaph Records in 1998.",
+    "source": "https://en.wikipedia.org/wiki/Mass_Nerder",
+    "musicbrainz_id": "af1fff4c-4fc0-3696-85e9-33b253f3a2c6",
+    "status": "described"
+  },
+  "guns n' roses|chinese democracy": {
+    "artist": "Guns N' Roses",
+    "title": "Chinese Democracy",
+    "original_year": "2008",
+    "release_type": "Album",
+    "description": "Chinese Democracy is the sixth studio album by the American hard rock band Guns N' Roses, released on November 23, 2008, through Geffen Records and Black Frog. It was their first album of original material since Use Your Illusion I and II (1991) and the first to feature none of the classic lineup apart from vocalist Axl Rose, its main creative force; keyboardist Dizzy Reed was the only other member remaining from the Illusion era. Its development spanned more than a decade, making it one of the most protracted and expensive recording processes in history, with production costs estimated at $13 million.",
+    "source": "https://en.wikipedia.org/wiki/Chinese_Democracy",
+    "musicbrainz_id": "cdfb0664-26b5-3475-88f5-dd6ccd4d74ce",
+    "status": "described"
+  },
+  "wargasm|why play around?": {
+    "artist": "Wargasm",
+    "title": "Why Play Around?",
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "34929095-418e-3b8f-b14f-63390c9b4e18",
+    "status": "matched"
+  },
+  "tad|salt lick": {
+    "artist": "Tad",
+    "title": "Salt Lick",
+    "original_year": "1990",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "f563e000-8df6-40cd-805c-9b13fb6b3af1",
+    "status": "matched"
+  },
+  "snuff|snuffsaidbutgorblimeyguvstonemeifhedidntthrowawobblerchachachachachachachachachachachayouregoinghomeinacosmicambience": {
+    "artist": "Snuff",
+    "title": "Snuffsaidbutgorblimeyguvstonemeifhedidntthrowawobblerchachachachachachachachachachachayouregoinghomeinacosmicambience",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "suffocation|hymns from the apocrypha": {
+    "artist": "Suffocation",
+    "title": "Hymns From The Apocrypha",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "Hymns from the Apocrypha is the ninth studio album by American death metal band Suffocation, released on November 3, 2023, via Nuclear Blast. It is the band's final album with Eric Morotti on drums and the first album to feature vocalist Ricky Myers, who is also the drummer for death metal band Disgorge.",
+    "source": "https://en.wikipedia.org/wiki/Hymns_from_the_Apocrypha",
+    "musicbrainz_id": "abe147d6-bcb6-4b98-91b2-52f06d320c55",
+    "status": "described"
+  },
+  "fuming mouth|last day of sun": {
+    "artist": "Fuming Mouth",
+    "title": "Last Day Of Sun",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "genocide pact|order of torment": {
+    "artist": "Genocide Pact",
+    "title": "Order Of Torment",
+    "original_year": "2018",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "f4e026ca-eb85-4a0e-b450-15b303ed3fb6",
+    "status": "matched"
+  },
+  "jason bieler and the baron von bielski orchestra|postcards from the asylum": {
+    "artist": "Jason Bieler And The Baron Von Bielski Orchestra",
+    "title": "Postcards From The Asylum",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "c20958cb-7b5e-42ef-83d2-e3a30e441274",
+    "status": "matched"
+  },
+  "fugitive|blast furnace b/w standoff": {
+    "artist": "Fugitive",
+    "title": "Blast Furnace B/W Standoff",
+    "original_year": "2023",
+    "release_type": "Single",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "af85c753-bfc8-4f78-82d2-3edacdfe0ac6",
+    "status": "matched"
+  },
+  "napalm death|death by manipulation": {
+    "artist": "Napalm Death",
+    "title": "Death By Manipulation",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "Death by Manipulation is a compilation album of EPs by British band Napalm Death. It was released on 19 August 1991.",
+    "source": "https://en.wikipedia.org/wiki/Death_by_Manipulation",
+    "musicbrainz_id": "a321d116-2fc4-3d22-9e61-ff0c763fdcef",
+    "status": "described"
+  },
+  "200 stab wounds|slave to the scalpel": {
+    "artist": "200 Stab Wounds",
+    "title": "Slave To The Scalpel",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "4deb6c28-70f1-44db-995a-69421b227cc0",
+    "status": "matched"
+  },
+  "200 stab wounds|piles of festering decomposition": {
+    "artist": "200 Stab Wounds",
+    "title": "Piles Of Festering Decomposition",
+    "original_year": "2020",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "c2e2e813-2388-47d9-a100-0af9fcfeb9fc",
+    "status": "matched"
   }
 }

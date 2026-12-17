@@ -1,8 +1,36 @@
 {
   "username": "Vinyl.Date.Night",
-  "last_synced": "2026-12-16T19:28:54.325250+00:00",
-  "count": 2593,
+  "last_synced": "2026-12-17T15:51:03.401921+00:00",
+  "count": 2595,
   "records": [
+    {
+      "id": "111834",
+      "instance_id": "2215847638",
+      "artist": "The Art Of Noise, Max Headroom",
+      "title": "Paranoimia (Extended Version)",
+      "year": "1986",
+      "format": "Vinyl",
+      "label": "China Records, Chrysalis",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/oJ2suImge4Dm3hSPufu8vcMoUyUujJzVGSkbiQnmPPI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTgz/NC0xNzQ2MTIwMDY2/LTY0NTguanBlZw.jpeg",
+      "thumb": "https://i.discogs.com/MXe4nNoKXBhmu9Wr3ffXpKDvbRHAIixFjZaI6EiFny4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTgz/NC0xNzQ2MTIwMDY2/LTY0NTguanBlZw.jpeg",
+      "master_id": 3213
+    },
+    {
+      "id": "7929749",
+      "instance_id": "2215847634",
+      "artist": "The Art Of Noise",
+      "title": "Dragnet",
+      "year": "1987",
+      "format": "Vinyl",
+      "label": "China Records, Chrysalis",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/qyL63X-xQXlP7TTUrbCrrLM-U9RuEIFfqiNDOs7OO6M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mjk3/NDktMTQ1MTg1MjYz/OS04NzkzLmpwZWc.jpeg",
+      "thumb": "https://i.discogs.com/a7HuPijF-KnLRXLSQn4VM57RC9YTE13Sq5hmwtZf7oQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mjk3/NDktMTQ1MTg1MjYz/OS04NzkzLmpwZWc.jpeg",
+      "master_id": 2404
+    },
     {
       "id": "21302191",
       "instance_id": "2215460259",
@@ -9799,8 +9827,8 @@
       "label": "Simple Machines",
       "notes": "",
       "folder": "1",
-      "cover_image": "https://i.discogs.com/3z17PstGlwjQhlnC0vXGlAQav4XYlqrL1pJJ3nTMNyI/rs:fit/g:sm/q:90/h:499/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjM4/NTItMTI4MzI4MjE1/Ny5qcGVn.jpeg",
-      "thumb": "https://i.discogs.com/9PSSqrWlTE8lX4otgq_A9eu8hzedesv7oePpqfz5jc8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjM4/NTItMTI4MzI4MjE1/Ny5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/NuFsMaFeji_GhKMlZtKe2P7Tsgk5SEyHZ_Yx4-_LIS8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjM4/NTItMTc5NzQ4NDA0/NC0zNTk5LmpwZWc.jpeg",
+      "thumb": "https://i.discogs.com/f6aRai2D_1jUBjFknYP9ZSA9NITSHoFlmX90yhhFbKo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjM4/NTItMTc5NzQ4NDA0/NC0zNTk5LmpwZWc.jpeg",
       "master_id": 0
     },
     {
@@ -27439,8 +27467,8 @@
       "label": "Fat Wreck Chords",
       "notes": "",
       "folder": "1",
-      "cover_image": "https://i.discogs.com/SOO8O0ai9B2DdWtKgn2Z2GYslS9zMV-1IQpF5hHdkEs/rs:fit/g:sm/q:90/h:397/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMy/NDAtMTMwNjUxMTcw/Ni5qcGVn.jpeg",
-      "thumb": "https://i.discogs.com/saWglHlWXAA-zBTqJdISPsn6xwKt2ln2LgRdpjiIv9I/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMy/NDAtMTMwNjUxMTcw/Ni5qcGVn.jpeg",
+      "cover_image": "https://i.discogs.com/aPdpyLEGIYfxIr5cNm0-gsXAvRUWQ4z2ZIc8to4otvU/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMy/NDAtMTc5NzUxNjAz/MC04MDcyLmpwZWc.jpeg",
+      "thumb": "https://i.discogs.com/ua0CjevZH05aGoI78wqtELxhgzuOG-W68UEXHA72XqE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDMy/NDAtMTc5NzUxNjAz/MC04MDcyLmpwZWc.jpeg",
       "master_id": 108782
     },
     {

@@ -8102,12 +8102,12 @@
   "fuming mouth|last day of sun": {
     "artist": "Fuming Mouth",
     "title": "Last Day Of Sun",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2023",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "37fad104-d050-49a6-809a-e54040ffb691",
+    "status": "matched"
   },
   "genocide pact|order of torment": {
     "artist": "Genocide Pact",
@@ -8222,12 +8222,12 @@
   "judas priest|stained class": {
     "artist": "Judas Priest",
     "title": "Stained Class",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1978",
+    "release_type": "Album",
+    "description": "Stained Class is the fourth studio album by English heavy metal band Judas Priest, released on 10 February 1978 by Columbia Records. It is the first of three Judas Priest albums recorded with drummer Les Binks, as well as the first to feature the band's now well-known logo in the artwork. Musically, Stained Class is considered the album on which the band honed many of the elements of their hard-edged signature sound, dispensing with most of the progressive and blues rock overtones and softer ballads of previous efforts.",
+    "source": "https://en.wikipedia.org/wiki/Stained_Class",
+    "musicbrainz_id": "c035f09e-430c-3510-9a4d-7cb33dd56ed8",
+    "status": "described"
   },
   "judas priest|sin after sin": {
     "artist": "Judas Priest",
@@ -8277,27 +8277,27 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "blink-182|one more time...": {
     "artist": "Blink-182",
     "title": "One More Time...",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "One More Time... is the ninth studio album by American rock band Blink-182, released on October 20, 2023, through Columbia Records. The album marks the return of guitarist/vocalist Tom DeLonge following his departure from the band in 2015. DeLonge was prompted to return after bassist/vocalist Mark Hoppus was diagnosed with lymphoma in 2021. Following a meeting between DeLonge and his former bandmates, the trio overcame lingering disputes, which later led to DeLonge's return.",
+    "source": "https://en.wikipedia.org/wiki/One_More_Time...",
+    "musicbrainz_id": "520d6d45-19c8-4ee1-a954-180e7902f3da",
+    "status": "described"
   },
   "blink-182|cheshire cat": {
     "artist": "Blink-182",
     "title": "Cheshire Cat",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1995",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "0a467c9c-c9f7-3a86-bce1-c013e3bacd5f",
+    "status": "matched"
   },
   "korn|life is peachy": {
     "artist": "Korn",
@@ -8322,12 +8322,12 @@
   "the lion's daughter|bath house": {
     "artist": "The Lion's Daughter",
     "title": "Bath House",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2023",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "42dce6d7-71a9-481d-a5e5-78d2358b32d9",
+    "status": "matched"
   },
   "rage against the machine|evil empire": {
     "artist": "Rage Against The Machine",
@@ -8367,7 +8367,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "grove street|the path to righteousness": {
     "artist": "Grove Street",
@@ -8387,6 +8387,176 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "38ee6635-2bdf-4134-99cb-7561a08e8bff",
+    "status": "matched"
+  },
+  "the art of noise, max headroom|paranoimia (extended version)": {
+    "artist": "The Art Of Noise, Max Headroom",
+    "title": "Paranoimia (Extended Version)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "the art of noise|dragnet": {
+    "artist": "The Art Of Noise",
+    "title": "Dragnet",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "nervosa|jailbreak": {
+    "artist": "Nervosa",
+    "title": "Jailbreak",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d4683537-a5ef-44d4-9185-f854b2e904c4",
+    "status": "matched"
+  },
+  "four stroke baron|four stroke baron ep": {
+    "artist": "Four Stroke Baron",
+    "title": "Four Stroke Baron EP",
+    "original_year": "2014",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d480736c-4df1-480e-8f84-ad78296fcc7b",
+    "status": "matched"
+  },
+  "four stroke baron|king radio": {
+    "artist": "Four Stroke Baron",
+    "title": "King Radio",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "tomb mold|the enduring spirit": {
+    "artist": "Tomb Mold",
+    "title": "The Enduring Spirit",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "The Enduring Spirit is the fourth studio album by Canadian death metal band Tomb Mold. It was released on September 15, 2023, through 20 Buck Spin. Physical copies were released on October 13. It marks their first studio release in four years, following Planetary Clairvoyance (2019).",
+    "source": "https://en.wikipedia.org/wiki/The_Enduring_Spirit",
+    "musicbrainz_id": "cd3e5dfb-acca-4856-80f6-2e095ac3270d",
+    "status": "described"
+  },
+  "carcass|tools of the trade / the heartwork ep": {
+    "artist": "Carcass",
+    "title": "Tools Of The Trade / The Heartwork EP",
+    "original_year": "2025",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "5b5c58cc-eb9e-4714-87d4-01748155cbfe",
+    "status": "matched"
+  },
+  "nemesis|false reality": {
+    "artist": "Nemesis",
+    "title": "False Reality",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "e9c4218d-7029-43a7-8ae8-5c60ce3ebd95",
+    "status": "matched"
+  },
+  "colony drop|brace for impact": {
+    "artist": "Colony Drop",
+    "title": "Brace For Impact",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "3c5851b4-b04b-4033-8aae-685542ef6bee",
+    "status": "matched"
+  },
+  "kiss|psycho circus": {
+    "artist": "Kiss",
+    "title": "Psycho Circus",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "dangerous toys|pissed": {
+    "artist": "Dangerous Toys",
+    "title": "Pissed",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "Pissed is the third studio album by American glam metal band Dangerous Toys, released in June 1994. It is the band's first album to feature guitarist Paul Lidel, and their last with bassist Mike Watson, who left just prior to the album's tour.",
+    "source": "https://en.wikipedia.org/wiki/Pissed_(album)",
+    "musicbrainz_id": "c3e8877e-8b5f-3bf3-8fe8-db006aa992c2",
+    "status": "described"
+  },
+  "cannibal corpse|chaos horrific": {
+    "artist": "Cannibal Corpse",
+    "title": "Chaos Horrific",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "Chaos Horrific is the sixteenth studio album by American death metal band Cannibal Corpse, released on September 22, 2023, by Metal Blade.",
+    "source": "https://en.wikipedia.org/wiki/Chaos_Horrific",
+    "musicbrainz_id": "ad3ab04c-923a-42c1-b2f9-30eb9f8cde43",
+    "status": "described"
+  },
+  "the lemonheads|come on feel the lemonheads": {
+    "artist": "The Lemonheads",
+    "title": "Come On Feel The Lemonheads",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "Come On Feel the Lemonheads is the sixth studio album by the American alternative rock band the Lemonheads. It was released on October 12, 1993. Produced by The Robb Brothers, the band lineup consisted of Evan Dando, Nic Dalton and David Ryan (drums), along with former bassist Juliana Hatfield singing backing vocals on several tracks. The album was written by Dando and his songwriting partner Tom Morgan. Following the success of their prior album, It's a Shame About Ray, the band had attracted considerable media attention as alternative rock darlings, and some big-name guest musicians appeared on the album as well, including the Go-Go's lead singer Belinda Carlisle and funk musician Rick James. The song \"Into Your Arms\", a cover version of a song written and recorded previously by Dalton's former band, Love Positions, became the Lemonheads' biggest charting hit.",
+    "source": "https://en.wikipedia.org/wiki/Come_On_Feel_the_Lemonheads",
+    "musicbrainz_id": "57620a06-01d7-360b-867b-c4ac758de1e0",
+    "status": "described"
+  },
+  "pearl jam|vs.": {
+    "artist": "Pearl Jam",
+    "title": "Vs.",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "50ac60c4-fb35-37f8-a065-222996ea139c",
+    "status": "matched"
+  },
+  "somnuri|nefarious wave": {
+    "artist": "Somnuri",
+    "title": "Nefarious Wave",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "030ecbec-8a76-489b-87d6-9c60ae1466c8",
+    "status": "matched"
+  },
+  "hot mulligan|opportunities": {
+    "artist": "Hot Mulligan",
+    "title": "Opportunities",
+    "original_year": "2017",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "c59cf99f-88cc-4d71-a1fc-fed5c9bb0179",
+    "status": "matched"
+  },
+  "hot mulligan|pilot": {
+    "artist": "Hot Mulligan",
+    "title": "Pilot",
+    "original_year": "2018",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "ba9aa3c4-3d4e-4cdd-bb6f-163d654b9042",
     "status": "matched"
   }
 }

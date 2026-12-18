@@ -7992,12 +7992,12 @@
   "atheist|piece of time": {
     "artist": "Atheist",
     "title": "Piece Of Time",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1990",
+    "release_type": "Album",
+    "description": "Piece of Time is the debut album by Florida death metal band Atheist, recorded in 1988 and released locally on August 30, 1989, through Active Records, and internationally in 1990 through Metal Blade Records.",
+    "source": "https://en.wikipedia.org/wiki/Piece_of_Time",
+    "musicbrainz_id": "9dec018d-77fe-3fc7-b9ef-f5e16a19c749",
+    "status": "described"
   },
   "atheist|unquestionable presence": {
     "artist": "Atheist",
@@ -8562,12 +8562,12 @@
   "hot mulligan|you'll be fine": {
     "artist": "Hot Mulligan",
     "title": "You'll Be Fine",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "2020",
+    "release_type": "Album",
+    "description": "You'll Be Fine is the second studio album by American emo band, Hot Mulligan. It was released on March 6, 2020 through No Sleep Records.",
+    "source": "https://en.wikipedia.org/wiki/You'll_Be_Fine_(album)",
+    "musicbrainz_id": "0d1a2a02-2730-48ac-a9dc-791538686a8e",
+    "status": "described"
   },
   "ignitor|haunted by rock & roll": {
     "artist": "Ignitor",
@@ -8652,12 +8652,12 @@
   "paula cole|this fire": {
     "artist": "Paula Cole",
     "title": "This Fire",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1996",
+    "release_type": "Album",
+    "description": "This Fire is the second studio album by American singer-songwriter Paula Cole, released on October 15, 1996. According to the RIAA, the album has gone double platinum, selling over two million copies in United States and peaked at number 20 on the Billboard 200. According to the booklet, the album is dedicated to \"the inner fire of all life. May our seeds of light open, brighten, and sow peace on earth\".",
+    "source": "https://en.wikipedia.org/wiki/This_Fire_(album)",
+    "musicbrainz_id": "67958d02-e721-3995-b033-36f18fb3aef2",
+    "status": "described"
   },
   "quicksand|slip": {
     "artist": "Quicksand",
@@ -8692,22 +8692,22 @@
   "black flag|loose nut": {
     "artist": "Black Flag",
     "title": "Loose Nut",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1985",
+    "release_type": "Album",
+    "description": "Loose Nut is the fifth studio album by American band Black Flag, released in 1985 on SST Records. The cover art was again drawn by Raymond Pettibon.",
+    "source": "https://en.wikipedia.org/wiki/Loose_Nut",
+    "musicbrainz_id": "216eb671-acb1-3135-b5de-9b38c5066a25",
+    "status": "described"
   },
   "black flag|family man": {
     "artist": "Black Flag",
     "title": "Family Man",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1984",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "81494ca4-5c93-3328-90eb-e048d0439d85",
+    "status": "matched"
   },
   "jawbox|the revisionist ep": {
     "artist": "Jawbox",
@@ -8768,5 +8768,175 @@
     "source": "https://en.wikipedia.org/wiki/Make_Them_Beg_for_Death",
     "musicbrainz_id": "9e50ee51-1d43-4c6d-bd90-8964b0a42a6c",
     "status": "described"
+  },
+  "the art of noise|(who's afraid of?) the art of noise": {
+    "artist": "The Art Of Noise",
+    "title": "(Who's Afraid Of?) The Art Of Noise",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "the lion's daughter|existence is horror": {
+    "artist": "The Lion's Daughter",
+    "title": "Existence Is Horror",
+    "original_year": "2016",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "2f70962d-e03b-4a7c-ac88-05130f02ff33",
+    "status": "matched"
+  },
+  "melvinator|the rise of the melvinator": {
+    "artist": "Melvinator",
+    "title": "The Rise of The Melvinator",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "jawbox|tools & chrome": {
+    "artist": "Jawbox",
+    "title": "Tools & Chrome",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "till the dirt|outside the spiral": {
+    "artist": "Till The Dirt",
+    "title": "Outside The Spiral",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "bc385d59-9970-46d6-89ec-c030138fd2fc",
+    "status": "matched"
+  },
+  "jawbox|novelty": {
+    "artist": "Jawbox",
+    "title": "Novelty",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "Novelty is the second studio album by the American post-hardcore band Jawbox, released by Dischord Records in May 1992. The songs \"Tongues\" and \"Ones and Zeros\" were previously released as a single, and \"Static\" was featured on a split 7-inch with Tar. A video was produced for the track \"Cutoff.\"",
+    "source": "https://en.wikipedia.org/wiki/Novelty_(album)",
+    "musicbrainz_id": "75a74606-30ab-3d20-8590-25b5a915efd5",
+    "status": "described"
+  },
+  "jawbox|tongues / ones & zeros": {
+    "artist": "Jawbox",
+    "title": "Tongues / Ones & Zeros",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "horrendous|ontological mysterium": {
+    "artist": "Horrendous",
+    "title": "Ontological Mysterium",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "jawbox|motorist / jackpot plus!": {
+    "artist": "Jawbox",
+    "title": "Motorist / Jackpot Plus!",
+    "original_year": "1993",
+    "release_type": "Single",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "6d0791df-4e7f-4f95-99de-0adbb68b60de",
+    "status": "matched"
+  },
+  "ghost|prequelle": {
+    "artist": "Ghost",
+    "title": "Prequelle",
+    "original_year": "2018",
+    "release_type": "Album",
+    "description": "Prequelle is the fourth studio album by the Swedish rock band Ghost. It was released on 1 June 2018 and produced by Tom Dalgety. The album's first single, \"Rats\", was released ahead of the album on 13 April, and as of 28 July, had peaked at number one for seven weeks on the Billboard Mainstream Rock Songs chart. The second single, \"Dance Macabre\", later topped the same chart for two weeks as well. The album marked the band's strongest selling debut to date, landing at number 3 on the Billboard 200, selling 66,000 copies in its first week, with 61,000 of those being \"traditional\" album sales. The album's themes include medieval times and the Black Death, along with more contemporary subject matter.",
+    "source": "https://en.wikipedia.org/wiki/Prequelle",
+    "musicbrainz_id": "1f25d940-89e2-4813-a86f-955b0e99c391",
+    "status": "described"
+  },
+  "jawbox|absenter / chinese fork tie": {
+    "artist": "Jawbox",
+    "title": "Absenter / Chinese Fork Tie",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "die theory|ice cream headache": {
+    "artist": "Die Theory",
+    "title": "Ice Cream Headache",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "jawbox|my scrapbook of fatal accidents": {
+    "artist": "Jawbox",
+    "title": "My Scrapbook Of Fatal Accidents",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "jawbox|for your own special sweetheart": {
+    "artist": "Jawbox",
+    "title": "For Your Own Special Sweetheart",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "For Your Own Special Sweetheart is the third album by Washington, D.C., post-hardcore band, Jawbox. It was produced by Ted Niceley, best known for his work with Fugazi. This would be the band's major label debut, as they had left Dischord Records to sign with Atlantic Records. It is also the first album to feature Zachary Barocas on drums, as he replaced original drummer Adam Wade two years prior. According to bassist Kim Coletta, For Your Own Special Sweetheart sold approximately 60,000 copies, which was viewed with disappointment by the label. The album was well received by critics.",
+    "source": "https://en.wikipedia.org/wiki/For_Your_Own_Special_Sweetheart",
+    "musicbrainz_id": "8f5442d4-a3d5-3988-82db-3fa0a788d287",
+    "status": "described"
+  },
+  "pizza death|reign of the anticrust": {
+    "artist": "Pizza Death",
+    "title": "Reign Of The Anticrust",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "e2e6ab30-e6ab-47aa-8be6-ec7780953213",
+    "status": "matched"
+  },
+  "suffocation|effigy of the forgotten": {
+    "artist": "Suffocation",
+    "title": "Effigy Of The Forgotten",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "the lion's daughter|turbo covers": {
+    "artist": "The Lion's Daughter",
+    "title": "Turbo Covers",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
   }
 }

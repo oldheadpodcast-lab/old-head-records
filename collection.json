@@ -1,8 +1,22 @@
 {
   "username": "Vinyl.Date.Night",
-  "last_synced": "2026-12-18T15:48:01.308588+00:00",
-  "count": 2595,
+  "last_synced": "2026-12-18T19:18:19.091301+00:00",
+  "count": 2596,
   "records": [
+    {
+      "id": "2163530",
+      "instance_id": "2216448429",
+      "artist": "The Art Of Noise",
+      "title": "(Who's Afraid Of?) The Art Of Noise",
+      "year": "1984",
+      "format": "Vinyl",
+      "label": "Island Records, ZTT",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/Mof3JRCV6kgEtVzfYlNY5YeGIb0PgKtJGfES3U_R7fk/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjM1/MzAtMTY1NjM2OTI3/Mi05MjQ2LmpwZWc.jpeg",
+      "thumb": "https://i.discogs.com/wE_tkvOtFTXYHD5DHoF1VpYUpkAlrGSlFEX2gjMzotw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjM1/MzAtMTY1NjM2OTI3/Mi05MjQ2LmpwZWc.jpeg",
+      "master_id": 1937
+    },
     {
       "id": "111834",
       "instance_id": "2215847638",

@@ -8407,7 +8407,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "nervosa|jailbreak": {
     "artist": "Nervosa",
@@ -8432,12 +8432,12 @@
   "four stroke baron|king radio": {
     "artist": "Four Stroke Baron",
     "title": "King Radio",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2015",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "d6fc6b9f-4763-471a-be7c-3b3ffde189d5",
+    "status": "matched"
   },
   "tomb mold|the enduring spirit": {
     "artist": "Tomb Mold",
@@ -8482,12 +8482,12 @@
   "kiss|psycho circus": {
     "artist": "Kiss",
     "title": "Psycho Circus",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1998",
+    "release_type": "Album",
+    "description": "Psycho Circus is the eighteenth studio album by American rock band Kiss, released on 22 September 1998 by Mercury Records as the band's final album on the label. It is also their first and only album to involve all four original members since 1979's Dynasty. While touted as a band effort, the album was recorded using largely session players and Kiss associates. Peter Criss only played drums on the Ace Frehley-penned track, \"Into the Void\", and guitarist Frehley only played on two regular album tracks, the one he wrote plus \"You Wanted the Best\". He also played on a bonus track called \"In Your Face\", penned by Simmons. All four band members, however, sang lead vocals on the album.",
+    "source": "https://en.wikipedia.org/wiki/Psycho_Circus",
+    "musicbrainz_id": "24398015-83f2-351f-90d9-c63dd5f12903",
+    "status": "described"
   },
   "dangerous toys|pissed": {
     "artist": "Dangerous Toys",
@@ -8558,5 +8558,215 @@
     "source": "",
     "musicbrainz_id": "ba9aa3c4-3d4e-4cdd-bb6f-163d654b9042",
     "status": "matched"
+  },
+  "hot mulligan|you'll be fine": {
+    "artist": "Hot Mulligan",
+    "title": "You'll Be Fine",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "ignitor|haunted by rock & roll": {
+    "artist": "Ignitor",
+    "title": "Haunted By Rock & Roll",
+    "original_year": "2017",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "7bacea02-2ec2-48ab-8e29-c63e233b1eb5",
+    "status": "matched"
+  },
+  "evil united|serpent": {
+    "artist": "Evil United",
+    "title": "Serpent",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "broken teeth|bulldozer": {
+    "artist": "Broken Teeth",
+    "title": "Bulldozer",
+    "original_year": "2015",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "db5ac3aa-5fd2-44bb-b3f6-c7729d54f6de",
+    "status": "matched"
+  },
+  "broken teeth|electric": {
+    "artist": "Broken Teeth",
+    "title": "Electric",
+    "original_year": "2008",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "ed0780c1-f0dc-4e70-8727-f253297bdb45",
+    "status": "matched"
+  },
+  "broken teeth|evil in the queue": {
+    "artist": "Broken Teeth",
+    "title": "Evil In The Queue",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "cd45fb3b-241c-48a9-92ba-c6d13002d97b",
+    "status": "matched"
+  },
+  "descendents|i don't want to grow up": {
+    "artist": "Descendents",
+    "title": "I Don't Want To Grow Up",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "descendents|all": {
+    "artist": "Descendents",
+    "title": "All",
+    "original_year": "1987",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "7f3771b8-d3b8-3f27-ac34-2b446d183697",
+    "status": "matched"
+  },
+  "all|allroy saves": {
+    "artist": "All",
+    "title": "Allroy Saves",
+    "original_year": "1990",
+    "release_type": "Album",
+    "description": "Allroy Saves is the third studio album by the American punk rock band All, released in 1990 through Cruz Records. It was the first album that the band members recorded, mixed, and produced entirely on their own. A music video, the band's first, was released for the song \"Simple Things\".",
+    "source": "https://en.wikipedia.org/wiki/Allroy_Saves",
+    "musicbrainz_id": "2cd67aef-da5e-3388-8db1-bfb62cf0b0d1",
+    "status": "described"
+  },
+  "paula cole|this fire": {
+    "artist": "Paula Cole",
+    "title": "This Fire",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "quicksand|slip": {
+    "artist": "Quicksand",
+    "title": "Slip",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "Slip is the debut studio album by American post-hardcore band Quicksand, released on February 9, 1993, through Polydor Records. \"Omission\" and \"Unfulfilled\" first appeared on their 1990 self-titled EP. Slip was well received by music critics and is now considered a classic in the post-hardcore and alternative metal genres, influencing many acts including Torche and Deftones.",
+    "source": "https://en.wikipedia.org/wiki/Slip_(album)",
+    "musicbrainz_id": "24f9fe37-18c9-3f1e-b359-64a2294211ac",
+    "status": "described"
+  },
+  "misfits|collection ii": {
+    "artist": "Misfits",
+    "title": "Collection II",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "black flag|in my head": {
+    "artist": "Black Flag",
+    "title": "In My Head",
+    "original_year": "1985",
+    "release_type": "Album",
+    "description": "In My Head is the sixth and final studio album by American punk band Black Flag. It was released in 1985 on SST Records, and was their final studio album before their breakup in 1986. The CD reissue adds three of the four songs that later appeared on the I Can See You EP, replicating the original 1985 cassette release which came out concurrent to the LP.",
+    "source": "https://en.wikipedia.org/wiki/In_My_Head_(album)",
+    "musicbrainz_id": "46d32ab1-a694-3243-be78-5bcfb5597564",
+    "status": "described"
+  },
+  "black flag|loose nut": {
+    "artist": "Black Flag",
+    "title": "Loose Nut",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "black flag|family man": {
+    "artist": "Black Flag",
+    "title": "Family Man",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "jawbox|the revisionist ep": {
+    "artist": "Jawbox",
+    "title": "The Revisionist EP",
+    "original_year": "2022",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "3bd7a97e-9849-4211-9bf4-d43c49b25931",
+    "status": "matched"
+  },
+  "jawbox|live at metro chicago 2019": {
+    "artist": "Jawbox",
+    "title": "Live At Metro Chicago 2019",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "jawbox, tar|static": {
+    "artist": "Jawbox, Tar",
+    "title": "Static",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "year of the rabbit|year of the rabbit": {
+    "artist": "Year Of The Rabbit",
+    "title": "Year Of The Rabbit",
+    "original_year": "2003",
+    "release_type": "Album",
+    "description": "Year of the Rabbit is the only full-length album from Year of the Rabbit, Ken Andrews' second post-Failure project. A tour accompanied the album in the remainder of 2003.",
+    "source": "https://en.wikipedia.org/wiki/Year_of_the_Rabbit_(album)",
+    "musicbrainz_id": "a4c3bcd9-d4e9-30d3-83ae-a8457b38675a",
+    "status": "described"
+  },
+  "celestial sanctuary|insatiable thirst for torment": {
+    "artist": "Celestial Sanctuary",
+    "title": "Insatiable Thirst For Torment",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "fa659d96-8192-4100-a683-a879b5313415",
+    "status": "matched"
+  },
+  "dying fetus|make them beg for death": {
+    "artist": "Dying Fetus",
+    "title": "Make Them Beg For Death",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "Make Them Beg for Death is the ninth studio album by American death metal band Dying Fetus, released on September 8, 2023, by Relapse Records.",
+    "source": "https://en.wikipedia.org/wiki/Make_Them_Beg_for_Death",
+    "musicbrainz_id": "9e50ee51-1d43-4c6d-bd90-8964b0a42a6c",
+    "status": "described"
   }
 }

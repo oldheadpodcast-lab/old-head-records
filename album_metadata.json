@@ -8622,12 +8622,12 @@
   "descendents|i don't want to grow up": {
     "artist": "Descendents",
     "title": "I Don't Want To Grow Up",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1985",
+    "release_type": "Album",
+    "description": "I Don't Want to Grow Up is the second studio album by the American punk rock band the Descendents, released on May 15, 1985, through New Alliance Records. It marked the end of a two-year hiatus for the band, during which singer Milo Aukerman had attended college and drummer Bill Stevenson had joined Black Flag. I Don't Want to Grow Up was the first of two albums the Descendents recorded with guitarist Ray Cooper, and their last with original bassist Tony Lombardo, who quit the group because he did not want to go on tour. Though recorded quickly and without much rehearsal time, I Don't Want to Grow Up received positive reviews from critics, who praised its catchy songs, strong melodies, and pop-influenced love songs.",
+    "source": "https://en.wikipedia.org/wiki/I_Don't_Want_to_Grow_Up",
+    "musicbrainz_id": "8091d677-27f6-31db-8b65-2e4c532fde6a",
+    "status": "described"
   },
   "descendents|all": {
     "artist": "Descendents",
@@ -8672,12 +8672,12 @@
   "misfits|collection ii": {
     "artist": "Misfits",
     "title": "Collection II",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "Collection II, also known as Misfits II, a compilation album of songs by the American punk rock band Misfits. Released on November 14, 1995, it serves as a companion album to the band's previous self-titled compilation. Both compilations collect all the early singles and the entire Earth A.D./Wolfs Blood album, and are meant to complement Walk Among Us and Legacy of Brutality with little overlap. All the early singles are supposed to be represented, although alternative versions of some songs are used instead of the original releases.",
+    "source": "https://en.wikipedia.org/wiki/Collection_II",
+    "musicbrainz_id": "361777cb-8832-3955-b105-47bd4518275b",
+    "status": "described"
   },
   "black flag|in my head": {
     "artist": "Black Flag",
@@ -8792,12 +8792,12 @@
   "melvinator|the rise of the melvinator": {
     "artist": "Melvinator",
     "title": "The Rise of The Melvinator",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2023",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "dad4af9f-7161-4219-a52a-d2894b3afd7a",
+    "status": "matched"
   },
   "jawbox|tools & chrome": {
     "artist": "Jawbox",
@@ -8842,12 +8842,12 @@
   "horrendous|ontological mysterium": {
     "artist": "Horrendous",
     "title": "Ontological Mysterium",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2023",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "e19d9ee9-5c56-4053-8fcf-70da5e361e15",
+    "status": "matched"
   },
   "jawbox|motorist / jackpot plus!": {
     "artist": "Jawbox",
@@ -8892,12 +8892,12 @@
   "jawbox|my scrapbook of fatal accidents": {
     "artist": "Jawbox",
     "title": "My Scrapbook Of Fatal Accidents",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1998",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "803d46e1-4710-3f77-8eff-0746797cd10b",
+    "status": "matched"
   },
   "jawbox|for your own special sweetheart": {
     "artist": "Jawbox",
@@ -8922,16 +8922,186 @@
   "suffocation|effigy of the forgotten": {
     "artist": "Suffocation",
     "title": "Effigy Of The Forgotten",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "Effigy of the Forgotten is the debut full-length album by New York–based death metal band Suffocation, released in 1991. The album features re-recorded versions of several tracks that appeared on the band's Reincremation demo and Human Waste EP. The cover artwork was created by Dan Seagrave.",
+    "source": "https://en.wikipedia.org/wiki/Effigy_of_the_Forgotten",
+    "musicbrainz_id": "af11f424-5f79-355d-80ab-0ad4fc0b4c0b",
+    "status": "described"
+  },
+  "the lion's daughter|turbo covers": {
+    "artist": "The Lion's Daughter",
+    "title": "Turbo Covers",
     "original_year": "",
     "release_type": "",
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
-  "the lion's daughter|turbo covers": {
+  "napalm death|inside the torn apart": {
+    "artist": "Napalm Death",
+    "title": "Inside The Torn Apart",
+    "original_year": "1997",
+    "release_type": "Album",
+    "description": "Inside the Torn Apart is the seventh studio album by British extreme metal band Napalm Death. It was released by Earache in June 1997 on double vinyl, regular CD, digipak CD and MC.",
+    "source": "https://en.wikipedia.org/wiki/Inside_the_Torn_Apart",
+    "musicbrainz_id": "007dde6c-5059-323e-a15d-7f25f0aa3a81",
+    "status": "described"
+  },
+  "napalm death|diatribes": {
+    "artist": "Napalm Death",
+    "title": "Diatribes",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "Diatribes is the sixth studio album by English grindcore band Napalm Death, released in January 1996 on Earache Records. It was released as double 10\" vinyl, regular CD, special digipak CD with space for the Greed Killing EP and MC. In 2010, Earache issued a re-release of Diatribes in a box set that also included the Greed Killing EP and the live album Bootlegged in Japan.",
+    "source": "https://en.wikipedia.org/wiki/Diatribes_(album)",
+    "musicbrainz_id": "cefe438d-bd2b-39d1-b18e-369e643867a9",
+    "status": "described"
+  },
+  "descendents|hypercaffium spazzinate": {
+    "artist": "Descendents",
+    "title": "Hypercaffium Spazzinate",
+    "original_year": "2016",
+    "release_type": "Album",
+    "description": "Hypercaffium Spazzinate is the seventh studio album by the American punk rock band the Descendents, released on July 29, 2016, through Epitaph Records. It is the band's first album since Cool to Be You in 2004.",
+    "source": "https://en.wikipedia.org/wiki/Hypercaffium_Spazzinate",
+    "musicbrainz_id": "5fc6b481-9812-4937-b391-a75d80088cc9",
+    "status": "described"
+  },
+  "the lion's daughter|future cult": {
     "artist": "The Lion's Daughter",
-    "title": "Turbo Covers",
+    "title": "Future Cult",
+    "original_year": "2018",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "17752fd1-fa9b-4dbe-9fe9-8ba222359070",
+    "status": "matched"
+  },
+  "dead heat|endless torment": {
+    "artist": "Dead Heat",
+    "title": "Endless Torment",
+    "original_year": "2023",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "cafd9fb1-63e0-4627-9557-741dcd0f6d7a",
+    "status": "matched"
+  },
+  "outer heaven|infinite psychic depths": {
+    "artist": "Outer Heaven",
+    "title": "Infinite Psychic Depths",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "26f24bfb-68cb-4d0b-b4c3-ce892885a99b",
+    "status": "matched"
+  },
+  "the dillinger escape plan|miss machine": {
+    "artist": "The Dillinger Escape Plan",
+    "title": "Miss Machine",
+    "original_year": "2004",
+    "release_type": "Album",
+    "description": "Miss Machine is the second studio album by the American metalcore band The Dillinger Escape Plan released in July 2004 through Relapse Records. It is the first album by the band to feature vocalist Greg Puciato and bassist Liam Wilson. Miss Machine marks a change to a more experimental style by the band.",
+    "source": "https://en.wikipedia.org/wiki/Miss_Machine",
+    "musicbrainz_id": "60089b39-412b-326c-afc7-aaa47113d84f",
+    "status": "described"
+  },
+  "the lion's daughter|skin show": {
+    "artist": "The Lion's Daughter",
+    "title": "Skin Show",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "747ea8ad-89a1-443e-a1c3-8ef781bcfa00",
+    "status": "matched"
+  },
+  "warsenal|feast your eyes": {
+    "artist": "Warsenal",
+    "title": "Feast Your Eyes",
+    "original_year": "2019",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "60d25676-42ac-40eb-9100-c6f244925b3a",
+    "status": "matched"
+  },
+  "jawbox|grippe": {
+    "artist": "Jawbox",
+    "title": "Grippe",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "Grippe is the first album by the post-hardcore band Jawbox. It was released in 1991 on Dischord Records.",
+    "source": "https://en.wikipedia.org/wiki/Grippe_(album)",
+    "musicbrainz_id": "97a43ffe-fed0-30c0-be3e-24ec14d112d6",
+    "status": "described"
+  },
+  "cavalera|morbid visions": {
+    "artist": "Cavalera",
+    "title": "Morbid Visions",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "cavalera|bestial devastation": {
+    "artist": "Cavalera",
+    "title": "Bestial Devastation",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "the muffs|the muffs": {
+    "artist": "The Muffs",
+    "title": "The Muffs",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "The Muffs is the debut album by American pop punk band the Muffs, released in 1993 on Warner Bros. Records. It contains the singles \"Lucky Guy\" and \"Big Mouth\". \"Stupid Jerk\" is a cover of the Angry Samoans song. In 2015, the album was remastered and expanded by Omnivore Recordings, featuring 11 additional tracks, 9 of which were previously unreleased.",
+    "source": "https://en.wikipedia.org/wiki/The_Muffs_(album)",
+    "musicbrainz_id": "4b1e1c26-8659-3b00-8f4c-41d69d80980c",
+    "status": "described"
+  },
+  "various|the karate kid part ii (original motion picture soundtrack)": {
+    "artist": "Various",
+    "title": "The Karate Kid Part II (Original Motion Picture Soundtrack)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "jawbreaker|unfun": {
+    "artist": "Jawbreaker",
+    "title": "Unfun",
+    "original_year": "1990",
+    "release_type": "Album",
+    "description": "Unfun is the debut studio album by American punk rock band Jawbreaker, released in May 1990 through Shredder Records. The band members met one another at university and began rehearsing together in late 1986. After going through several names and a lineup change, Jawbreaker sent a copy of \"Shield Your Eyes\" to punk publication Maximum Rocknroll, which later caught the attention of Shredder Records founder Mel Cheplowitz. Following the release of the Whack & Blite EP and the \"Busy\" single, members of the band returned to education. While this was occurring, they wrote material that later appeared on their debut album, which was then recorded with producer Richard Andrews in January and February 1990 at Radio Tokyo in Venice, California.",
+    "source": "https://en.wikipedia.org/wiki/Unfun",
+    "musicbrainz_id": "60546e37-e5fb-3cb7-941d-3141477eaff8",
+    "status": "described"
+  },
+  "various|a nightmare on elm street 5: the dream child (music from the new line cinema motion picture soundtrack)": {
+    "artist": "Various",
+    "title": "A Nightmare On Elm Street 5: The Dream Child (Music From The New Line Cinema Motion Picture Soundtrack)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "various|rocky iv (original motion picture soundtrack)": {
+    "artist": "Various",
+    "title": "Rocky IV (Original Motion Picture Soundtrack)",
     "original_year": "",
     "release_type": "",
     "description": "",

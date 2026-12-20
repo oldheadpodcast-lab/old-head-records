@@ -8722,12 +8722,12 @@
   "jawbox|live at metro chicago 2019": {
     "artist": "Jawbox",
     "title": "Live At Metro Chicago 2019",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2021",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "ab18fbee-7a1f-40a6-9a07-9928fc0440d2",
+    "status": "matched"
   },
   "jawbox, tar|static": {
     "artist": "Jawbox, Tar",
@@ -8872,12 +8872,12 @@
   "jawbox|absenter / chinese fork tie": {
     "artist": "Jawbox",
     "title": "Absenter / Chinese Fork Tie",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1995",
+    "release_type": "Single",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "c7d9f4d2-b99a-334b-bc9e-832c69359cec",
+    "status": "matched"
   },
   "die theory|ice cream headache": {
     "artist": "Die Theory",
@@ -9108,5 +9108,235 @@
     "source": "",
     "musicbrainz_id": "",
     "status": "not_found"
+  },
+  "various|beverly hills cop ii (the motion picture soundtrack album)": {
+    "artist": "Various",
+    "title": "Beverly Hills Cop II (The Motion Picture Soundtrack Album)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "jawbox|jawbox": {
+    "artist": "Jawbox",
+    "title": "Jawbox",
+    "original_year": "1989",
+    "release_type": "Album",
+    "description": "Jawbox is the fourth and most recent album by American post-hardcore band Jawbox. The album was released by TAG Recordings, a subsidiary of Atlantic Records. In the months following the album's release, the band was dropped from TAG and thus from Atlantic.",
+    "source": "https://en.wikipedia.org/wiki/Jawbox_(album)",
+    "musicbrainz_id": "fdf49dff-0f5e-4580-9256-d2092e2c133d",
+    "status": "described"
+  },
+  "creeping death|boundless domain": {
+    "artist": "Creeping Death",
+    "title": "Boundless Domain",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "c6d87667-21d0-405f-a88e-1457f019e3b3",
+    "status": "matched"
+  },
+  "foo fighters|foo fighters": {
+    "artist": "Foo Fighters",
+    "title": "Foo Fighters",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "Foo Fighters is the debut studio album by American rock band Foo Fighters, released on June 26, 1995, through Roswell and Capitol Records in the United Kingdom and on July 4, 1995 in the United States. Former Nirvana drummer Dave Grohl wrote the entire album. He recorded it himself in six days with the assistance of producer Barrett Jones at Robert Lang Studios in Seattle, Washington, in October 1994.",
+    "source": "https://en.wikipedia.org/wiki/Foo_Fighters_(album)",
+    "musicbrainz_id": "440c9ce8-8ce4-3103-a745-0b385ae70a34",
+    "status": "described"
+  },
+  "soulfly|the soul remains insane": {
+    "artist": "Soulfly",
+    "title": "The Soul Remains Insane",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "b01265b4-bc77-4dd5-8be3-f4aba62a481d",
+    "status": "matched"
+  },
+  "jawbreaker|etc.": {
+    "artist": "Jawbreaker",
+    "title": "Etc.",
+    "original_year": "2002",
+    "release_type": "Album",
+    "description": "Etc. is a collection of B-sides and rarities by American punk rock band Jawbreaker.",
+    "source": "https://en.wikipedia.org/wiki/Etc._(album)",
+    "musicbrainz_id": "d9d46ecf-5ed2-3d4e-a2de-c628edd52235",
+    "status": "described"
+  },
+  "power trip|live in seattle 05​.​28​.​2018": {
+    "artist": "Power Trip",
+    "title": "Live In Seattle 05​.​28​.​2018",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "tombstoner|victims of vile torture": {
+    "artist": "Tombstoner",
+    "title": "Victims Of Vile Torture",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d30b0d59-7b54-4b0e-a270-c0a8fdb3cbf1",
+    "status": "matched"
+  },
+  "jawbreaker|bivouac": {
+    "artist": "Jawbreaker",
+    "title": "Bivouac",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "Bivouac is the second studio album by American punk rock band Jawbreaker, released through Tupelo Recording Company and The Communion Label on December 1, 1992. While promoting their debut album, Unfun (1990), on a ten-week tour of the United States, the band had new material that they wished to work on through their shows. They ended up breaking up after the tour's conclusion, though they later regrouped in 1991 to write new songs. From June 1991, they wrote material and practiced several times a week in the lead-up to recording sessions in October 1991. The sessions were held at Razor's Edge in San Francisco, California, with Jawbreaker, Billy Anderson, Mike Morasky, and Jonathan Burnside all getting producer credit. Categorized as an emo, punk rock, and pop-punk release, it had elements of the work of Helmet, Naked Raygun, and early Smashing Pumpkins, and took influence from the Midwestern and Washington, D.C. post-punk scenes.",
+    "source": "https://en.wikipedia.org/wiki/Bivouac_(album)",
+    "musicbrainz_id": "184a2492-774f-3a4d-97d4-492967d16d57",
+    "status": "described"
+  },
+  "cannibal corpse|gallery of suicide": {
+    "artist": "Cannibal Corpse",
+    "title": "Gallery Of Suicide",
+    "original_year": "1998",
+    "release_type": "Album",
+    "description": "Gallery of Suicide is the sixth studio album by American death metal band Cannibal Corpse, released on April 21, 1998, through Metal Blade Records.",
+    "source": "https://en.wikipedia.org/wiki/Gallery_of_Suicide",
+    "musicbrainz_id": "f4b40763-795e-369e-9ccb-5bcf53660c14",
+    "status": "described"
+  },
+  "jawbreaker|24 hour revenge therapy": {
+    "artist": "Jawbreaker",
+    "title": "24 Hour Revenge Therapy",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "24 Hour Revenge Therapy is the third studio album by American punk rock band Jawbreaker, released on February 7, 1994, through Tupelo Recording Company and Communion Label. Before the release of their second studio album, Bivouac (1992), frontman Blake Schwarzenbach developed a polyp on his vocal cords. While on tour in Europe, he went to a hospital; upon returning to the United States, the band took up day jobs. Recording sessions for their next album were held at Steve Albini's house in Chicago, Illinois, across three days in May 1993. While on tour, they listened to tapes they made of the sessions; Schwarzenbach was unhappy with the recordings. Three songs were subsequently recorded in a single day at Brilliant in San Francisco, California, in August 1993 with Billy Anderson.",
+    "source": "https://en.wikipedia.org/wiki/24_Hour_Revenge_Therapy",
+    "musicbrainz_id": "87f60917-1ce9-3e93-92c3-a3e4184e46ca",
+    "status": "described"
+  },
+  "q and not u|no kill no beep beep": {
+    "artist": "Q And Not U",
+    "title": "No Kill No Beep Beep",
+    "original_year": "2000",
+    "release_type": "Album",
+    "description": "No Kill No Beep Beep is the debut album by Q and Not U. It was released on October 24, 2000. The album brought a slightly groovier, more dance-oriented sound to the Dischord label.",
+    "source": "https://en.wikipedia.org/wiki/No_Kill_No_Beep_Beep",
+    "musicbrainz_id": "c8e2753b-aa8f-3a4a-8a08-c23422cb95f4",
+    "status": "described"
+  },
+  "jawbreaker|dear you": {
+    "artist": "Jawbreaker",
+    "title": "Dear You",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "Dear You is the fourth studio album by American punk rock band Jawbreaker, released on September 12, 1995, through DGC Records. While promoting their third studio album 24 Hour Revenge Therapy (1994), Jawbreaker was approached by a representative from Geffen Records. After securing management, they had meetings with various label representatives, before circling back to Geffen. Eventually, they signed to them and started recording their major label debut at Fantasy Studios in Berkeley, California, with producer Rob Cavallo. While bassist Chris Bauermeister and drummer Adam Pfahler recorded their respective parts within a few days, frontman Blake Schwarzenbach did his parts over six weeks in February and March 1995.",
+    "source": "https://en.wikipedia.org/wiki/Dear_You",
+    "musicbrainz_id": "2a4d791d-b328-3212-8bef-edc98c7de3f7",
+    "status": "described"
+  },
+  "system of a down|system of a down": {
+    "artist": "System Of A Down",
+    "title": "System Of A Down",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "dead heat|certain death": {
+    "artist": "Dead Heat",
+    "title": "Certain Death",
+    "original_year": "2019",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "6033a97d-2a69-4faf-b57f-ebc1153738fd",
+    "status": "matched"
+  },
+  "dead heat|world at war": {
+    "artist": "Dead Heat",
+    "title": "World At War",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "frozen soul|glacial domination": {
+    "artist": "Frozen Soul",
+    "title": "Glacial Domination",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "668f08a6-8cf6-4ebf-b624-a884f1f47d36",
+    "status": "matched"
+  },
+  "pest control|don't test the pest": {
+    "artist": "Pest Control",
+    "title": "Don't Test The Pest",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "91f1c7e9-09d0-458f-a7bc-20888bcc23e8",
+    "status": "matched"
+  },
+  "undeath|lesions of a different kind": {
+    "artist": "Undeath",
+    "title": "Lesions Of A Different Kind",
+    "original_year": "2020",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "ecd5c836-2f7c-4a19-ab8f-07d6870fa9bf",
+    "status": "matched"
+  },
+  "blk ops, cave bastard|split": {
+    "artist": "BLK OPS, Cave Bastard",
+    "title": "Split",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "horrendous|idol": {
+    "artist": "Horrendous",
+    "title": "Idol",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "wrong|feel great": {
+    "artist": "Wrong",
+    "title": "Feel Great",
+    "original_year": "2018",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "7a31eeb5-975b-4a6f-9109-f6552ce7e426",
+    "status": "matched"
+  },
+  "i am|hard 2 kill": {
+    "artist": "I Am",
+    "title": "Hard 2 Kill",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
   }
 }

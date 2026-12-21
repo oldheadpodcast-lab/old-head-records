@@ -9117,7 +9117,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "jawbox|jawbox": {
     "artist": "Jawbox",
@@ -9242,12 +9242,12 @@
   "system of a down|system of a down": {
     "artist": "System Of A Down",
     "title": "System Of A Down",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1998",
+    "release_type": "Album",
+    "description": "System of a Down is the debut studio album by the American heavy metal band System of a Down, released on June 30, 1998, by American Recordings and Columbia Records. The album was certified Gold by the Recording Industry Association of America in February 2000. After the success of the band's following album, Toxicity (2001), System of a Down was certified platinum and has since gone double platinum.",
+    "source": "https://en.wikipedia.org/wiki/System_of_a_Down_(album)",
+    "musicbrainz_id": "97f37409-b91a-3495-8e70-56fd9f7658c2",
+    "status": "described"
   },
   "dead heat|certain death": {
     "artist": "Dead Heat",
@@ -9332,11 +9332,211 @@
   "i am|hard 2 kill": {
     "artist": "I Am",
     "title": "Hard 2 Kill",
+    "original_year": "2018",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "de470860-74be-48c1-aa43-611d9c7d1667",
+    "status": "matched"
+  },
+  "frenzal rhomb|the cup of pestilence": {
+    "artist": "Frenzal Rhomb",
+    "title": "The Cup Of Pestilence",
     "original_year": "",
     "release_type": "",
     "description": "",
     "source": "",
     "musicbrainz_id": "",
     "status": "error"
+  },
+  "outer heaven|realms of eternal decay": {
+    "artist": "Outer Heaven",
+    "title": "Realms Of Eternal Decay",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "genocide pact|genocide pact": {
+    "artist": "Genocide Pact",
+    "title": "Genocide Pact",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "tomb mold|planetary clairvoyance": {
+    "artist": "Tomb Mold",
+    "title": "Planetary Clairvoyance",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "napalm death|words from the exit wound": {
+    "artist": "Napalm Death",
+    "title": "Words From The Exit Wound",
+    "original_year": "1998",
+    "release_type": "Album",
+    "description": "Words from the Exit Wound is the eighth studio album by British extreme metal band Napalm Death, released in 1998 by Earache. It was issued only on CD. It is considered the final album of the band's \"experimental\" period, while simultaneously foreshadowing the band's return to a more traditional death metal and grindcore sound.",
+    "source": "https://en.wikipedia.org/wiki/Words_from_the_Exit_Wound",
+    "musicbrainz_id": "46672e32-d8db-3b1b-81b6-2985ff31bbe2",
+    "status": "described"
+  },
+  "terminal nation|terminal nation": {
+    "artist": "Terminal Nation",
+    "title": "Terminal Nation",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "cave bastard|the bleak shall devour the earth": {
+    "artist": "Cave Bastard",
+    "title": "The Bleak Shall Devour The Earth",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "cephalic carnage|misled by certainty": {
+    "artist": "Cephalic Carnage",
+    "title": "Misled By Certainty",
+    "original_year": "2010",
+    "release_type": "Album",
+    "description": "Misled by Certainty is the sixth studio album by the Colorado-based deathgrind band Cephalic Carnage. It was released on August 31, 2010, through Relapse Records. Misled by Certainty sold 1,300 copies in the United States in its first week, appearing at the #24 position on Billboard Heatseekers. This is the first album with Brian Hopp as a guitarist. In support of this album, Cephalic Carnage toured Europe during September and October 2010; for this tour, called the \"Initiation of the Misled European Tour 2010\", Cephalic Carnage performed alongside Psycroptic, Ion Dissonance, Hour of Penance, and Dyscarnate. Four vlogs of the recording process for this album have been posted online.",
+    "source": "https://en.wikipedia.org/wiki/Misled_by_Certainty",
+    "musicbrainz_id": "9cc3a88d-76a4-4abb-bd5f-2448de1a1adc",
+    "status": "described"
+  },
+  "terminal nation, kruelty|the ruination of imperialism": {
+    "artist": "Terminal Nation, Kruelty",
+    "title": "The Ruination Of Imperialism",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "terminal nation|holocene extinction": {
+    "artist": "Terminal Nation",
+    "title": "Holocene Extinction",
+    "original_year": "2020",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d77773b6-6885-402b-9e4d-c59556f6352f",
+    "status": "matched"
+  },
+  "forbidden|green": {
+    "artist": "Forbidden",
+    "title": "Green",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "cannibal corpse|vile": {
+    "artist": "Cannibal Corpse",
+    "title": "Vile",
+    "original_year": "1996",
+    "release_type": "Album",
+    "description": "Vile is the fifth studio album by American death metal band Cannibal Corpse, released on May 21, 1996, through Metal Blade Records.",
+    "source": "https://en.wikipedia.org/wiki/Vile_(album)",
+    "musicbrainz_id": "ec20212c-b11e-3af0-bdda-577bfacd933c",
+    "status": "described"
+  },
+  "undeath|it's time...to rise from the grave": {
+    "artist": "Undeath",
+    "title": "It's Time...To Rise From The Grave",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "c3fefa72-7a38-4f32-ab53-a10aa8b05ce1",
+    "status": "matched"
+  },
+  "malignant altar|realms of exquisite morbidity": {
+    "artist": "Malignant Altar",
+    "title": "Realms Of Exquisite Morbidity",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "6ad0019a-3f91-4090-a0a9-23917a246948",
+    "status": "matched"
+  },
+  "i am|eternal steel": {
+    "artist": "I Am",
+    "title": "Eternal Steel",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "af58e102-db4d-4604-b1f1-d579d2d67323",
+    "status": "matched"
+  },
+  "behold! the monolith|from the fathomless deep": {
+    "artist": "Behold! The Monolith",
+    "title": "From The Fathomless Deep",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "fuming mouth|beyond the tomb": {
+    "artist": "Fuming Mouth",
+    "title": "Beyond the Tomb",
+    "original_year": "2020",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d8365344-bdd8-4770-aae1-87bd05ae69d9",
+    "status": "matched"
+  },
+  "various|over the top - original motion picture soundtrack": {
+    "artist": "Various",
+    "title": "Over The Top - Original Motion Picture Soundtrack",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "soulfly|totem": {
+    "artist": "Soulfly",
+    "title": "Totem",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "757ee271-0562-44f6-82ba-d92642ac2efa",
+    "status": "matched"
+  },
+  "fuming mouth|the grand descent": {
+    "artist": "Fuming Mouth",
+    "title": "The Grand Descent",
+    "original_year": "2019",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "ed0d55ec-cff7-4ba2-9076-8d30e24f366c",
+    "status": "matched"
   }
 }

@@ -9262,12 +9262,12 @@
   "dead heat|world at war": {
     "artist": "Dead Heat",
     "title": "World At War",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2021",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "2d0109f1-de65-4840-9330-5530c82943f6",
+    "status": "matched"
   },
   "frozen soul|glacial domination": {
     "artist": "Frozen Soul",
@@ -9312,12 +9312,12 @@
   "horrendous|idol": {
     "artist": "Horrendous",
     "title": "Idol",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2018",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "12802208-2212-4e61-91dc-c4e880b8d62c",
+    "status": "matched"
   },
   "wrong|feel great": {
     "artist": "Wrong",
@@ -9342,42 +9342,42 @@
   "frenzal rhomb|the cup of pestilence": {
     "artist": "Frenzal Rhomb",
     "title": "The Cup Of Pestilence",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "The Cup of Pestilence is the tenth studio album by Australian punk band Frenzal Rhomb. The album was recorded in October 2022 in Colorado, with Bill Stevenson as the producer. The album was released on 7 April 2023, and is the first album by the band to feature Michael Dallinger on bass guitar.",
+    "source": "https://en.wikipedia.org/wiki/The_Cup_of_Pestilence",
+    "musicbrainz_id": "ce81615e-210c-4789-8916-48f9e2670044",
+    "status": "described"
   },
   "outer heaven|realms of eternal decay": {
     "artist": "Outer Heaven",
     "title": "Realms Of Eternal Decay",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2018",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "db307ffb-2031-4eec-b8e2-e296b879faf5",
+    "status": "matched"
   },
   "genocide pact|genocide pact": {
     "artist": "Genocide Pact",
     "title": "Genocide Pact",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2021",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "ed51c4e2-d916-4f6a-8ac1-ff2f76751b48",
+    "status": "matched"
   },
   "tomb mold|planetary clairvoyance": {
     "artist": "Tomb Mold",
     "title": "Planetary Clairvoyance",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2019",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "47dab216-a406-41e7-ae69-b5c9ae14f4cb",
+    "status": "matched"
   },
   "napalm death|words from the exit wound": {
     "artist": "Napalm Death",
@@ -9397,17 +9397,17 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "cave bastard|the bleak shall devour the earth": {
     "artist": "Cave Bastard",
     "title": "The Bleak Shall Devour The Earth",
-    "original_year": "",
+    "original_year": "2018",
     "release_type": "",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "1f8dd51f-751e-4e6b-97b9-91a02c1aed0e",
+    "status": "matched"
   },
   "cephalic carnage|misled by certainty": {
     "artist": "Cephalic Carnage",
@@ -9442,12 +9442,12 @@
   "forbidden|green": {
     "artist": "Forbidden",
     "title": "Green",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1997",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "6d1ed21a-277c-3256-a223-a447949e4a00",
+    "status": "matched"
   },
   "cannibal corpse|vile": {
     "artist": "Cannibal Corpse",
@@ -9537,6 +9537,156 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "ed0d55ec-cff7-4ba2-9076-8d30e24f366c",
+    "status": "matched"
+  },
+  "steel bearing hand|slay in hell": {
+    "artist": "Steel Bearing Hand",
+    "title": "Slay In Hell",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "2e236ec7-bbb2-4fb4-a0d9-d55ef0acfeae",
+    "status": "matched"
+  },
+  "municipal waste|slime and punishment": {
+    "artist": "Municipal Waste",
+    "title": "Slime And Punishment",
+    "original_year": "2017",
+    "release_type": "Album",
+    "description": "Slime and Punishment is the sixth studio album by American crossover thrash band Municipal Waste, released on June 23, 2017. It the first album to feature guitarist Nick Poulos.",
+    "source": "https://en.wikipedia.org/wiki/Slime_and_Punishment",
+    "musicbrainz_id": "57ab8bce-faa5-4067-8c6a-a4abd400f4bf",
+    "status": "described"
+  },
+  "tribal gaze|godless voyage": {
+    "artist": "Tribal Gaze",
+    "title": "Godless Voyage",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "tribal gaze|the nine choirs": {
+    "artist": "Tribal Gaze",
+    "title": "The Nine Choirs",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "60c96f8c-207c-476c-ac29-8a7d4f2fa380",
+    "status": "matched"
+  },
+  "municipal waste|waste 'em all": {
+    "artist": "Municipal Waste",
+    "title": "Waste 'Em All",
+    "original_year": "2003",
+    "release_type": "Album",
+    "description": "Waste 'Em All is the debut studio album by crossover thrash metal band Municipal Waste. Released on January 27, 2003 on the record label \"Six Weeks\". This album caused the band to receive the attention of Earache Records, which the band signed to in May 2004. The album's name pays homage to Metallica's debut album, Kill 'Em All. Members on this album are Tony Foresta, Ryan Joy, Andy Harris, and Brandon Ferrell.",
+    "source": "https://en.wikipedia.org/wiki/Waste_'Em_All",
+    "musicbrainz_id": "a3a5000d-a1c8-33d8-b84a-afc0f7022836",
+    "status": "described"
+  },
+  "frozen soul|encased in ice": {
+    "artist": "Frozen Soul",
+    "title": "Encased In Ice",
+    "original_year": "2019",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "28711273-b1fb-4889-909a-91d0c73af9f9",
+    "status": "matched"
+  },
+  "alice in chains|dirt": {
+    "artist": "Alice In Chains",
+    "title": "Dirt",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "92d8f0c4-8c64-3bee-bee1-812a70e77efa",
+    "status": "matched"
+  },
+  "frozen soul|crypt of ice": {
+    "artist": "Frozen Soul",
+    "title": "Crypt Of Ice",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "pink floyd|the wall": {
+    "artist": "Pink Floyd",
+    "title": "The Wall",
+    "original_year": "1979",
+    "release_type": "Album",
+    "description": "The Wall is the eleventh studio album by the English rock band Pink Floyd, released on 30 November 1979 by Harvest/EMI and Columbia/CBS Records. It is the last album to include all four post-Barrett–era band members. A double album rock opera, it follows the story of \"Pink\", a jaded rock star, as he builds a psychological \"wall\" of isolation around himself. The Wall topped the US charts for 15 weeks and reached number three in the UK. It initially received mixed reviews from critics, many of whom found it overblown and pretentious, but later received accolades as one of the greatest albums of all time.",
+    "source": "https://en.wikipedia.org/wiki/The_Wall",
+    "musicbrainz_id": "f2026101-945b-3d05-9ef4-aa718fc3feef",
+    "status": "described"
+  },
+  "municipal waste|electrified brain": {
+    "artist": "Municipal Waste",
+    "title": "Electrified Brain",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "Electrified Brain is the seventh studio album by American crossover thrash band Municipal Waste, released on July 1, 2022.",
+    "source": "https://en.wikipedia.org/wiki/Electrified_Brain",
+    "musicbrainz_id": "871dce84-ad24-4223-9df7-0024ca48a4af",
+    "status": "described"
+  },
+  "creeping death|specter of war": {
+    "artist": "Creeping Death",
+    "title": "Specter Of War",
+    "original_year": "2018",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "ffb22ab5-5e9d-4653-938a-ac879dd2f44a",
+    "status": "matched"
+  },
+  "napalm death|fear, emptiness, despair": {
+    "artist": "Napalm Death",
+    "title": "Fear, Emptiness, Despair",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "Fear, Emptiness, Despair is the fifth studio album by British grindcore band Napalm Death, released on 2 May 1994. Napalm Death's inclusion on the Mortal Kombat soundtrack brought significant exposure to the band and this album, alongside the fact that the band's label Earache had formed a partnership with Columbia Records which allowed the album to disseminate to a wider audience. RAW magazine listed Fear, Emptiness, Despair as one of the essential album of the 1990s.",
+    "source": "https://en.wikipedia.org/wiki/Fear%2C_Emptiness%2C_Despair",
+    "musicbrainz_id": "dba99c2f-5a5f-382c-9971-a2278a4b67f4",
+    "status": "described"
+  },
+  "phil collins|sussudio (extended remix)": {
+    "artist": "Phil Collins",
+    "title": "Sussudio (Extended Remix)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "creeping death|wretched illusions": {
+    "artist": "Creeping Death",
+    "title": "Wretched Illusions",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "creeping death|the edge of existence": {
+    "artist": "Creeping Death",
+    "title": "The Edge Of Existence",
+    "original_year": "2021",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "68b95bf2-fe8d-46e3-b7a7-b8b9308c5f5d",
     "status": "matched"
   }
 }

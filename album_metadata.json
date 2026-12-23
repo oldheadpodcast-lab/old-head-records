@@ -9492,12 +9492,12 @@
   "behold! the monolith|from the fathomless deep": {
     "artist": "Behold! The Monolith",
     "title": "From The Fathomless Deep",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2022",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "eb49f789-c3fa-457a-a08e-19632a27126b",
+    "status": "matched"
   },
   "fuming mouth|beyond the tomb": {
     "artist": "Fuming Mouth",
@@ -9562,12 +9562,12 @@
   "tribal gaze|godless voyage": {
     "artist": "Tribal Gaze",
     "title": "Godless Voyage",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2021",
+    "release_type": "EP",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "7681addc-17d7-4333-84fe-72a29a7b2b7a",
+    "status": "matched"
   },
   "tribal gaze|the nine choirs": {
     "artist": "Tribal Gaze",
@@ -9672,12 +9672,12 @@
   "creeping death|wretched illusions": {
     "artist": "Creeping Death",
     "title": "Wretched Illusions",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2019",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "fac20a29-a002-44e3-b4d9-aa0b08177265",
+    "status": "matched"
   },
   "creeping death|the edge of existence": {
     "artist": "Creeping Death",
@@ -9688,5 +9688,215 @@
     "source": "",
     "musicbrainz_id": "68b95bf2-fe8d-46e3-b7a7-b8b9308c5f5d",
     "status": "matched"
+  },
+  "napalm death|the code is red... long live the code": {
+    "artist": "Napalm Death",
+    "title": "The Code Is Red... Long Live The Code",
+    "original_year": "2005",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "84f50079-6e14-3a60-b725-e5802e656676",
+    "status": "matched"
+  },
+  "napalm death|utilitarian": {
+    "artist": "Napalm Death",
+    "title": "Utilitarian",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "napalm death|utopia banished": {
+    "artist": "Napalm Death",
+    "title": "Utopia Banished",
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "Utopia Banished is the fourth studio album by the British grindcore band Napalm Death. It was released in 1992 by Earache Records. It is the first album featuring Danny Herrera on drums following the departure of Mick Harris. Metal Hammer ranked it as one of the 20 best metal albums of 1992.",
+    "source": "https://en.wikipedia.org/wiki/Utopia_Banished",
+    "musicbrainz_id": "404d101f-82ca-385f-93c9-4a7391ea5a83",
+    "status": "described"
+  },
+  "napalm death|order of the leech": {
+    "artist": "Napalm Death",
+    "title": "Order Of The Leech",
+    "original_year": "2002",
+    "release_type": "Album",
+    "description": "Order of the Leech is the tenth studio album by the British grindcore band Napalm Death, released in 2002 through Spitfire. Although credited in the line-up, Jesse Pintado never performed. The second guitar is actually Mitch Harris overdubbing, hence marking this album's lineup as today's lineup. \"The Great Capitulator\" is 2:49. At the end of the song, a long silence follows from 2:50 to 9:56. At 9:57, a soundbite comes fading in of a fan speaking of his attitude to metal music, mentioning bands like Krabathor or Immortal. His speech is then translated in Czech. It is the last album in a trilogy to feature these kinds of soundbites, with the others being Leaders Not Followers EP and Enemy of the Music Business.",
+    "source": "https://en.wikipedia.org/wiki/Order_of_the_Leech",
+    "musicbrainz_id": "d0488994-1f65-409f-ba37-0a9fea72fdec",
+    "status": "described"
+  },
+  "sepultura|sepulquarta": {
+    "artist": "Sepultura",
+    "title": "SepulQuarta",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "genesis|throwing it all away (live version)": {
+    "artist": "Genesis",
+    "title": "Throwing It All Away (Live Version)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "genesis|spot the pigeon": {
+    "artist": "Genesis",
+    "title": "Spot The Pigeon",
+    "original_year": "1977",
+    "release_type": "EP",
+    "description": "Spot the Pigeon is the first EP by the English progressive rock band Genesis, released on 20 May 1977. Its three songs were originally written for the group's eighth studio album, Wind & Wuthering (1976), but were not included in its final track selection. It was the final studio release to feature guitarist Steve Hackett prior to his departure from Genesis.",
+    "source": "https://en.wikipedia.org/wiki/Spot_the_Pigeon",
+    "musicbrainz_id": "6d56951a-d98e-3494-ba42-be03184fccc6",
+    "status": "described"
+  },
+  "carcass|choice cuts": {
+    "artist": "Carcass",
+    "title": "Choice Cuts",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "genesis|in too deep / do the neurotic": {
+    "artist": "Genesis",
+    "title": "In Too Deep / Do The Neurotic",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "genesis|invisible touch (special remix version)": {
+    "artist": "Genesis",
+    "title": "Invisible Touch (Special Remix Version)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "sepultura|nation": {
+    "artist": "Sepultura",
+    "title": "Nation",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "genesis|land of confusion": {
+    "artist": "Genesis",
+    "title": "Land Of Confusion",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "genesis|tonight, tonight, tonight (remix long version)": {
+    "artist": "Genesis",
+    "title": "Tonight, Tonight, Tonight (Remix Long Version)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "phil collins|don't lose my number (extended version)": {
+    "artist": "Phil Collins",
+    "title": "Don't Lose My Number (Extended Version)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "daryl hall & john oates|i can't go for that (no can do)": {
+    "artist": "Daryl Hall & John Oates",
+    "title": "I Can't Go For That (No Can Do)",
+    "original_year": "1981",
+    "release_type": "Single",
+    "description": "\"I Can't Go for That (No Can Do)\" is a song by American duo Daryl Hall & John Oates. Written by Daryl Hall, John Oates and Sara Allen, the song was released as the second single from their tenth studio album, Private Eyes (1981). The song became the fourth number one hit single of their career on the Billboard Hot 100. It features Charles DeChant on saxophone.",
+    "source": "https://en.wikipedia.org/wiki/I_Can't_Go_for_That_(No_Can_Do)",
+    "musicbrainz_id": "d491e858-67ed-4fc1-9117-86727b881c9c",
+    "status": "described"
+  },
+  "phil collins|...but seriously": {
+    "artist": "Phil Collins",
+    "title": "...But Seriously",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "phil collins|take me home (extended mix)": {
+    "artist": "Phil Collins",
+    "title": "Take Me Home (Extended Mix)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "phil collins|one more night": {
+    "artist": "Phil Collins",
+    "title": "One More Night",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "sepultura|roorback": {
+    "artist": "Sepultura",
+    "title": "Roorback",
+    "original_year": "2003",
+    "release_type": "Album",
+    "description": "Roorback is the ninth studio album by Brazilian heavy metal band Sepultura, released in 2003, through SPV Records.",
+    "source": "https://en.wikipedia.org/wiki/Roorback",
+    "musicbrainz_id": "6580cca2-e797-3fc0-b911-1695510aa2dd",
+    "status": "described"
+  },
+  "philip bailey, phil collins, philip bailey|easy lover (extended dance remix) b/w woman": {
+    "artist": "Philip Bailey, Phil Collins, Philip Bailey",
+    "title": "Easy Lover (Extended Dance Remix) b/w Woman",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "testament|live at eindhoven": {
+    "artist": "Testament",
+    "title": "Live At Eindhoven",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
   }
 }

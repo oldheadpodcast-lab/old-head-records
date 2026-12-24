@@ -9702,12 +9702,12 @@
   "napalm death|utilitarian": {
     "artist": "Napalm Death",
     "title": "Utilitarian",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "2012",
+    "release_type": "Album",
+    "description": "Utilitarian is the fourteenth studio album by British grindcore band Napalm Death. It was released in the UK on 27 February 2012 and globally on 28 February 2012.",
+    "source": "https://en.wikipedia.org/wiki/Utilitarian_(album)",
+    "musicbrainz_id": "0abf0087-d0c6-4a47-b91c-48e287db7fd6",
+    "status": "described"
   },
   "napalm death|utopia banished": {
     "artist": "Napalm Death",
@@ -9747,7 +9747,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "genesis|spot the pigeon": {
     "artist": "Genesis",
@@ -9762,12 +9762,12 @@
   "carcass|choice cuts": {
     "artist": "Carcass",
     "title": "Choice Cuts",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2004",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "8a3ea407-7ad5-37b0-9424-796b77fee743",
+    "status": "matched"
   },
   "genesis|in too deep / do the neurotic": {
     "artist": "Genesis",
@@ -9792,22 +9792,22 @@
   "sepultura|nation": {
     "artist": "Sepultura",
     "title": "Nation",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2001",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "65679f26-8680-3922-9b49-9365e27b1fd4",
+    "status": "matched"
   },
   "genesis|land of confusion": {
     "artist": "Genesis",
     "title": "Land Of Confusion",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "\"Land of Confusion\" is a song by the English rock band Genesis from their thirteenth studio album, Invisible Touch (1986). The music was written by the band, while the lyrics were written by guitarist Mike Rutherford. The song was the third track on the album and the third single, released in October 1986 in the US, where it reached No. 4 in January 1987. \nThe single was released in November 1986 in the United Kingdom, reaching No. 14. It also reached the top 10 in several other countries including Canada, Ireland, West Germany and the Netherlands. The song's video features puppets from the 1980s UK sketch show Spitting Image.",
+    "source": "https://en.wikipedia.org/wiki/Land_of_Confusion",
+    "musicbrainz_id": "a6c34717-428f-3e47-acb3-51dedb23a43a",
+    "status": "described"
   },
   "genesis|tonight, tonight, tonight (remix long version)": {
     "artist": "Genesis",
@@ -9857,17 +9857,17 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "phil collins|one more night": {
     "artist": "Phil Collins",
     "title": "One More Night",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1985",
+    "release_type": "Single",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "cef7820e-c745-49dd-b7e2-af03ef5a532a",
+    "status": "matched"
   },
   "sepultura|roorback": {
     "artist": "Sepultura",
@@ -9892,6 +9892,126 @@
   "testament|live at eindhoven": {
     "artist": "Testament",
     "title": "Live At Eindhoven",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "napalm death|coded smears and more uncommon slurs": {
+    "artist": "Napalm Death",
+    "title": "Coded Smears And More Uncommon Slurs",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "sepultura|dante xxi": {
+    "artist": "Sepultura",
+    "title": "Dante XXI",
+    "original_year": "2006",
+    "release_type": "Album",
+    "description": "Dante XXI is the tenth studio album by Brazilian heavy metal band Sepultura, released in 2006 through SPV Records. It is a concept album based on Dante Alighieri's The Divine Comedy. This is the last album with Igor Cavalera on drums.",
+    "source": "https://en.wikipedia.org/wiki/Dante_XXI",
+    "musicbrainz_id": "926122c8-5a26-3d42-9dd8-2de1055125d8",
+    "status": "described"
+  },
+  "sepultura|a-lex": {
+    "artist": "Sepultura",
+    "title": "A-Lex",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "testament|the gathering": {
+    "artist": "Testament",
+    "title": "The Gathering",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "testament|trial by fire": {
+    "artist": "Testament",
+    "title": "Trial By Fire",
+    "original_year": "1988",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "be59ad43-406d-498c-85df-9ab4489fa7d8",
+    "status": "matched"
+  },
+  "salt 'n' pepa|shoop": {
+    "artist": "Salt 'N' Pepa",
+    "title": "Shoop",
+    "original_year": "1993",
+    "release_type": "Single",
+    "description": "\"Shoop\" is the lead single released from American hip hop group Salt-N-Pepa's fourth studio album, Very Necessary (1993). The song was produced by group members Sandra \"Pepa\" Denton and Cheryl \"Salt\" James with Mark Sparks. Released in September 1993, by Next Plateau, the song became one of the group's more successful singles, reaching numbers four and five on the US Billboard Hot 100 and Cash Box Top 100 charts and topping the Billboard Hot Rap Singles chart. Two months after its release, \"Shoop\" was certified gold by the Recording Industry Association of America (RIAA); it went on to sell 1.2 million copies. Its accompanying music video was directed by Scott Kalvert. The success of both this single and the follow-up single \"Whatta Man\" propelled Very Necessary to sell over five million copies in the US, becoming the group's best-selling album.",
+    "source": "https://en.wikipedia.org/wiki/Shoop",
+    "musicbrainz_id": "f1f6a433-fef9-3ea8-8256-26a188c488b5",
+    "status": "described"
+  },
+  "testament|demonic": {
+    "artist": "Testament",
+    "title": "Demonic",
+    "original_year": "1997",
+    "release_type": "Album",
+    "description": "Demonic is the seventh studio album by American thrash metal band Testament. Released in 1997 with original members Chuck Billy (vocals) and Eric Peterson (guitar), the record also features artists Derrick Ramirez (bass), Gene Hoglan (drums) and Glen Alvelais (guitar). Ramirez was previously the band's first guitarist, and Alvelais had previously performed with Testament on the 1993 live album, Return to the Apocalyptic City. Demonic was also Testament's only album with Hoglan for 15 years, until he rejoined and performed on the album Dark Roots of Earth (2012).",
+    "source": "https://en.wikipedia.org/wiki/Demonic_(album)",
+    "musicbrainz_id": "c5fd28cf-efbb-312f-95b4-43e2825ae78e",
+    "status": "described"
+  },
+  "anthrax|state of euphoria": {
+    "artist": "Anthrax",
+    "title": "State Of Euphoria",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "genesis|duke": {
+    "artist": "Genesis",
+    "title": "Duke",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "genesis|a trick of the tail": {
+    "artist": "Genesis",
+    "title": "A Trick Of The Tail",
+    "original_year": "1976",
+    "release_type": "Album",
+    "description": "A Trick of the Tail is the seventh studio album by the English progressive rock band Genesis. It was released on 13 February 1976 on Charisma Records and was the first album to feature drummer Phil Collins as lead vocalist following the departure of Peter Gabriel. It was a critical and commercial success in the UK and US, reaching No. 3 and No. 31 respectively.",
+    "source": "https://en.wikipedia.org/wiki/A_Trick_of_the_Tail",
+    "musicbrainz_id": "adcc32d7-cb30-3201-84fa-488e35c9c9ed",
+    "status": "described"
+  },
+  "sepultura|against": {
+    "artist": "Sepultura",
+    "title": "Against",
+    "original_year": "1998",
+    "release_type": "Album",
+    "description": "Against is the seventh studio album by Brazilian heavy metal band Sepultura, released in 1998 through Roadrunner Records. It is the band's first release with frontman Derrick Green, who replaced group founder Max Cavalera in 1997.",
+    "source": "https://en.wikipedia.org/wiki/Against_(album)",
+    "musicbrainz_id": "19d97fc6-d551-3f3a-8194-962ec2901fa4",
+    "status": "described"
+  },
+  "napalm death|smear campaign": {
+    "artist": "Napalm Death",
+    "title": "Smear Campaign",
     "original_year": "",
     "release_type": "",
     "description": "",

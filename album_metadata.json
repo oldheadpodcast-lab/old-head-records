@@ -9612,12 +9612,12 @@
   "frozen soul|crypt of ice": {
     "artist": "Frozen Soul",
     "title": "Crypt Of Ice",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2021",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "1b32ab01-c5fe-43f4-9419-6e3b2b338395",
+    "status": "matched"
   },
   "pink floyd|the wall": {
     "artist": "Pink Floyd",
@@ -9732,12 +9732,12 @@
   "sepultura|sepulquarta": {
     "artist": "Sepultura",
     "title": "SepulQuarta",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2021",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "d51d770d-3d1f-4206-97a9-a3f0e61448f9",
+    "status": "matched"
   },
   "genesis|throwing it all away (live version)": {
     "artist": "Genesis",
@@ -9777,7 +9777,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "genesis|invisible touch (special remix version)": {
     "artist": "Genesis",
@@ -9842,12 +9842,12 @@
   "phil collins|...but seriously": {
     "artist": "Phil Collins",
     "title": "...But Seriously",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1989",
+    "release_type": "Album",
+    "description": "...But Seriously is the fourth studio album by the English drummer and singer-songwriter Phil Collins. It was released on 20 November 1989 in the United Kingdom by Virgin Records and by Atlantic Records in the United States. After Collins finished touring commitments with the rock band Genesis in 1987, the group entered a four-year hiatus, during which Collins starred in the feature film Buster (1988). By the spring of 1989, Collins had written material for a new solo album, which addressed more serious lyrical themes, like socio-economic and political issues, as opposed to his previous dance-oriented album, No Jacket Required (1985).",
+    "source": "https://en.wikipedia.org/wiki/...But_Seriously",
+    "musicbrainz_id": "822d9247-6059-3716-b1f9-f7b95526f721",
+    "status": "described"
   },
   "phil collins|take me home (extended mix)": {
     "artist": "Phil Collins",
@@ -9887,7 +9887,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "testament|live at eindhoven": {
     "artist": "Testament",
@@ -9902,12 +9902,12 @@
   "napalm death|coded smears and more uncommon slurs": {
     "artist": "Napalm Death",
     "title": "Coded Smears And More Uncommon Slurs",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "2018",
+    "release_type": "Album",
+    "description": "Coded Smears and More Uncommon Slurs is a compilation album by British grindcore band Napalm Death, released on 30 March 2018 through Century Media. It contains previously unreleased material from various album recording sessions, b-sides, limited edition bonus tracks and split recordings. A music video for \"Standardization\", the compilation's opening track, was released on 8 May 2018.",
+    "source": "https://en.wikipedia.org/wiki/Coded_Smears_and_More_Uncommon_Slurs",
+    "musicbrainz_id": "779f152d-c0c3-4af3-865e-c1f7a7fbb718",
+    "status": "described"
   },
   "sepultura|dante xxi": {
     "artist": "Sepultura",
@@ -9922,22 +9922,22 @@
   "sepultura|a-lex": {
     "artist": "Sepultura",
     "title": "A-Lex",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "2009",
+    "release_type": "Album",
+    "description": "A-Lex is the eleventh studio album by Brazilian heavy metal band Sepultura. It was released on January 23, 2009 by independent German record label SPV. This is the first album featuring drummer Jean Dolabella, since the departure of Igor Cavalera in 2006, and their first album without any original member.",
+    "source": "https://en.wikipedia.org/wiki/A-Lex",
+    "musicbrainz_id": "d0624e76-739f-37db-92f8-fa47257042ce",
+    "status": "described"
   },
   "testament|the gathering": {
     "artist": "Testament",
     "title": "The Gathering",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1999",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "928315a7-e0a7-3847-8fd3-3ec54790a492",
+    "status": "matched"
   },
   "testament|trial by fire": {
     "artist": "Testament",
@@ -9972,22 +9972,22 @@
   "anthrax|state of euphoria": {
     "artist": "Anthrax",
     "title": "State Of Euphoria",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "State of Euphoria is the fourth studio album by the American heavy metal band Anthrax. It was released on September 19, 1988, through Megaforce/Island Records. The album was the follow-up to the band's breakthrough album, Among the Living, and proved to be even more commercially successful, but less critically acclaimed.",
+    "source": "https://en.wikipedia.org/wiki/State_of_Euphoria",
+    "musicbrainz_id": "817163c9-8a98-37eb-82bb-53c761031da6",
+    "status": "described"
   },
   "genesis|duke": {
     "artist": "Genesis",
     "title": "Duke",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1980",
+    "release_type": "Album",
+    "description": "Duke is the tenth studio album by the English rock band Genesis, released in the USA on 24 March 1980 and in the UK on 28 March by Charisma Records.",
+    "source": "https://en.wikipedia.org/wiki/Duke_(album)",
+    "musicbrainz_id": "ffcfe407-d820-38ba-a798-8734b5dff61c",
+    "status": "described"
   },
   "genesis|a trick of the tail": {
     "artist": "Genesis",
@@ -10012,11 +10012,151 @@
   "napalm death|smear campaign": {
     "artist": "Napalm Death",
     "title": "Smear Campaign",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2006",
+    "release_type": "Album",
+    "description": "Smear Campaign is the twelfth studio album by grindcore band Napalm Death. It was recorded with producer Russ Russell at Foel Studios, Wales, and was released on 15 September 2006. It was released as a regular CD, and as a digipak edition featuring two bonus tracks and a sticker of the cover artwork. Differently coloured versions of the cover art exist.",
+    "source": "https://en.wikipedia.org/wiki/Smear_Campaign_(album)",
+    "musicbrainz_id": "12bc0a01-a985-31c1-876b-15c8857f3850",
+    "status": "described"
+  },
+  "genesis|three sides live": {
+    "artist": "Genesis",
+    "title": "Three Sides Live",
+    "original_year": "1982",
+    "release_type": "Album",
+    "description": "Three Sides Live is the third live album by the English rock band Genesis, released as a double album on 4 June 1982 on Charisma Records in the United Kingdom. It was released by Atlantic Records in the United States. After touring in support of their studio album Abacab ended in December 1981 the band entered an eight-month break in activity, during which they selected recordings from their previous tours for a live album. Three Sides Live includes recordings between 1976 and 1981; the UK edition contains additional live tracks on the fourth side of the double LP, while the original international edition featured tracks from their 1982 EP 3×3 and B-sides from Duke. Subsequent international reissues have adopted the UK track sequence.",
+    "source": "https://en.wikipedia.org/wiki/Three_Sides_Live",
+    "musicbrainz_id": "2f3805f0-f0d7-3a57-b192-c8bc8afa29ab",
+    "status": "described"
+  },
+  "genesis|invisible touch": {
+    "artist": "Genesis",
+    "title": "Invisible Touch",
+    "original_year": "1986",
+    "release_type": "Album",
+    "description": "Invisible Touch is the thirteenth studio album by the English rock band Genesis, released on 6 June 1986 by Atlantic Records in the United States and on 9 June 1986 by Charisma/Virgin Records in the United Kingdom. After taking a break in 1984 for each member to continue his solo career, the band reconvened in October 1985 to write and record Invisible Touch with engineer and producer Hugh Padgham. As with their previous album, it was written entirely through group improvisations and no material developed prior to recording was used.",
+    "source": "https://en.wikipedia.org/wiki/Invisible_Touch",
+    "musicbrainz_id": "cd5b8b39-cdfd-337a-9fab-c2571be315c0",
+    "status": "described"
+  },
+  "ac/dc|highway to hell": {
+    "artist": "AC/DC",
+    "title": "Highway To Hell",
+    "original_year": "1979",
+    "release_type": "Album",
+    "description": "Highway to Hell is the sixth studio album by Australian hard rock band AC/DC, released on 27 July 1979, by Albert Productions and Atlantic Records. It is the first of three albums produced by Robert John \"Mutt\" Lange, and is the last album featuring lead singer Bon Scott, who died on 19 February 1980.",
+    "source": "https://en.wikipedia.org/wiki/Highway_to_Hell",
+    "musicbrainz_id": "f85647ec-a69b-3b0a-ad04-bb6076c4dcf1",
+    "status": "described"
+  },
+  "genesis|genesis": {
+    "artist": "Genesis",
+    "title": "Genesis",
+    "original_year": "1983",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "48bb31b2-1b07-38ec-9ef2-3bb52c1f9411",
+    "status": "matched"
+  },
+  "genesis|abacab": {
+    "artist": "Genesis",
+    "title": "Abacab",
+    "original_year": "1981",
+    "release_type": "Album",
+    "description": "Abacab is the eleventh studio album by the English rock band Genesis, released on 18 September 1981 by Charisma Records. After their 1980 tour in support of their previous album, Duke (1980), the band took a break before they reconvened in 1981 to write and record a new album. Abacab is the first Genesis album recorded at The Farm, a recording studio bought by the group in Chiddingfold, Surrey. It marked the band's development from their progressive roots into more accessible and pop-oriented songs, and their conscious decision to write songs unlike their previous albums.",
+    "source": "https://en.wikipedia.org/wiki/Abacab",
+    "musicbrainz_id": "b76520a1-3c5f-3a0c-a755-4c4d99b97c98",
+    "status": "described"
+  },
+  "genesis|wind & wuthering": {
+    "artist": "Genesis",
+    "title": "Wind & Wuthering",
+    "original_year": "1976",
+    "release_type": "Album",
+    "description": "Wind & Wuthering is the eighth studio album by the English progressive rock band Genesis. It was released on 17 December 1976 on Charisma Records and is their last studio album to feature guitarist Steve Hackett. Following the success of their 1976 tour to support their previous album A Trick of the Tail, the group relocated to Hilvarenbeek in the Netherlands to record a follow-up album, their first recorded outside the UK. Writing and recording caused internal friction, as Hackett felt some of his contributions were dropped in favour of material by keyboardist Tony Banks.",
+    "source": "https://en.wikipedia.org/wiki/Wind_%26_Wuthering",
+    "musicbrainz_id": "96e0f4a1-52b2-3da7-a11f-1cfa861baeb6",
+    "status": "described"
+  },
+  "genesis|...and then there were three...": {
+    "artist": "Genesis",
+    "title": "...And Then There Were Three...",
+    "original_year": "1978",
+    "release_type": "Album",
+    "description": "...And Then There Were Three... is the ninth studio album by the English rock band Genesis. It was released on 31 March 1978 by Charisma Records in the UK and by Atlantic Records in the US. The album marks a major turning point in the band's history, following the departure of guitarist Steve Hackett. This reduced the line-up to a core trio of drummer and vocalist Phil Collins, keyboardist Tony Banks, and bassist/guitarist Mike Rutherford. Faced with the loss of a primary songwriter, the remaining members deliberately shifted away from the sprawling, epic progressive rock structures that defined their previous work, opting instead for shorter, tighter, and more direct song formats.",
+    "source": "https://en.wikipedia.org/wiki/...And_Then_There_Were_Three...",
+    "musicbrainz_id": "f599ecff-d76c-361a-97c2-523d4aa1f0b4",
+    "status": "described"
+  },
+  "judas priest|hell bent for leather": {
+    "artist": "Judas Priest",
+    "title": "Hell Bent For Leather",
+    "original_year": "1978",
+    "release_type": "Single",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "327cd3db-280b-4131-930f-ca3ad9b1231f",
+    "status": "matched"
+  },
+  "napalm death|enemy of the music business": {
+    "artist": "Napalm Death",
+    "title": "Enemy Of The Music Business",
+    "original_year": "2000",
+    "release_type": "Album",
+    "description": "Enemy of the Music Business is the ninth studio album by the British band Napalm Death, released in 2000. This album, along with Words from the Exit Wound, are the only Napalm Death studio albums that were released only on CD until 2013. London-based Secret Records has re-issued the album on CD and 180g LP. This is the last release that has Jesse Pintado actually performing. Kerrang put it on the list of the best 50 albums of the 2000, at the position number 19.",
+    "source": "https://en.wikipedia.org/wiki/Enemy_of_the_Music_Business",
+    "musicbrainz_id": "a4f59d1d-9a67-3509-908f-93c01f0ca19f",
+    "status": "described"
+  },
+  "venomous concept|the good ship lollipop": {
+    "artist": "Venomous Concept",
+    "title": "The Good Ship Lollipop",
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "6cdbe9a1-8158-4e85-b9d2-ac6a5dff7b04",
+    "status": "matched"
+  },
+  "saigon kick|water": {
+    "artist": "Saigon Kick",
+    "title": "Water",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "87ea2d5b-2677-314a-a74e-337178a1a925",
+    "status": "matched"
+  },
+  "the cars|door to door": {
+    "artist": "The Cars",
+    "title": "Door To Door",
+    "original_year": "1987",
+    "release_type": "Album",
+    "description": "Door to Door is the sixth studio album by American new wave band the Cars, released on August 25, 1987, by Elektra Records. The album was produced by frontman Ric Ocasek, with additional production by keyboardist Greg Hawkes. Three singles were released from the album, though only \"You Are the Girl\" reached the top 40 of the U.S. Billboard Hot 100, peaking at No. 17. Door to Door became the Cars' lowest-charting studio album, peaking at No. 26 on the Billboard 200, and within a year of its release the band would break up. It was The Cars' last studio record until Move Like This (2011), and their final album with bassist Benjamin Orr, who died of cancer ten years before the band's reformation in 2010.",
+    "source": "https://en.wikipedia.org/wiki/Door_to_Door_(album)",
+    "musicbrainz_id": "325fb14f-d971-39c6-a78d-e6cc790164ab",
+    "status": "described"
+  },
+  "epmd|we mean business": {
+    "artist": "EPMD",
+    "title": "We Mean Business",
+    "original_year": "2008",
+    "release_type": "Album",
+    "description": "We Mean Business is the seventh studio album released by rap duo, EPMD. It was released on December 9, 2008, through EP Records, making it the group's first album since 1999's Out of Business.",
+    "source": "https://en.wikipedia.org/wiki/We_Mean_Business_(album)",
+    "musicbrainz_id": "96fb3f30-6126-41c7-8d4d-a4efd1060456",
+    "status": "described"
+  },
+  "tomahawk|tomahawk": {
+    "artist": "Tomahawk",
+    "title": "Tomahawk",
+    "original_year": "2001",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "1dc8facb-2362-3818-b3f9-3bda7b0be983",
+    "status": "matched"
   }
 }

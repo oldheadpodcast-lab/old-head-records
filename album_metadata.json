@@ -10158,5 +10158,255 @@
     "source": "",
     "musicbrainz_id": "1dc8facb-2362-3818-b3f9-3bda7b0be983",
     "status": "matched"
+  },
+  "kongh|sole creation": {
+    "artist": "Kongh",
+    "title": "Sole Creation",
+    "original_year": "2013",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "dbdb9d11-837b-4e1f-8338-b4eb4876db20",
+    "status": "matched"
+  },
+  "p. diddy, black rob, mark curry|bad boy for life": {
+    "artist": "P. Diddy, Black Rob, Mark Curry",
+    "title": "Bad Boy For Life",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "kylesa|time will fuse its worth": {
+    "artist": "KYLESA",
+    "title": "Time Will Fuse Its Worth",
+    "original_year": "2006",
+    "release_type": "Album",
+    "description": "Time Will Fuse Its Worth is the third full-length album by American sludge metal band Kylesa. It was released October 30, 2006 by Prosthetic Records.",
+    "source": "https://en.wikipedia.org/wiki/Time_Will_Fuse_Its_Worth",
+    "musicbrainz_id": "76d7baf1-7b43-3bfb-9782-6d264db6c9e9",
+    "status": "described"
+  },
+  "eddy grant|electric avenue": {
+    "artist": "Eddy Grant",
+    "title": "Electric Avenue",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "lita ford|wicked wonderland": {
+    "artist": "Lita Ford",
+    "title": "Wicked Wonderland",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "phil collins|hello, i must be going!": {
+    "artist": "Phil Collins",
+    "title": "Hello, I Must Be Going!",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "the whispers|rock steady": {
+    "artist": "The Whispers",
+    "title": "Rock Steady",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "kylesa|to walk a middle course": {
+    "artist": "KYLESA",
+    "title": "To Walk A Middle Course",
+    "original_year": "2005",
+    "release_type": "Album",
+    "description": "To Walk a Middle Course is the second studio album by American heavy metal band Kylesa. Released on March 22, 2005, by Prosthetic Records, it was produced by English record producer Alex Newport, who is known for his projects Fudge Tunnel and Nailbomb.",
+    "source": "https://en.wikipedia.org/wiki/To_Walk_a_Middle_Course",
+    "musicbrainz_id": "928569a7-de60-3aae-b2db-a671027a33f2",
+    "status": "described"
+  },
+  "metallica|leftovers from the black album box set": {
+    "artist": "Metallica",
+    "title": "Leftovers From The Black Album Box Set",
+    "original_year": "2023",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "88a72262-993a-47b4-a9fe-126e7f31c81b",
+    "status": "matched"
+  },
+  "sweet cobra|threes": {
+    "artist": "Sweet Cobra",
+    "title": "Threes",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "a13f33e5-bb77-43b6-baaf-03ac3936316d",
+    "status": "matched"
+  },
+  "cannibal corpse|hammer smashed face": {
+    "artist": "Cannibal Corpse",
+    "title": "Hammer Smashed Face",
+    "original_year": "1993",
+    "release_type": "EP",
+    "description": "\"Hammer Smashed Face\" is a song by death metal band Cannibal Corpse. It was released as both a single and an extended play on March 23, 1993, by Metal Blade Records, in promotion of the group's third album Tomb of the Mutilated (1992).",
+    "source": "https://en.wikipedia.org/wiki/Hammer_Smashed_Face",
+    "musicbrainz_id": "9b8839e2-bb66-3168-823f-12bc4e8c74dd",
+    "status": "described"
+  },
+  "sweet cobra|earth": {
+    "artist": "Sweet Cobra",
+    "title": "Earth",
+    "original_year": "2015",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "c147e3d7-343a-42e2-88e9-a81a932fbcfb",
+    "status": "matched"
+  },
+  "sweet cobra|praise": {
+    "artist": "Sweet Cobra",
+    "title": "Praise",
+    "original_year": "2007",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "492805c8-5663-3cc2-94b8-6065fd5156b8",
+    "status": "matched"
+  },
+  "kylesa|ultraviolet": {
+    "artist": "KYLESA",
+    "title": "Ultraviolet",
+    "original_year": "2013",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "4475a242-1312-46cd-8700-64abb0c56362",
+    "status": "matched"
+  },
+  "sweet cobra|live at dark lord day 2011": {
+    "artist": "Sweet Cobra",
+    "title": "Live At Dark Lord Day 2011",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "fireside|do not tailgate": {
+    "artist": "Fireside",
+    "title": "Do Not Tailgate",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "81254ec4-79ff-48d6-b935-c5303190dd18",
+    "status": "matched"
+  },
+  "vorbid|a swan by the edge of mandala": {
+    "artist": "Vorbid",
+    "title": "A Swan By The Edge Of Mandala",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "3ea5abc3-e273-40cd-ba36-5378b888e4a8",
+    "status": "matched"
+  },
+  "tad|god's balls": {
+    "artist": "Tad",
+    "title": "God's Balls",
+    "original_year": "1989",
+    "release_type": "Album",
+    "description": "God's Balls is the debut studio album by the American rock band Tad, released in 1989 by Sub Pop. The band promoted the album by undertaking a European tour with labelmates Nirvana. The album was re-released as a deluxe edition in 2016 by Sub Pop.",
+    "source": "https://en.wikipedia.org/wiki/God's_Balls",
+    "musicbrainz_id": "ef1545d8-ad1c-341c-a087-24db947c309a",
+    "status": "described"
+  },
+  "smile|maquee": {
+    "artist": "Smile",
+    "title": "Maquee",
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "Maquee is an album by Smile. It was released by Atlantic on July 18, 1995.",
+    "source": "https://en.wikipedia.org/wiki/Maquee",
+    "musicbrainz_id": "928e5ea9-fd01-3d31-b1db-53ea27b7159e",
+    "status": "described"
+  },
+  "faith no more|we care a lot": {
+    "artist": "Faith No More",
+    "title": "We Care A Lot",
+    "original_year": "1985",
+    "release_type": "Album",
+    "description": "We Care a Lot is the debut studio album by American rock band Faith No More, originally released on November 30, 1985, and distributed through Mordam Records.",
+    "source": "https://en.wikipedia.org/wiki/We_Care_a_Lot",
+    "musicbrainz_id": "d1445e5e-1150-38bb-8767-f1c86b278976",
+    "status": "described"
+  },
+  "the pharcyde|labcabincalifornia": {
+    "artist": "The Pharcyde",
+    "title": "Labcabincalifornia",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "Labcabincalifornia is the second album by American hip-hop group the Pharcyde, released on November 14, 1995, three years after their debut Bizarre Ride II the Pharcyde. The production was handled by The Pharcyde themselves and Jay Dee, with additional help from Diamond D and M-Walk. After Labcabincalifornia was released, Fatlip left the group to concentrate on his solo career.",
+    "source": "https://en.wikipedia.org/wiki/Labcabincalifornia",
+    "musicbrainz_id": "d0dc0be5-53ec-3810-8683-ba1dfac644f8",
+    "status": "described"
+  },
+  "naughty by nature|feel me flow / hang out and hustle": {
+    "artist": "Naughty By Nature",
+    "title": "Feel Me Flow / Hang Out And Hustle",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "faith no more|chinese arithmetic": {
+    "artist": "Faith No More",
+    "title": "Chinese Arithmetic",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "judas priest|rocka rolla": {
+    "artist": "Judas Priest",
+    "title": "Rocka Rolla",
+    "original_year": "1974",
+    "release_type": "Album",
+    "description": "Rocka Rolla is the debut studio album by English heavy metal band Judas Priest, released on 6 September 1974 by Gull Records. It was produced by Rodger Bain, who had made a name for himself as the producer of Black Sabbath's first three albums and Budgie's first two albums. It is the only album to feature drummer John Hinch.",
+    "source": "https://en.wikipedia.org/wiki/Rocka_Rolla",
+    "musicbrainz_id": "a323f028-9a93-36af-ae53-c72c2d8fa3f2",
+    "status": "described"
+  },
+  "kongh|shadows of the shapeless": {
+    "artist": "Kongh",
+    "title": "Shadows Of The Shapeless",
+    "original_year": "2009",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "a206f9cc-3b12-3826-a7ea-add16f555230",
+    "status": "matched"
   }
 }

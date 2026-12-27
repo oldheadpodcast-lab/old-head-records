@@ -10192,12 +10192,12 @@
   "eddy grant|electric avenue": {
     "artist": "Eddy Grant",
     "title": "Electric Avenue",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1982",
+    "release_type": "Single",
+    "description": "\"Electric Avenue\" is a song by Guyanese-British musician Eddy Grant. Written and produced by Grant, it was released on his 1982 studio album Killer on the Rampage. In the United States, with the help of the MTV music video he made, it was one of the biggest hits of 1983. The song refers to Electric Avenue in London during the 1981 Brixton riot.",
+    "source": "https://en.wikipedia.org/wiki/Electric_Avenue",
+    "musicbrainz_id": "5606c9f4-ff72-4db8-8374-ec8c4e6b7dc5",
+    "status": "described"
   },
   "lita ford|wicked wonderland": {
     "artist": "Lita Ford",
@@ -10222,12 +10222,12 @@
   "the whispers|rock steady": {
     "artist": "The Whispers",
     "title": "Rock Steady",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1992",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "b72cec04-f2bf-34c8-a5a6-ce8ed080b910",
+    "status": "matched"
   },
   "kylesa|to walk a middle course": {
     "artist": "KYLESA",
@@ -10408,5 +10408,195 @@
     "source": "",
     "musicbrainz_id": "a206f9cc-3b12-3826-a7ea-add16f555230",
     "status": "matched"
+  },
+  "compilations (2), as we shiver|down the middle split ep": {
+    "artist": "Compilations (2), As We Shiver",
+    "title": "DOWN THE MIDDLE SPLIT EP",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "topdown|the earth & all its pavement": {
+    "artist": "Topdown",
+    "title": "The Earth & All Its Pavement",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "korn|korn": {
+    "artist": "Korn",
+    "title": "Korn",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "corpsegrinder|corpsegrinder": {
+    "artist": "Corpsegrinder",
+    "title": "Corpsegrinder",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "8ddd63c4-c355-463b-9208-0c582fe1ba9c",
+    "status": "matched"
+  },
+  "kiss|carnival of souls: the final sessions": {
+    "artist": "Kiss",
+    "title": "Carnival Of Souls: The Final Sessions",
+    "original_year": "1997",
+    "release_type": "Album",
+    "description": "Carnival of Souls: The Final Sessions is the seventeenth studio album by American rock band Kiss, released in 1997. It is the band's final album with lead guitarist Bruce Kulick, and their last album with drummer Eric Singer until 2009's Sonic Boom. The album is a departure from the band's classic hard rock style, favoring a dark and dense grunge-oriented sound. It is also the band's last album of their unmasked era. There was no supporting tour for this album.",
+    "source": "https://en.wikipedia.org/wiki/Carnival_of_Souls%3A_The_Final_Sessions",
+    "musicbrainz_id": "961003de-e4ac-3e3d-85c7-ca33217b1758",
+    "status": "described"
+  },
+  "ty tabor|safety": {
+    "artist": "Ty Tabor",
+    "title": "Safety",
+    "original_year": "2002",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "680b3017-23a0-36cb-b19c-e636b6ed8658",
+    "status": "matched"
+  },
+  "ty tabor|moonflower lane": {
+    "artist": "Ty Tabor",
+    "title": "Moonflower Lane",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "p.m. dawn|i'd die without you": {
+    "artist": "P.M. Dawn",
+    "title": "I'd Die Without You",
+    "original_year": "1992",
+    "release_type": "Single",
+    "description": "\"I'd Die Without You\" is a song by American R&B duo P.M. Dawn, first appearing on the soundtrack of the 1992 film Boomerang, starring Eddie Murphy, and was one of several songs to chart from the album. Later, the song was released on the duo's second album, The Bliss Album...? (1993), as well as on their 2000 greatest hits collection, The Best of P.M. Dawn.",
+    "source": "https://en.wikipedia.org/wiki/I'd_Die_Without_You",
+    "musicbrainz_id": "3a893852-0d0f-35bf-afc6-d2504dbd4ed8",
+    "status": "described"
+  },
+  "various|jay & silent bob reboot (original motion picture soundtrack)": {
+    "artist": "Various",
+    "title": "Jay & Silent Bob Reboot (Original Motion Picture Soundtrack)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "sweet cobra|forever": {
+    "artist": "Sweet Cobra",
+    "title": "Forever",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "sweet cobra|bottom feeder": {
+    "artist": "Sweet Cobra",
+    "title": "Bottom Feeder",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "scarface|my block": {
+    "artist": "Scarface",
+    "title": "My Block",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "fight amp|manners and praise": {
+    "artist": "Fight Amp",
+    "title": "Manners And Praise",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "fight amp|birth control": {
+    "artist": "Fight Amp",
+    "title": "Birth Control",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "sweet cobra|mercy": {
+    "artist": "Sweet Cobra",
+    "title": "Mercy",
+    "original_year": "2010",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "1ef69f51-b6cf-49b9-80aa-35a727829907",
+    "status": "matched"
+  },
+  "failure|in the future your body will be the furthest thing from your mind": {
+    "artist": "Failure",
+    "title": "In The Future Your Body Will Be The Furthest Thing From Your Mind",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "obituary|dying of everything": {
+    "artist": "Obituary",
+    "title": "Dying Of Everything",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "compilations|powerless ep": {
+    "artist": "Compilations",
+    "title": "Powerless EP",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "judas priest|british steel": {
+    "artist": "Judas Priest",
+    "title": "British Steel",
+    "original_year": "1980",
+    "release_type": "Album",
+    "description": "British Steel is the sixth studio album by English heavy metal band Judas Priest, released on 11 April 1980 by CBS Records and in May 1980 in the US by Columbia Records. It was the band's first album to feature Dave Holland on drums.",
+    "source": "https://en.wikipedia.org/wiki/British_Steel_(album)",
+    "musicbrainz_id": "5bd56af7-2bd6-392e-a815-b39354e3780d",
+    "status": "described"
   }
 }

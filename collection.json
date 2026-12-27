@@ -1,8 +1,36 @@
 {
   "username": "Vinyl.Date.Night",
-  "last_synced": "2026-12-26T15:43:32.901625+00:00",
-  "count": 2596,
+  "last_synced": "2026-12-27T16:13:47.040125+00:00",
+  "count": 2598,
   "records": [
+    {
+      "id": "38346954",
+      "instance_id": "2219591425",
+      "artist": "Compilations (2), As We Shiver",
+      "title": "DOWN THE MIDDLE SPLIT EP ",
+      "year": "2026",
+      "format": "Vinyl",
+      "label": "Diverse Chorus Records",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/4bxX8bUAGrwqhKs7neKA476N0Res5Lq5EkYV0lCZRds/rs:fit/g:sm/q:90/h:373/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzQ2/OTU0LTE3ODg2Mjcy/MzUtODg0NS5qcGVn.jpeg",
+      "thumb": "https://i.discogs.com/sQEC0fTj9y0J6wQZu8QNJ1Gl2rxhVmcWPgLFnnO2EY0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzQ2/OTU0LTE3ODg2Mjcy/MzUtODg0NS5qcGVn.jpeg",
+      "master_id": 0
+    },
+    {
+      "id": "38695182",
+      "instance_id": "2219591260",
+      "artist": "Topdown",
+      "title": "The Earth & All Its Pavement",
+      "year": "2026",
+      "format": "All Media, File, Vinyl, CD",
+      "label": "Diverse Chorus Records, Sweet Cheetah Records",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/k1tr7PFruBBB6FvKQHyyTGWj-DKW14e7DC_HEnaEgJk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njk1/MTgyLTE3OTE3NjU4/MjItNjMxNC5wbmc.jpeg",
+      "thumb": "https://i.discogs.com/xe0cB60rhnZQBOeZMNrEdm35EGtRjD5LI708sYpD4HA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njk1/MTgyLTE3OTE3NjU4/MjItNjMxNC5wbmc.jpeg",
+      "master_id": 0
+    },
     {
       "id": "2163530",
       "instance_id": "2216448429",

@@ -10177,7 +10177,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "kylesa|time will fuse its worth": {
     "artist": "KYLESA",
@@ -10202,12 +10202,12 @@
   "lita ford|wicked wonderland": {
     "artist": "Lita Ford",
     "title": "Wicked Wonderland",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "2009",
+    "release_type": "Album",
+    "description": "Wicked Wonderland is the seventh solo studio album by American rock-musician Lita Ford and her first of new material in almost 15 years.",
+    "source": "https://en.wikipedia.org/wiki/Wicked_Wonderland_(album)",
+    "musicbrainz_id": "a9429f74-0efa-47c2-92bc-0e56fe4edf62",
+    "status": "described"
   },
   "phil collins|hello, i must be going!": {
     "artist": "Phil Collins",
@@ -10432,12 +10432,12 @@
   "korn|korn": {
     "artist": "Korn",
     "title": "Korn",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1994",
+    "release_type": "Album",
+    "description": "Korn is the debut studio album by the American nu metal band Korn. It was released on October 11, 1994, through Immortal and Epic Records. Before recording the album, the band was approached by Immortal/Epic Records after a performance in Huntington Beach, California. The band signed to their label because they did not want to \"sign away all of their creative freedom\".",
+    "source": "https://en.wikipedia.org/wiki/Korn_(album)",
+    "musicbrainz_id": "aa08a002-2777-39cf-a554-e0988fc68030",
+    "status": "described"
   },
   "corpsegrinder|corpsegrinder": {
     "artist": "Corpsegrinder",
@@ -10472,12 +10472,12 @@
   "ty tabor|moonflower lane": {
     "artist": "Ty Tabor",
     "title": "Moonflower Lane",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1998",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "0fbbc6e1-1736-3e4c-b926-92f557642f60",
+    "status": "matched"
   },
   "p.m. dawn|i'd die without you": {
     "artist": "P.M. Dawn",
@@ -10497,7 +10497,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "sweet cobra|forever": {
     "artist": "Sweet Cobra",
@@ -10512,12 +10512,12 @@
   "sweet cobra|bottom feeder": {
     "artist": "Sweet Cobra",
     "title": "Bottom Feeder",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2009",
+    "release_type": "EP",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "74c371f9-ed7f-41c1-bea3-e075be6213bc",
+    "status": "matched"
   },
   "scarface|my block": {
     "artist": "Scarface",
@@ -10532,12 +10532,12 @@
   "fight amp|manners and praise": {
     "artist": "Fight Amp",
     "title": "Manners And Praise",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2009",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "4c7d6f1e-fa2e-43b8-a5c7-f8cb7e593da8",
+    "status": "matched"
   },
   "fight amp|birth control": {
     "artist": "Fight Amp",
@@ -10572,12 +10572,12 @@
   "obituary|dying of everything": {
     "artist": "Obituary",
     "title": "Dying Of Everything",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "2023",
+    "release_type": "Album",
+    "description": "Dying of Everything is the eleventh studio album by American death metal band Obituary.",
+    "source": "https://en.wikipedia.org/wiki/Dying_of_Everything",
+    "musicbrainz_id": "fb7d8b0e-a3d9-437b-b26c-408ba430aa17",
+    "status": "described"
   },
   "compilations|powerless ep": {
     "artist": "Compilations",
@@ -10598,5 +10598,115 @@
     "source": "https://en.wikipedia.org/wiki/British_Steel_(album)",
     "musicbrainz_id": "5bd56af7-2bd6-392e-a815-b39354e3780d",
     "status": "described"
+  },
+  "anthrax|bring the noise": {
+    "artist": "Anthrax",
+    "title": "Bring The Noise",
+    "original_year": "1991",
+    "release_type": "Single",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "81280368-6389-3a31-a221-00fd13e52f9c",
+    "status": "matched"
+  },
+  "inter arma|sky burial": {
+    "artist": "Inter Arma",
+    "title": "Sky Burial",
+    "original_year": "2013",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "f14fd53e-45b1-46a4-915e-4b9cd874c823",
+    "status": "matched"
+  },
+  "spice girls|spiceworld 25": {
+    "artist": "Spice Girls",
+    "title": "Spiceworld 25",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "suppression|the sorrow of soul through flesh": {
+    "artist": "Suppression",
+    "title": "The Sorrow Of Soul Through Flesh",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "a07921c2-5d38-47ec-b430-833ab9cdc91e",
+    "status": "matched"
+  },
+  "cinemechanica|the martial arts": {
+    "artist": "Cinemechanica",
+    "title": "The Martial Arts",
+    "original_year": "2006",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "aa8e9359-6421-3c1c-aa1b-4f609f536684",
+    "status": "matched"
+  },
+  "galactic cowboys|machine fish / feel the rage": {
+    "artist": "Galactic Cowboys",
+    "title": "Machine Fish / Feel The Rage",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "judas priest|point of entry": {
+    "artist": "Judas Priest",
+    "title": "Point Of Entry",
+    "original_year": "1981",
+    "release_type": "Album",
+    "description": "Point of Entry is the seventh studio album by English heavy metal band Judas Priest, released on 27 February 1981 by Columbia Records. Following the commercial success of their previous album British Steel (1980), Priest pursued a more radio-friendly direction on Point of Entry. Following the conclusion of the British Steel Tour, the band began work on their next project. By this time, the band possessed sufficient funds to fly all their equipment to the state-of-the-art Ibiza Studios in Spain. This gave Point of Entry a louder, stronger, more \"live\" sound than previous Judas Priest albums.",
+    "source": "https://en.wikipedia.org/wiki/Point_of_Entry",
+    "musicbrainz_id": "2a295027-dccc-3ebf-8068-6b1defb47747",
+    "status": "described"
+  },
+  "xentrix|seven words": {
+    "artist": "Xentrix",
+    "title": "Seven Words",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "Seven Words is the sixth studio album by British thrash metal band Xentrix, and released 11 November 2022 through Listenable Records. To promote the upcoming release the band produced music videos for both the title track, \"Seven Words\", and \"Reckless with a Smile\".",
+    "source": "https://en.wikipedia.org/wiki/Seven_Words_(album)",
+    "musicbrainz_id": "b8976103-dca0-4d1b-a050-5136b841f0a4",
+    "status": "described"
+  },
+  "kiss|creatures of the night": {
+    "artist": "Kiss",
+    "title": "Creatures Of The Night",
+    "original_year": "1982",
+    "release_type": "Album",
+    "description": "Creatures of the Night is the tenth studio album by American rock band Kiss, released in 1982. It was the band's last for Casablanca Records, the only label for which Kiss had recorded up to that point. The album was dedicated to the memory of Casablanca founder and early Kiss supporter, Neil Bogart, who had died of cancer during the recording sessions. It is also the band's last album recorded with Ace Frehley, credited as an official member and their first album with Vinnie Vincent, as the initially uncredited lead guitarist. Vincent would later be credited but not featured on the cover of the 1985 reissue of the album. It was also Kiss's last album to feature the band with their trademark makeup until the release of Psycho Circus in 1998.",
+    "source": "https://en.wikipedia.org/wiki/Creatures_of_the_Night",
+    "musicbrainz_id": "5a1ee51b-223d-4644-a32d-92a758f37e07",
+    "status": "described"
+  },
+  "ac/dc|flick of the switch": {
+    "artist": "AC/DC",
+    "title": "Flick Of The Switch",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "ac/dc|fly on the wall": {
+    "artist": "AC/DC",
+    "title": "Fly On The Wall",
+    "original_year": "1985",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "af8a0f91-5326-3acb-b6e1-03a9b22d30e6",
+    "status": "matched"
   }
 }

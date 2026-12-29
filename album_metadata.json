@@ -10382,12 +10382,12 @@
   "faith no more|chinese arithmetic": {
     "artist": "Faith No More",
     "title": "Chinese Arithmetic",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1987",
+    "release_type": "Single",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "bd358b5a-8eb8-4f22-8b34-b7687ecc134d",
+    "status": "matched"
   },
   "judas priest|rocka rolla": {
     "artist": "Judas Priest",
@@ -10502,12 +10502,12 @@
   "sweet cobra|forever": {
     "artist": "Sweet Cobra",
     "title": "Forever",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2008",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "345f95ad-5a62-3a42-a26f-1ccce0b70926",
+    "status": "matched"
   },
   "sweet cobra|bottom feeder": {
     "artist": "Sweet Cobra",
@@ -10542,12 +10542,12 @@
   "fight amp|birth control": {
     "artist": "Fight Amp",
     "title": "Birth Control",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2012",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "0eb454df-42a2-4c22-be88-28917cb19ebf",
+    "status": "matched"
   },
   "sweet cobra|mercy": {
     "artist": "Sweet Cobra",
@@ -10692,12 +10692,12 @@
   "ac/dc|flick of the switch": {
     "artist": "AC/DC",
     "title": "Flick Of The Switch",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1983",
+    "release_type": "Album",
+    "description": "Flick of the Switch is the ninth studio album by Australian hard rock band AC/DC. The album was deemed a commercial disappointment after it failed to match the sales figures of the band's two previous releases, 1980's Back in Black and 1981's For Those About to Rock, and its release represented the beginning of the band's commercial decline. The third AC/DC album to feature lead vocalist Brian Johnson, the album is also the last to feature drummer Phil Rudd before his return on Ballbreaker (1995). The album was re-released in 2003 as part of the AC/DC Remasters series.",
+    "source": "https://en.wikipedia.org/wiki/Flick_of_the_Switch",
+    "musicbrainz_id": "91a288b8-8404-3d1e-991c-cdc837cf915d",
+    "status": "described"
   },
   "ac/dc|fly on the wall": {
     "artist": "AC/DC",
@@ -10708,5 +10708,185 @@
     "source": "",
     "musicbrainz_id": "af8a0f91-5326-3acb-b6e1-03a9b22d30e6",
     "status": "matched"
+  },
+  "ac/dc|for those about to rock (we salute you)": {
+    "artist": "AC/DC",
+    "title": "For Those About To Rock (We Salute You)",
+    "original_year": "1981",
+    "release_type": "Album",
+    "description": "For Those About to Rock (We Salute You) (shortened to For Those About to Rock on its cover) is the eighth studio album by Australian hard rock band AC/DC. It was released on 23 November 1981 in the US and on 27 November 1981 in the UK.",
+    "source": "https://en.wikipedia.org/wiki/For_Those_About_to_Rock_We_Salute_You",
+    "musicbrainz_id": "331084ff-497b-3e3a-958e-0fefdae80cb6",
+    "status": "described"
+  },
+  "judas priest|screaming for vengeance": {
+    "artist": "Judas Priest",
+    "title": "Screaming For Vengeance",
+    "original_year": "1982",
+    "release_type": "Album",
+    "description": "Screaming for Vengeance is the eighth studio album by English heavy metal band Judas Priest, released on 1 July 1982 in the United States and on 9 July 1982 in the United Kingdom by Columbia Records. The album continues the more commercial, streamlined direction that their previous two albums, Point of Entry and British Steel had taken, albeit returning to a heavier, harder sound.",
+    "source": "https://en.wikipedia.org/wiki/Screaming_for_Vengeance",
+    "musicbrainz_id": "40f3885e-7158-3154-826d-676f2b79c6fb",
+    "status": "described"
+  },
+  "limp bizkit|chocolate starfish and the hot dog flavored water": {
+    "artist": "Limp Bizkit",
+    "title": "Chocolate Starfish And The Hot Dog Flavored Water",
+    "original_year": "2000",
+    "release_type": "Album",
+    "description": "Chocolate Starfish and the Hot Dog Flavored Water is the third studio album by American nu metal band Limp Bizkit. It was released on October 17, 2000, through Flip and Interscope Records. The album saw the band capitalize on newfound mainstream attention following the success of their previous album, Significant Other (1999).",
+    "source": "https://en.wikipedia.org/wiki/Chocolate_Starfish_and_the_Hot_Dog_Flavored_Water",
+    "musicbrainz_id": "55203b2f-314b-39c2-9e48-56a95e41a337",
+    "status": "described"
+  },
+  "metallica|live at bridge school benefit 1997": {
+    "artist": "Metallica",
+    "title": "Live At Bridge School Benefit 1997",
+    "original_year": "2022",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "19935290-6522-4f71-8bdf-c170b65563b6",
+    "status": "matched"
+  },
+  "jason bieler and the baron von bielski orchestra|songs for the apocalypse": {
+    "artist": "Jason Bieler And The Baron Von Bielski Orchestra",
+    "title": "Songs For The Apocalypse",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d19162f8-5df0-4cb2-ab7a-6a87c8183a42",
+    "status": "matched"
+  },
+  "various|physical fatness - fat music vol. iii": {
+    "artist": "Various",
+    "title": "Physical Fatness - Fat Music Vol. III",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "gameface|three to get ready": {
+    "artist": "Gameface",
+    "title": "Three To Get Ready",
+    "original_year": "1995",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "9cb9f1c1-4df2-34b5-add9-1abdc4463d9e",
+    "status": "matched"
+  },
+  "soul asylum|grave dancers union": {
+    "artist": "Soul Asylum",
+    "title": "Grave Dancers Union",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "nuclear assault|survive": {
+    "artist": "Nuclear Assault",
+    "title": "Survive",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "ac/dc|blow up your video": {
+    "artist": "AC/DC",
+    "title": "Blow Up Your Video",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "wargasm|ugly": {
+    "artist": "Wargasm",
+    "title": "Ugly",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "a5418e74-4788-3a4a-aa8a-ecadbbe6663f",
+    "status": "matched"
+  },
+  "nirvana|nevermind": {
+    "artist": "Nirvana",
+    "title": "Nevermind",
+    "original_year": "1991",
+    "release_type": "Album",
+    "description": "Nevermind is the second studio album by American rock band Nirvana, released on September 24, 1991, by DGC Records. Produced by Butch Vig, Nevermind features a more polished, radio-friendly sound than the band's prior work. It was recorded at Sound City Studios in Van Nuys, California, and Smart Studios in Madison, Wisconsin, in May and June 1991, and mastered that August at the Mastering Lab in Hollywood, California. Nevermind was Nirvana's first album to feature drummer Dave Grohl.",
+    "source": "https://en.wikipedia.org/wiki/Nevermind",
+    "musicbrainz_id": "1b022e01-4da6-387b-8658-8678046e4cef",
+    "status": "described"
+  },
+  "faith no more|digging the grave": {
+    "artist": "Faith No More",
+    "title": "Digging The Grave",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "queensrÿche|rage for order": {
+    "artist": "Queensrÿche",
+    "title": "Rage For Order",
+    "original_year": "1986",
+    "release_type": "Album",
+    "description": "Rage for Order is the second studio album by American progressive metal band Queensrÿche, released on June 27, 1986. The album was re-released on May 6, 2003 with four bonus tracks.",
+    "source": "https://en.wikipedia.org/wiki/Rage_for_Order",
+    "musicbrainz_id": "71fd859a-c1d6-3ac6-aca8-e3b51b1579c9",
+    "status": "described"
+  },
+  "saigon kick|the lizard": {
+    "artist": "Saigon Kick",
+    "title": "The Lizard",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "metallica|blackened 2020": {
+    "artist": "Metallica",
+    "title": "Blackened 2020",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "metallica|st. anger live rarities": {
+    "artist": "Metallica",
+    "title": "St. Anger Live Rarities",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "doug pinnick|joy bomb": {
+    "artist": "Doug Pinnick",
+    "title": "Joy Bomb",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
   }
 }

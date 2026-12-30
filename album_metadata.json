@@ -10212,12 +10212,12 @@
   "phil collins|hello, i must be going!": {
     "artist": "Phil Collins",
     "title": "Hello, I Must Be Going!",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1982",
+    "release_type": "Album",
+    "description": "Hello, I Must Be Going! is the second studio album by the English drummer and singer-songwriter Phil Collins. It was released on 5 November 1982 on Virgin Records in the United Kingdom and on Atlantic Records in North America, and named after the Marx Brothers' song of the same name. After Genesis took a break in activity in late 1981, Collins started work on a follow-up to his debut solo studio album Face Value (1981).",
+    "source": "https://en.wikipedia.org/wiki/Hello%2C_I_Must_Be_Going!_(album)",
+    "musicbrainz_id": "5143705a-f34a-3e92-96e9-cff32308a508",
+    "status": "described"
   },
   "the whispers|rock steady": {
     "artist": "The Whispers",
@@ -10767,7 +10767,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "gameface|three to get ready": {
     "artist": "Gameface",
@@ -10792,12 +10792,12 @@
   "nuclear assault|survive": {
     "artist": "Nuclear Assault",
     "title": "Survive",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1988",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "22898c6b-5714-3b79-83d5-35c4a35e7a00",
+    "status": "matched"
   },
   "ac/dc|blow up your video": {
     "artist": "AC/DC",
@@ -10832,12 +10832,12 @@
   "faith no more|digging the grave": {
     "artist": "Faith No More",
     "title": "Digging The Grave",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1995",
+    "release_type": "Single",
+    "description": "\"Digging the Grave\" is a 1995 single by Faith No More, from their fifth studio album, King for a Day... Fool for a Lifetime. Produced by Andy Wallace in the Bearsville Studios, the song was born out of a period of transition for the group, as they were dealing with the absence of keyboard player Roddy Bottum—who was grieving the deaths of his father and of friend Kurt Cobain—and had recently fired their previous guitar player Jim Martin.",
+    "source": "https://en.wikipedia.org/wiki/Digging_the_Grave",
+    "musicbrainz_id": "b70e815f-41b4-38cf-935e-a867f96d6f8d",
+    "status": "described"
   },
   "queensrÿche|rage for order": {
     "artist": "Queensrÿche",
@@ -10862,12 +10862,12 @@
   "metallica|blackened 2020": {
     "artist": "Metallica",
     "title": "Blackened 2020",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2020",
+    "release_type": "Single",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "f015443f-79ed-43d3-a8dc-8bbe22589b35",
+    "status": "matched"
   },
   "metallica|st. anger live rarities": {
     "artist": "Metallica",
@@ -10887,6 +10887,136 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "ty tabor|shades": {
+    "artist": "Ty Tabor",
+    "title": "Shades",
+    "original_year": "2022",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "e90a1540-9dcc-49a2-8d20-7db96fc3c592",
+    "status": "matched"
+  },
+  "charlie benante|moving pitchers": {
+    "artist": "Charlie Benante",
+    "title": "Moving Pitchers",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
     "status": "error"
+  },
+  "alice in chains|we die young": {
+    "artist": "Alice In Chains",
+    "title": "We Die Young",
+    "original_year": "1993",
+    "release_type": "Album",
+    "description": "We Die Young is a song and single EP by American rock band Alice in Chains, engineered and co-produced by Dave Jerden. Released in June 1990, it is the band's first studio EP. It was released in the US on cassette, but also on vinyl as a promotional single only and has thus become a sought-after collector's item amongst Alice in Chains fans.",
+    "source": "https://en.wikipedia.org/wiki/We_Die_Young",
+    "musicbrainz_id": "9883cf9d-4c40-328a-a7c4-8dba838cf098",
+    "status": "described"
+  },
+  "whores.|ruiner.": {
+    "artist": "Whores.",
+    "title": "Ruiner.",
+    "original_year": "2011",
+    "release_type": "EP",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "846142ef-08b6-42ea-8908-eb1220dbcc28",
+    "status": "matched"
+  },
+  "whores.|clean.": {
+    "artist": "Whores.",
+    "title": "Clean.",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "the white stripes|the white stripes xx": {
+    "artist": "The White Stripes",
+    "title": "The White Stripes XX",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "the white stripes|white blood cells xx": {
+    "artist": "The White Stripes",
+    "title": "White Blood Cells XX",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "the white stripes|the complete john peel sessions": {
+    "artist": "The White Stripes",
+    "title": "The Complete John Peel Sessions",
+    "original_year": "2016",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "57889bec-5928-4b5d-a858-b46393731535",
+    "status": "matched"
+  },
+  "the white stripes|live at the detroit institute of arts": {
+    "artist": "The White Stripes",
+    "title": "Live At The Detroit Institute Of Arts",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "violent soho|everything is a-ok": {
+    "artist": "Violent Soho",
+    "title": "Everything is A-OK",
+    "original_year": "2020",
+    "release_type": "Album",
+    "description": "Everything Is A-OK is the fifth studio album by Australian alternative rock band Violent Soho, released on 3 April 2020 by I Oh You and Pure Noise Records.",
+    "source": "https://en.wikipedia.org/wiki/Everything_Is_A-OK",
+    "musicbrainz_id": "663712e8-96df-4244-899c-4eaf5d63d2ae",
+    "status": "described"
+  },
+  "sacred reich|awakening": {
+    "artist": "Sacred Reich",
+    "title": "Awakening",
+    "original_year": "2019",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "d0528d4e-cb85-4ca8-8d33-540ec27d39cb",
+    "status": "matched"
+  },
+  "rush|hemispheres 40th anniversary": {
+    "artist": "Rush",
+    "title": "Hemispheres 40th Anniversary",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
+  },
+  "run the jewels|run the jewels 4": {
+    "artist": "Run The Jewels",
+    "title": "Run The Jewels 4",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "not_found"
   }
 }

@@ -10907,7 +10907,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "alice in chains|we die young": {
     "artist": "Alice In Chains",
@@ -11018,5 +11018,155 @@
     "source": "",
     "musicbrainz_id": "",
     "status": "not_found"
+  },
+  "the raconteurs|live in tulsa": {
+    "artist": "The Raconteurs",
+    "title": "Live In Tulsa",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "primus|conspiranoid": {
+    "artist": "Primus",
+    "title": "Conspiranoid",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "mr. bungle|the raging wrath of the easter bunny demo": {
+    "artist": "Mr. Bungle",
+    "title": "The Raging Wrath Of The Easter Bunny Demo",
+    "original_year": "2020",
+    "release_type": "Album",
+    "description": "The Raging Wrath of the Easter Bunny Demo is the fourth full length studio album by American experimental rock band Mr. Bungle, released on October 30, 2020, through Ipecac Recordings. It serves as their first album after a 20-year hiatus and subsequent reunion in February that year, while also marking their first release through Ipecac, which was co-founded by lead vocalist Mike Patton.",
+    "source": "https://en.wikipedia.org/wiki/The_Raging_Wrath_of_the_Easter_Bunny_Demo",
+    "musicbrainz_id": "a30d70f7-a42f-4370-a0f5-bdb566a033f8",
+    "status": "described"
+  },
+  "metallica, san francisco symphony|s&m2": {
+    "artist": "Metallica, San Francisco Symphony",
+    "title": "S&M2",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "anthrax|persistence of time": {
+    "artist": "Anthrax",
+    "title": "Persistence Of Time",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "alice in chains|rainier fog": {
+    "artist": "Alice In Chains",
+    "title": "Rainier Fog",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "hammered hulls|careening": {
+    "artist": "Hammered Hulls",
+    "title": "Careening",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "judas priest|ram it down": {
+    "artist": "Judas Priest",
+    "title": "Ram It Down",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "above the law|livin’ like hustlers": {
+    "artist": "Above The Law",
+    "title": "Livin’ Like Hustlers",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "death angel|the ultra-violence": {
+    "artist": "Death Angel",
+    "title": "The Ultra-Violence",
+    "original_year": "1987",
+    "release_type": "Album",
+    "description": "The Ultra-Violence is the debut studio album by American thrash metal band Death Angel, released in 1987. The album was recorded while all members were under 20, with drummer Andy Galeon just 14 years old. It was mixed at George Tobin Studios in Hollywood, California.",
+    "source": "https://en.wikipedia.org/wiki/The_Ultra-Violence",
+    "musicbrainz_id": "acdd9500-0d70-325a-84cc-5a1c1a7931e6",
+    "status": "described"
+  },
+  "dead cross|ii": {
+    "artist": "Dead Cross",
+    "title": "II",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "c.p.o.|to hell and black": {
+    "artist": "C.P.O.",
+    "title": "To Hell And Black",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "van halen|5150": {
+    "artist": "Van Halen",
+    "title": "5150",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "nirvana|heart-shaped box": {
+    "artist": "Nirvana",
+    "title": "Heart-Shaped Box",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "cannibal corpse|created to kill": {
+    "artist": "Cannibal Corpse",
+    "title": "Created To Kill",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
   }
 }

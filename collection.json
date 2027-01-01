@@ -1,8 +1,22 @@
 {
   "username": "Vinyl.Date.Night",
-  "last_synced": "2026-12-31T17:15:20.426154+00:00",
-  "count": 2598,
+  "last_synced": "2027-01-01T17:28:11.129675+00:00",
+  "count": 2599,
   "records": [
+    {
+      "id": "37756839",
+      "instance_id": "2222526790",
+      "artist": "Metallica",
+      "title": "Reload",
+      "year": "2026",
+      "format": "Box Set, Vinyl, Vinyl, Vinyl, CD, DVD",
+      "label": "Blackened",
+      "notes": "",
+      "folder": "1",
+      "cover_image": "https://i.discogs.com/aVYp3Z7UKeuhTgAixVcbTjXP-R9rvMfcaWnOuk_KCLY/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzU2/ODM5LTE3ODI4Mjk4/MDItNTAyOS5qcGVn.jpeg",
+      "thumb": "https://i.discogs.com/ud8buEKKuxeiBvtgZYlMvAILNENxSSyvDZbfSZxbEE8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzU2/ODM5LTE3ODI4Mjk4/MDItNTAyOS5qcGVn.jpeg",
+      "master_id": 8879
+    },
     {
       "id": "38346954",
       "instance_id": "2219591425",
@@ -2051,7 +2065,7 @@
       "id": "17329675",
       "instance_id": "2157298590",
       "artist": "The Cure",
-      "title": "Disintegration ",
+      "title": "Disintegration",
       "year": "2020",
       "format": "Vinyl",
       "label": "Elektra, Rhino Records (2), Fiction Records, Elektra",
@@ -6559,7 +6573,7 @@
       "id": "12771683",
       "instance_id": "1898213076",
       "artist": "Korn",
-      "title": "Take A Look In The Mirror ",
+      "title": "Take A Look In The Mirror",
       "year": "2018",
       "format": "Vinyl",
       "label": "Epic, Immortal Records (3)",

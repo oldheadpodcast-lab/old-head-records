@@ -10427,7 +10427,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "korn|korn": {
     "artist": "Korn",
@@ -10782,12 +10782,12 @@
   "soul asylum|grave dancers union": {
     "artist": "Soul Asylum",
     "title": "Grave Dancers Union",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1992",
+    "release_type": "Album",
+    "description": "Grave Dancers Union is the sixth studio album by American alternative rock band Soul Asylum, released on October 6, 1992, by Columbia Records. The album features the single \"Runaway Train\", which reached number five on the US Billboard Hot 100 and is the biggest hit of Soul Asylum's career. The album is certified double platinum by the Recording Industry Association of America for sales of two million copies in the United States.",
+    "source": "https://en.wikipedia.org/wiki/Grave_Dancers_Union",
+    "musicbrainz_id": "46e50ab7-9428-36cb-b662-6b9556922579",
+    "status": "described"
   },
   "nuclear assault|survive": {
     "artist": "Nuclear Assault",
@@ -10932,12 +10932,12 @@
   "whores.|clean.": {
     "artist": "Whores.",
     "title": "Clean.",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2013",
+    "release_type": "EP",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "d3808c49-29f0-44d1-85a0-f1db01d01aee",
+    "status": "matched"
   },
   "the white stripes|the white stripes xx": {
     "artist": "The White Stripes",
@@ -11057,7 +11057,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "anthrax|persistence of time": {
     "artist": "Anthrax",
@@ -11072,12 +11072,12 @@
   "alice in chains|rainier fog": {
     "artist": "Alice In Chains",
     "title": "Rainier Fog",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "2018",
+    "release_type": "Album",
+    "description": "Rainier Fog is the sixth studio album by American rock band Alice in Chains, released on August 24, 2018, through BMG, the band's first release on the label. The title was inspired by Mount Rainier, a volcano that overlooks the Seattle-Tacoma metropolitan area, and the title track is a tribute to the Seattle music scene. This is the band's third album with William DuVall sharing lead vocals with Jerry Cantrell, and the first Alice in Chains album in 22 years to be recorded in their hometown of Seattle. The album was partially recorded at Seattle's Studio X, the same studio where the band recorded their 1995 self-titled album. Rainier Fog is also Alice in Chains' third collaboration with producer Nick Raskulinecz, marking their first time recording three full-length albums with the same producer.",
+    "source": "https://en.wikipedia.org/wiki/Rainier_Fog",
+    "musicbrainz_id": "66a00e64-afa2-409f-a5b0-8b5eaaa3f14b",
+    "status": "described"
   },
   "hammered hulls|careening": {
     "artist": "Hammered Hulls",
@@ -11122,32 +11122,32 @@
   "dead cross|ii": {
     "artist": "Dead Cross",
     "title": "II",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2022",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "02de1db2-99a7-4711-9067-82a50922871a",
+    "status": "matched"
   },
   "c.p.o.|to hell and black": {
     "artist": "C.P.O.",
     "title": "To Hell And Black",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "1990",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "c4ff11ba-299d-3b97-a7ee-1c0fa72e9121",
+    "status": "matched"
   },
   "van halen|5150": {
     "artist": "Van Halen",
     "title": "5150",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1986",
+    "release_type": "Album",
+    "description": "5150 is the seventh studio album by American rock band Van Halen. It was released on March 24, 1986, by Warner Bros. Records and was the first of four albums to be recorded with lead singer Sammy Hagar, who replaced David Lee Roth. The album was named after Eddie Van Halen's home studio, 5150, in turn named after a California law enforcement term for a mentally disturbed person. The album hit number 1 on the Billboard 200 chart, surpassing the band's previous album, 1984, which had peaked at number 2 behind Michael Jackson's Thriller album, on which Eddie made a guest appearance.",
+    "source": "https://en.wikipedia.org/wiki/5150_(album)",
+    "musicbrainz_id": "f546dd9a-d77f-38ec-98c1-c7a2842a3860",
+    "status": "described"
   },
   "nirvana|heart-shaped box": {
     "artist": "Nirvana",
@@ -11162,6 +11162,36 @@
   "cannibal corpse|created to kill": {
     "artist": "Cannibal Corpse",
     "title": "Created To Kill",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "metallica|reload": {
+    "artist": "Metallica",
+    "title": "Reload",
+    "original_year": "1997",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "8fd32554-02a7-3788-a761-7012e0e75e55",
+    "status": "matched"
+  },
+  "ac/dc|who made who": {
+    "artist": "AC/DC",
+    "title": "Who Made Who",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "judas priest|turbo": {
+    "artist": "Judas Priest",
+    "title": "Turbo",
     "original_year": "",
     "release_type": "",
     "description": "",

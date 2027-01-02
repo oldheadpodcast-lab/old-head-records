@@ -10562,12 +10562,12 @@
   "failure|in the future your body will be the furthest thing from your mind": {
     "artist": "Failure",
     "title": "In The Future Your Body Will Be The Furthest Thing From Your Mind",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2018",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "26f898a9-ae4a-45c1-92b1-bcdea854a60e",
+    "status": "matched"
   },
   "obituary|dying of everything": {
     "artist": "Obituary",
@@ -10802,12 +10802,12 @@
   "ac/dc|blow up your video": {
     "artist": "AC/DC",
     "title": "Blow Up Your Video",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "Blow Up Your Video is the eleventh studio album by Australian hard rock band AC/DC, released on 1 February 1988. The album was re-released in 2003 as part of the AC/DC Remasters series.",
+    "source": "https://en.wikipedia.org/wiki/Blow_Up_Your_Video",
+    "musicbrainz_id": "baab9433-37a8-32ee-a1d3-34c7d6cf6e69",
+    "status": "described"
   },
   "wargasm|ugly": {
     "artist": "Wargasm",
@@ -10872,12 +10872,12 @@
   "metallica|st. anger live rarities": {
     "artist": "Metallica",
     "title": "St. Anger Live Rarities",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2022",
+    "release_type": "Single",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "76e6fa21-422b-4840-8f44-3aaa68a47e4d",
+    "status": "matched"
   },
   "doug pinnick|joy bomb": {
     "artist": "Doug Pinnick",
@@ -10957,7 +10957,7 @@
     "description": "",
     "source": "",
     "musicbrainz_id": "",
-    "status": "error"
+    "status": "not_found"
   },
   "the white stripes|the complete john peel sessions": {
     "artist": "The White Stripes",
@@ -11022,12 +11022,12 @@
   "the raconteurs|live in tulsa": {
     "artist": "The Raconteurs",
     "title": "Live In Tulsa",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2020",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "247af00c-04f5-4ae5-adbf-e9d9dbe73f20",
+    "status": "matched"
   },
   "primus|conspiranoid": {
     "artist": "Primus",
@@ -11062,12 +11062,12 @@
   "anthrax|persistence of time": {
     "artist": "Anthrax",
     "title": "Persistence Of Time",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1990",
+    "release_type": "Album",
+    "description": "Persistence of Time is the fifth studio album by the American thrash metal band Anthrax. It was released on August 21, 1990, through Megaforce Worldwide/Island Records and was nominated in 1991 for a Grammy Award in the Best Metal Performance category.",
+    "source": "https://en.wikipedia.org/wiki/Persistence_of_Time",
+    "musicbrainz_id": "ea25c463-c8e7-3f2b-8ec9-d883ed227e25",
+    "status": "described"
   },
   "alice in chains|rainier fog": {
     "artist": "Alice In Chains",
@@ -11092,22 +11092,22 @@
   "judas priest|ram it down": {
     "artist": "Judas Priest",
     "title": "Ram It Down",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1988",
+    "release_type": "Album",
+    "description": "Ram It Down is the eleventh studio album by English heavy metal band Judas Priest, released on 13 May 1988 by Columbia Records. It was the band's last album to feature longtime drummer Dave Holland, and was promoted in Europe and North America with the Mercenaries of Metal Tour.",
+    "source": "https://en.wikipedia.org/wiki/Ram_It_Down",
+    "musicbrainz_id": "8f9f2743-6299-3d1a-9191-b42ac1f279e2",
+    "status": "described"
   },
   "above the law|livin’ like hustlers": {
     "artist": "Above The Law",
     "title": "Livin’ Like Hustlers",
-    "original_year": "",
-    "release_type": "",
-    "description": "",
-    "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "original_year": "1989",
+    "release_type": "Album",
+    "description": "Livin' Like Hustlers is the debut album by American hip hop group Above the Law. It was released on February 20, 1990, via Ruthless Records; an advanced promo cassette version was released two months earlier. The album was produced by Dr. Dre and Above the Law and featured a guest performance from N.W.A on \"The Last Song\". Eazy-E served as executive producer. It peaked at number 14 on the Top R&B/Hip-Hop Albums and number 75 on the U.S. Billboard 200.",
+    "source": "https://en.wikipedia.org/wiki/Livin'_Like_Hustlers",
+    "musicbrainz_id": "78a6c356-b04d-3914-9580-303d89bdff21",
+    "status": "described"
   },
   "death angel|the ultra-violence": {
     "artist": "Death Angel",
@@ -11162,12 +11162,12 @@
   "cannibal corpse|created to kill": {
     "artist": "Cannibal Corpse",
     "title": "Created To Kill",
-    "original_year": "",
-    "release_type": "",
+    "original_year": "2000",
+    "release_type": "Album",
     "description": "",
     "source": "",
-    "musicbrainz_id": "",
-    "status": "error"
+    "musicbrainz_id": "558e26d0-7c17-3625-9d93-24b6bcead48a",
+    "status": "matched"
   },
   "metallica|reload": {
     "artist": "Metallica",
@@ -11182,6 +11182,26 @@
   "ac/dc|who made who": {
     "artist": "AC/DC",
     "title": "Who Made Who",
+    "original_year": "1986",
+    "release_type": "Album",
+    "description": "Who Made Who is a soundtrack album by Australian hard rock band AC/DC. Released on 26 May 1986, the album is the soundtrack to the Stephen King film Maximum Overdrive. The album was re-released in 2003 as part of the AC/DC Remasters series.",
+    "source": "https://en.wikipedia.org/wiki/Who_Made_Who",
+    "musicbrainz_id": "4e34b10b-ed62-37cc-9347-33a0bebfb058",
+    "status": "described"
+  },
+  "judas priest|turbo": {
+    "artist": "Judas Priest",
+    "title": "Turbo",
+    "original_year": "1986",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "ca8ab259-1720-37ad-8bf3-31c067f0e4de",
+    "status": "matched"
+  },
+  "testament|low": {
+    "artist": "Testament",
+    "title": "Low",
     "original_year": "",
     "release_type": "",
     "description": "",
@@ -11189,9 +11209,79 @@
     "musicbrainz_id": "",
     "status": "error"
   },
-  "judas priest|turbo": {
-    "artist": "Judas Priest",
-    "title": "Turbo",
+  "abbath|abbath": {
+    "artist": "Abbath",
+    "title": "Abbath",
+    "original_year": "2016",
+    "release_type": "Album",
+    "description": "Abbath is the debut album by Norwegian black metal band Abbath. It was released on January 22, 2016, through Season of Mist. It is the only album to feature drummer Creature before his departure in December 2015 and the only one to feature King Ov Hell before his departure in June 2018. The album is composed mostly of content that Abbath had originally prepared for the next Immortal album, which was ultimately never used for it following his departure from the band in 2015.",
+    "source": "https://en.wikipedia.org/wiki/Abbath_(album)",
+    "musicbrainz_id": "bbdccbb9-9768-46fb-a322-4930a74e485d",
+    "status": "described"
+  },
+  "joni mitchell|the reprise albums (1968-1971)": {
+    "artist": "Joni Mitchell",
+    "title": "The Reprise Albums (1968-1971)",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "6f568a27-5451-44c5-89fa-a6884330a38d",
+    "status": "matched"
+  },
+  "joni mitchell|archives – volume 2: the reprise years (1968-1971)": {
+    "artist": "Joni Mitchell",
+    "title": "Archives – Volume 2: The Reprise Years (1968-1971)",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "bob's burgers|the bob's burgers music album vol. 2": {
+    "artist": "Bob's Burgers",
+    "title": "The Bob's Burgers Music Album Vol. 2",
+    "original_year": "2021",
+    "release_type": "Album",
+    "description": "The Bob's Burgers Music Album Vol. 2 is a 2021 soundtrack album for the American animated sitcom Bob's Burgers. It is the second Bob's Burgers soundtrack following the first soundtrack, released in 2017. It contains songs made for seasons 7–9 of the show. It contains an about one minute cast cover of Meat Loaf's \"Bat Out of Hell\".",
+    "source": "https://en.wikipedia.org/wiki/The_Bob's_Burgers_Music_Album_Vol._2",
+    "musicbrainz_id": "5d6ee17a-1925-4038-9576-be638524b1df",
+    "status": "described"
+  },
+  "dashboard confessional|all the truth that i can tell": {
+    "artist": "Dashboard Confessional",
+    "title": "All The Truth That I Can Tell",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "dashboard confessional|the best ones of the best ones": {
+    "artist": "Dashboard Confessional",
+    "title": "The Best Ones Of The Best Ones",
+    "original_year": "2020",
+    "release_type": "Album",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "9442bc86-17f5-4007-a2dc-62fa65d759a4",
+    "status": "matched"
+  },
+  "jack white|entering heaven alive": {
+    "artist": "Jack White",
+    "title": "Entering Heaven Alive",
+    "original_year": "",
+    "release_type": "",
+    "description": "",
+    "source": "",
+    "musicbrainz_id": "",
+    "status": "error"
+  },
+  "jack white|fear of the dawn": {
+    "artist": "Jack White",
+    "title": "Fear Of The Dawn",
     "original_year": "",
     "release_type": "",
     "description": "",
